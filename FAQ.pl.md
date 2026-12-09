@@ -6,7 +6,7 @@
 
 [![Language: English](https://img.shields.io/badge/Language-English-blue)](FAQ.md) [![Language: Polski](https://img.shields.io/badge/Język-Polski-red)](#)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64%2Fx86)-0078D7?logo=windows)
-![Version](https://img.shields.io/badge/Version-3.8.0--beta-orange)
+![Wersja](https://img.shields.io/badge/Wersja-3.8.2-34d399)
 
 ---
 
@@ -29,7 +29,7 @@ Folden to lekki organizer pulpitu dla Windows 10 i Windows 11. Pozwala grupować
 
 ### Czym różni się zwykły Folden, Połączenie Foldenu i Widok dynamiczny?
 - **Zwykły Folden** przechowuje lekkie skróty do plików, folderów i aplikacji. Oryginalne pliki zostają na swoim miejscu na dysku. Usunięcie elementu ze zwykłego Foldena kasuje sam skrót i nie rusza oryginału. Jeśli natomiast umieścisz w nim fizyczny plik osobisty, Folden zawsze zapyta o przeniesienie do Kosza.
-- **Połączenie Foldenu** podpina panel bezpośrednio pod wybrany katalog na dysku, na przykład `Projekty`, `Pobrane` albo folder w chmurze. Zawartość odświeża się na żywo, możesz wchodzić w podfoldery w tym samym oknie, a połączenie da się w każdej chwili odpiąć bez usuwania plików.
+- **Połączenie Foldenu** podpina panel bezpośrednio pod wybrany katalog na dysku, na przykład `Projekty`, `Pobrane` albo folder w chmurze. Zawartość odświeża się na żywo, możesz wchodzić w podfoldery dwuklikiem w tym samym oknie i wracać do folderu nadrzędnego strzałką `<`, a połączenie da się w każdej chwili odpiąć bez usuwania plików.
 - **Widok dynamiczny** w regułach plików wyświetla pasujące pliki ze wskazanego folderu źródłowego, na przykład ostatnie zrzuty ekranu lub faktury PDF, bez fizycznego przenoszenia ich z pierwotnego miejsca.
 
 ### Czym różni się Instalator od wersji Portable? Czy potrzebuję uprawnień administratora?
@@ -82,7 +82,7 @@ Cała komunikacja idzie wyłącznie po szyfrowanym **HTTPS** z TLS 1.2+ do backe
 | **Aktualizacje i status urządzenia** | Maksymalnie raz na 24 h przy włączonym auto-sprawdzaniu albo na ręczne kliknięcie w Ustawieniach | Jednokierunkowy hash **SHA-256** identyfikatora sprzętowego bez surowego ID, wersja aplikacji, kanał `stable` lub `beta`. |
 | **14-dniowy Trial** | Wyłącznie po ręcznym uruchomieniu Triala albo przy pasywnym sprawdzeniu statusu, gdy włączone są auto-aktualizacje | Hash **SHA-256** identyfikatora sprzętowego, wersja aplikacji, kanał. |
 | **Aktywacja, przeniesienie, walidacja lub dezaktywacja licencji** | Ręcznie w **Ustawienia → Licencja** oraz okresowa walidacja w tle co 14 dni dla aktywnego klucza | Klucz licencyjny, techniczny identyfikator instancji, hash **SHA-256** identyfikatora sprzętowego, wersja aplikacji. Przy aktywacji i przenoszeniu także nazwa komputera Windows, żeby łatwo rozpoznać własne maszyny. |
-| **Pobieranie aktualizacji** | Wyłącznie na żądanie użytkownika | Kanał, wersja i hash SHA-256. Gdy wydanie wymaga autoryzacji, na przykład w Zamkniętej Becie, przesyłany jest wyłącznie jednokierunkowy **hash SHA-256** klucza oraz krótkotrwały podpis czasowy **HMAC-SHA256** (`±900 s`, albo tymczasowy `download_token` na stronie WWW) **wyłącznie po HTTPS do zaufanego serwera Folden** — nigdy surowy klucz, i nigdy przy przekierowaniach do zewnętrznych domen. |
+| **Pobieranie aktualizacji** | Wyłącznie na żądanie użytkownika | Kanał, wersja i hash SHA-256. Publiczny kanał **Stable** nie wymaga klucza licencyjnego; gdy wydanie wymaga autoryzacji (np. kanał **Beta**), przesyłany jest wyłącznie jednokierunkowy **hash SHA-256** klucza oraz krótkotrwały podpis czasowy **HMAC-SHA256** (`±900 s`, albo tymczasowy `download_token` na stronie WWW) **wyłącznie po HTTPS do zaufanego serwera Folden** — nigdy surowy klucz, i nigdy przy przekierowaniach do zewnętrznych domen. |
 
 ### Czy mogę całkowicie wyłączyć ruch sieciowy w tle?
 Tak. Wyłączenie automatycznego sprawdzania aktualizacji w **Ustawienia → System** zatrzymuje **cały ruch sieciowy w tle** - sprawdzanie aktualizacji, synchronizację urządzenia, pasywne sprawdzanie Triala oraz okresową walidację klucza Pro lub Beta. Po wyłączeniu tej opcji aplikacja łączy się z siecią wyłącznie wtedy, gdy sam wywołasz akcję ręcznie w Ustawieniach, na przykład przy pobieraniu aktualizacji, aktywacji albo przenoszeniu licencji.
@@ -101,13 +101,12 @@ Logi `folden-RRRR-MM-DD.log` oraz `crash.log` zapisują się wyłącznie na Twoi
 
 ## 4. Bezpieczeństwo systemu, Antywirusy i VirusTotal
 
-### Dlaczego Windows SmartScreen albo kilka skanerów na VirusTotal potrafi oznaczyć wydanie Beta?
-Wersje przedpremierowe Beta nie są jeszcze podpisane płatnym certyfikatem **EV Code Signing**. Z tego wynikają dwie rzeczy:
-- Windows SmartScreen może pokazać standardowe ostrzeżenie o nieznanym wydawcy przy nowym pliku wykonywalnym bez historii pobrań.
-- Zarówno **`Folden.exe` (`0 / 69`)**, jak i pełna paczka **`Portable.zip` (`0 / 66`)** są na VirusTotal w 100% czyste.
-- Przy **`Setup.exe`** 3 silniki heurystyczne oznaczają sam niepodpisany wrapper **Inno Setup** (`3 / 68`). Wszystkie główne antywirusy, w tym Windows Defender, ESET, BitDefender, Avast, AVG i CrowdStrike, raportują brak zagrożeń.
+### Dlaczego Windows SmartScreen albo kilka skanerów na VirusTotal potrafi wyświetlić ostrzeżenie?
+Folden jest rozwijany niezależnie i nie jest jeszcze podpisany płatnym certyfikatem **EV Code Signing**. Z tego wynikają dwie typowe rzeczy przy nowych wydaniach:
+- **Windows Defender SmartScreen** może pokazać standardowe okno *„System Windows ochronił ten komputer”* (*Nieznany wydawca*) przy świeżym pliku wykonywalnym bez długiej historii pobrań. Aby uruchomić program, kliknij **Więcej informacji** → **Uruchom mimo to**.
+- Na **VirusTotal** dla **`v3.8.2`** pełna paczka **`Portable.zip`** uzyskuje czysty wynik **`0 / 67`**, **`Folden.exe`** uzyskuje **`1 / 69`** (pojedynczy alarm ML *SecureAge*), a **`Setup.exe`** uzyskuje **`1 / 55`** (pojedyncza heurystyka *Arctic Wolf* na wrapperze **Inno Setup**). Wszystkie główne antywirusy — Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes i CrowdStrike Falcon — raportują brak zagrożeń.
 
-Przy każdym wydaniu publikuję sumy kontrolne **SHA-256** i bezpośrednie linki do skanów VirusTotal. Jeśli nie chcesz uruchamiać instalatora, wersja **Portable** jest całkowicie czysta i nie wymaga instalacji.
+Przy każdym wydaniu publikuję oficjalne sumy kontrolne **SHA-256** (`SHA256SUMS.txt`) i bezpośrednie linki do raportów VirusTotal — każdy plik sprawdzisz lokalnie poleceniem `Get-FileHash <plik> -Algorithm SHA256`. Jeśli nie chcesz uruchamiać instalatora, wersja **Portable** nie wymaga instalacji.
 
 ### Jak zweryfikować autentyczność pobranego pliku?
 - Każde wydanie ma opublikowaną sumę kontrolną **SHA-256**, którą łatwo sprawdzisz lokalnie poleceniem PowerShell: `Get-FileHash <plik> -Algorithm SHA256`.
@@ -182,8 +181,10 @@ Aktywna licencja Pro oraz Beta działa według polityki **soft-offline**:
 ### Czy mogę przenieść licencję na nowy komputer lub po reinstalacji Windows?
 Tak. Możesz dezaktywować klucz na starym komputerze w **Ustawienia → Licencja**, a jeśli limit urządzeń jest już zajęty po awarii lub formacie, skorzystać z samoobsługowego przeniesienia licencji w aplikacji. Samodzielne przenoszenie bez uprzedniej dezaktywacji ma rozsądny limit roczny i karencję chroniącą przed współdzieleniem klucza. W wyjątkowych sytuacjach zawsze pomoże kontakt ze wsparciem.
 
-### Jak działa Zamknięta Beta?
-Wydania przedpremierowe Beta są bezpłatne do celów testowych i ewaluacyjnych na warunkach umowy **Beta EULA** dołączonej do programu. Klucze Beta są imienne i nie wolno ich udostępniać osobom trzecim. Dostęp Beta może zostać zmodyfikowany lub zakończony po zamknięciu testów i nie przekształca się automatycznie w płatną licencję Pro dla przyszłych wydań komercyjnych, chyba że zostanie przyznany osobno.
+### Jak działa bezpłatny Program Beta i nadchodzący zakup Pro 3.x?
+- **Wydania Stable (`v3.8.2`+)** są dostępne publicznie w GitHub Releases i na Folden.app — możesz korzystać z wersji **Folden Free** bez limitu czasu oraz opcjonalnie uruchomić **14-dniowy Trial Pro** w Ustawieniach (bez karty płatniczej).
+- **Zakup online Pro 3.x** (jednorazowa, wieczysta licencja 3.x na 1 lub 3 PC, obsługiwana przez sprzedawcę **Polar.sh** z **14-dniową gwarancją zwrotu**) ruszy wkrótce.
+- **Bezpłatny Program Beta:** na stronie [folden-license.folden.workers.dev](https://folden-license.folden.workers.dev) możesz zapisać się po imienny klucz Beta odblokowujący funkcje Pro w testach oraz pobieranie wydań z kanału Beta (na warunkach dołączonej Umowy Licencyjnej). Klucze Beta są imienne, nie wolno ich udostępniać i nie zamieniają się automatycznie w płatną licencję Pro.
 
 ### Kiedy może zadziałać zdalna blokada urządzenia i co wtedy z moimi plikami?
 Zdalna blokada jest zastrzeżona wyłącznie dla poważnych nadużyć, takich jak publiczne rozpowszechnianie poufnych kluczy Beta, ataki na API czy próby obchodzenia mechanizmów licencyjnych. Zwykłe cofnięcie klucza po prostu przełącza program w tryb Free. Nawet w razie blokady **Folden nigdy nie usuwa, nie szyfruje ani nie ogranicza dostępu do Twoich plików na dysku**.

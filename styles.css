@@ -154,6 +154,14 @@ body.lb-open {
   color: #a9ccff;
 }
 
+.beta-pill.version-pill {
+  text-transform: none;
+  letter-spacing: 0.02em;
+  background: rgba(52, 211, 153, 0.14);
+  border-color: rgba(52, 211, 153, 0.34);
+  color: #a7f3d0;
+}
+
 .nav-links {
   display: flex;
   align-items: center;
@@ -334,10 +342,142 @@ h1 {
   margin-bottom: 12px;
 }
 
+.hero-sub-links {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--muted);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+}
+
+.hero-sub-links a {
+  color: #a9ccff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hero-sub-links a:hover {
+  text-decoration: underline;
+  color: #dce9ff;
+}
+
+.hero-sep {
+  opacity: 0.5;
+  margin: 0 2px;
+}
+
+.smartscreen-helper {
+  margin: 0 auto 14px;
+  max-width: 640px;
+  text-align: left;
+  border-radius: var(--radius-md);
+  background: rgba(12, 17, 27, 0.78);
+  border: 1px solid var(--border);
+  padding: 10px 15px;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+
+.smartscreen-helper[open] {
+  border-color: rgba(92, 157, 255, 0.42);
+  background: rgba(15, 22, 36, 0.90);
+}
+
+.smartscreen-helper summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #c8daf8;
+  user-select: none;
+}
+
+.smartscreen-helper[open] summary {
+  justify-content: flex-start;
+}
+
+.smartscreen-helper summary::-webkit-details-marker {
+  display: none;
+}
+
+.smartscreen-helper summary::before {
+  content: "▸";
+  font-size: 11px;
+  color: #8bb8ff;
+  transition: transform 0.16s ease;
+}
+
+.smartscreen-helper[open] summary::before {
+  transform: rotate(90deg);
+}
+
+.smartscreen-body {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.smartscreen-body p {
+  margin: 0 0 8px;
+}
+
+.smartscreen-steps {
+  margin: 0;
+  padding-left: 18px;
+  color: #cfd8ea;
+}
+
+.smartscreen-steps li + li {
+  margin-top: 4px;
+}
+
+.smartscreen-body code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 12px;
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.07);
+  color: #dce9ff;
+}
+
+.smartscreen-body a {
+  color: #a9ccff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .hero-key-hint {
   margin: 0 0 18px;
-  font-size: 13.5px;
+  font-size: 13.2px;
   color: var(--muted);
+  line-height: 1.55;
+}
+
+.hero-beta-lead {
+  display: block;
+}
+
+.hero-beta-links {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  margin-top: 4px;
+}
+
+.hero-beta-links a {
+  white-space: nowrap;
 }
 
 .hero-key-hint a {
@@ -850,7 +990,7 @@ h1 {
 }
 
 .vt-frame img {
-  aspect-ratio: 2470 / 1243;
+  aspect-ratio: 2542 / 1268;
 }
 
 .vt-note {
@@ -862,6 +1002,27 @@ h1 {
   font-size: 13.5px;
   color: #cfd8ea;
   line-height: 1.55;
+}
+
+.smartscreen-callout {
+  margin-top: 16px;
+  padding: 18px 20px;
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.smartscreen-callout h3 {
+  margin: 0 0 6px;
+  font-size: 15.5px;
+  color: var(--text);
+}
+
+.smartscreen-callout p {
+  margin: 0;
+  font-size: 13.8px;
+  line-height: 1.6;
+  color: var(--muted);
 }
 
 /* Free vs Pro Comparison Table */

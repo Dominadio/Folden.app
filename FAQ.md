@@ -6,7 +6,7 @@
 
 [![Language: English](https://img.shields.io/badge/Language-English-blue)](#) [![Language: Polski](https://img.shields.io/badge/Język-Polski-red)](FAQ.pl.md)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64%2Fx86)-0078D7?logo=windows)
-![Version](https://img.shields.io/badge/Version-3.8.0--beta-orange)
+![Version](https://img.shields.io/badge/Version-3.8.2-34d399)
 
 ---
 
@@ -29,7 +29,7 @@ Folden is a lightweight desktop organizer for Windows 10 and Windows 11. It lets
 
 ### What is the difference between a regular Folden, a Folden Connection, and Dynamic View?
 - **Regular Folden** stores lightweight shortcuts to your files, folders, and apps while keeping the original files untouched in place. Removing an item only deletes the shortcut. If you drop a real personal file directly inside a regular Folden, Folden always asks before moving it to the Recycle Bin.
-- **Folden Connection** links a panel straight to a real directory on disk, such as `Projects`, `Downloads`, or a cloud folder. Contents update live, you can browse subfolders inside the same panel, and detaching the connection never deletes any files.
+- **Folden Connection** links a panel straight to a real directory on disk, such as `Projects`, `Downloads`, or a cloud folder. Contents update live, you can double-click subfolders to open them inside the same panel and return to the parent folder with `<`, and detaching the connection never deletes any files.
 - **Dynamic View** in file rules mirrors matching files from a watched folder, such as recent screenshots or PDFs, without physically moving them out of their source directory.
 
 ### What is the difference between the Installer and Portable builds? Do I need admin rights?
@@ -82,7 +82,7 @@ All network traffic goes strictly over encrypted **HTTPS** with TLS 1.2+ to the 
 | **Update checks & device status** | At most once every 24 hours when auto-checks are enabled, or manually in Settings | One-way **SHA-256** hash of the hardware identifier without the raw ID, app version, and `stable` or `beta` channel. |
 | **14-day Trial** | Only when you manually start a Trial, or passive status checks while auto-checks are enabled | **SHA-256** hardware identifier hash, app version, channel. |
 | **License activation, transfer, validation, or deactivation** | Manually in **Settings → License**, plus periodic background validation every 14 days for active keys | License key, technical instance ID, **SHA-256** hardware identifier hash, app version. During activation and transfer, also the Windows computer display name so you can recognize your own PCs. |
-| **Update downloads** | Only when triggered by the user | Channel, version, and SHA-256 hash. When authorization is required, such as in Closed Beta, Folden sends only the one-way **SHA-256 hash** of the license key and a short-lived **HMAC-SHA256** timestamped proof (`±900 s`, or a temporary `download_token` on the website) **strictly over HTTPS to the trusted Folden server** — never the plaintext key, and never forwarded across external redirects. |
+| **Update downloads** | Only when triggered by the user | Channel, version, and SHA-256 hash. Public **Stable** downloads require no license key; when authorization is required (such as the **Beta** channel), Folden sends only the one-way **SHA-256 hash** of the license key and a short-lived **HMAC-SHA256** timestamped proof (`±900 s`, or a temporary `download_token` on the website) **strictly over HTTPS to the trusted Folden server** — never the plaintext key, and never forwarded across external redirects. |
 
 ### Can I turn off background network traffic completely?
 Yes. Disabling automatic update checks in **Settings → System** stops **all background network traffic** - update checks, device sync, passive Trial checks, and periodic background validation for Pro or Beta keys. With this option turned off, Folden connects to the internet only when you manually trigger an action in Settings, such as downloading an update, activating, or transferring a license.
@@ -101,13 +101,12 @@ Logs (`folden-YYYY-MM-DD.log` and `crash.log`) stay strictly on your machine and
 
 ## 4. System Security, Antivirus & VirusTotal
 
-### Why might Windows SmartScreen or a few VirusTotal engines flag a Beta build?
-Pre-release Beta builds are not yet signed with a paid **EV Code Signing** certificate, which leads to a few common effects:
-- Windows SmartScreen may show its standard "Unknown publisher" prompt for new unsigned executables that have not built download reputation yet.
-- Both **`Folden.exe` (`0 / 69`)** and **`Portable.zip` (`0 / 66`)** scan 100% clean on VirusTotal.
-- On **`Setup.exe`**, 3 heuristic engines occasionally flag the unsigned **Inno Setup** wrapper (`3 / 68`). All major security vendors, including Windows Defender, ESET, BitDefender, Avast, AVG, and CrowdStrike, report zero threats.
+### Why might Windows SmartScreen or a few VirusTotal engines show a warning?
+Folden is an independently developed project and is not yet signed with a paid **EV Code Signing** certificate, which leads to two common effects on fresh releases:
+- **Windows Defender SmartScreen** may show its standard *"Windows protected your PC"* (*Unknown publisher*) prompt for newly published executables that have not built broad download reputation yet. Click **More info** → **Run anyway** to proceed.
+- On **VirusTotal** for **`v3.8.2`**, **`Portable.zip`** scores **`0 / 67`** (100% clean), **`Folden.exe`** scores **`1 / 69`** (single generic ML flag from *SecureAge*), and **`Setup.exe`** scores **`1 / 55`** (single heuristic flag from *Arctic Wolf* on the **Inno Setup** wrapper). All major security vendors — including Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes, and CrowdStrike Falcon — report **Undetected**.
 
-Every release publishes **SHA-256** checksums alongside direct links to VirusTotal reports. If you prefer not to run an installer wrapper, the **Portable** archive is completely clean and requires no installation.
+Every release publishes official **SHA-256** checksums (`SHA256SUMS.txt`) alongside direct links to VirusTotal reports so you can verify files locally with `Get-FileHash <file> -Algorithm SHA256`. If you prefer not to run an installer wrapper, the **Portable** archive requires no installation.
 
 ### How can I verify the integrity of a downloaded file?
 - Every release publishes official **SHA-256** checksums you can verify locally in PowerShell with `Get-FileHash <file> -Algorithm SHA256`.
@@ -182,8 +181,10 @@ Active Pro and Beta licenses follow a **soft-offline policy**:
 ### Can I transfer my license to a new PC or after reinstalling Windows?
 Yes. You can deactivate your key on the old machine in **Settings → License**, or use built-in self-service transfer inside the app if your device limit is already full after a hardware failure or OS wipe. Self-service transfers without prior deactivation carry a fair annual cap and cooldown to prevent key sharing. Support is always available for edge cases.
 
-### How does the Closed Beta work?
-Pre-release Beta builds are free for testing and evaluation under the **Beta EULA** bundled with the app. Beta keys are personal and may not be shared or redistributed. Beta access may change or end when testing concludes and does not automatically convert into a paid Pro license for future commercial releases unless granted separately.
+### How do the Free Beta Program and upcoming Pro 3.x purchases work?
+- **Stable releases (`v3.8.2`+)** are publicly downloadable on GitHub Releases and Folden.app — you can use **Folden Free** indefinitely and optionally activate the **14-day Pro Trial** inside Settings with no credit card required.
+- **Online Pro 3.x checkout** (one-time perpetual 3.x license for 1 or 3 PCs, handled by Merchant of Record **Polar.sh** with a **14-day refund policy**) is coming soon.
+- **Free Beta Program:** you can request a personal Beta key at [folden-license.folden.workers.dev](https://folden-license.folden.workers.dev) to test Pro features and unlock Beta-channel downloads under the bundled EULA. Beta keys are personal, non-shareable, and do not automatically convert into paid commercial licenses unless granted separately.
 
 ### When could a device be remotely blocked, and what happens to my files?
 Remote blocking is reserved strictly for severe abuse, such as leaking confidential Beta keys, attacking the API, or circumventing licensing controls. Normal key revocation simply downgrades Pro to Free. Even if a device is blocked, **Folden never deletes, encrypts, or restricts access to your files on disk**.

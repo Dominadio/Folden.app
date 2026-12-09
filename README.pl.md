@@ -1,4 +1,4 @@
-# Folden 3.8.0-beta ⚡
+# Folden 3.8.2 ⚡
 
 > **Lekki organizer pulpitu dla systemu Windows (0.0% CPU w spoczynku).**  
 > Grupuj skróty, pliki oraz żywe foldery z dysku w konfigurowalne, półprzezroczyste panele bezpośrednio na pulpicie („Foldeny”).  
@@ -6,9 +6,10 @@
 
 [![Language: English](https://img.shields.io/badge/Language-English-blue)](README.md) [![Language: Polski](https://img.shields.io/badge/J%C4%99zyk-Polski-red)](#)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64%2Fx86)-0078D7?logo=windows)
-![Version](https://img.shields.io/badge/Version-3.8.0--beta%20Zamkni%C4%99ta%20Beta-orange)
+![Wersja](https://img.shields.io/badge/Wersja-3.8.2%20Stable-34d399)
 [![Strona](https://img.shields.io/badge/Strona-Folden.app-5c9dff)](https://dominadio.github.io/Folden.app/)
-[![Zamknięta Beta](https://img.shields.io/badge/Zamkni%C4%99ta%20Beta-Popro%C5%9B%20o%20klucz-34d399)](https://folden-license.folden.workers.dev)
+[![Pobierz](https://img.shields.io/badge/Pobierz-GitHub%20Releases-2e6ce6)](https://github.com/Dominadio/Folden.app/releases/tag/v3.8.2)
+[![Program Beta](https://img.shields.io/badge/Program%20Beta-Popro%C5%9B%20o%20klucz-7b61ff)](https://folden-license.folden.workers.dev)
 
 ![Folden Organizer Pulpitu na Windows 11](./assets/screenshots/01-hero-desktop.webp)
 
@@ -35,18 +36,22 @@
 
 ---
 
-## 🚀 Pierwsze kroki i Zamknięta Beta
+## 🚀 Pierwsze kroki i pobieranie
 
 ### Wymagania systemowe
 - **Windows 10** (wersja 1809 lub nowsza) albo **Windows 11** (64-bit lub 32-bit).
 - **.NET Framework 4.7.2 lub nowszy** (wbudowany domyślnie w Windows 10 i Windows 11).
 
-### Jak pobrać Folden (Zamknięta Beta)
-Folden znajduje się obecnie w fazie **Zamkniętej Bety** *(publiczne wydania w zakładce GitHub Releases pojawią się wraz z kolejnymi publikacjami)*.
+### Pobierz Folden `v3.8.2` (Stable — Free + 14-dniowy Trial Pro)
+Publiczne paczki Stable są publikowane bezpośrednio w **[GitHub Releases](https://github.com/Dominadio/Folden.app/releases/tag/v3.8.2)** oraz na stronie **[Folden.app](https://dominadio.github.io/Folden.app/)**:
+- **Instalator (`Folden-v3.8.2-Setup.exe`)** — instalacja dla bieżącego użytkownika bez uprawnień administratora, opcjonalny **Autostart z Windows** oraz bezproblemowe aktualizacje z zachowaniem układu.
+- **Wersja Portable (`Folden-v3.8.2-Portable.zip`)** — wypakuj w dowolne miejsce i uruchom `Folden.exe`; dzięki dołączonemu plikowi `portable.flag` wszystkie Foldeny, presety, kopie zapasowe, ustawienia i logi pozostają w folderze `Data\` bez wpisów w rejestrze Windows.
+- **Sumy kontrolne (`SHA256SUMS.txt`)** — oficjalne skróty SHA-256 publikowane przy każdym wydaniu (`Get-FileHash <plik> -Algorithm SHA256`).
 
-- **Poproś o klucz beta lub odblokuj pobieranie kluczem:** wejdź na **[folden-license.folden.workers.dev](https://folden-license.folden.workers.dev)**, aby zapisać się na listę oczekujących albo wkleić klucz testowy i pobrać wybraną wersję:
-  - **Instalator (`Folden-v*-Setup.exe`)** - instalacja dla bieżącego użytkownika bez uprawnień administratora, opcjonalny **Autostart z Windows** oraz bezproblemowe aktualizacje z zachowaniem układu.
-  - **Wersja Portable (`Folden-v*-Portable.zip`)** - wypakuj w dowolne miejsce i uruchom `Folden.exe`; dzięki dołączonemu plikowi `portable.flag` wszystkie Foldeny, presety, kopie zapasowe, ustawienia i logi pozostają w folderze `Data\` bez wpisów w rejestrze Windows.
+> **Wskazówka Windows Defender SmartScreen:** Folden to niezależny projekt bez płatnego certyfikatu EV Code Signing, więc Windows może pokazać standardowe okno *„System Windows ochronił ten komputer”* przy świeżo opublikowanym pliku. Kliknij **Więcej informacji** → **Uruchom mimo to**, a opcjonalnie porównaj sumę SHA-256 z `SHA256SUMS.txt` i poniższymi skanami VirusTotal.
+
+### Bezpłatny Program Beta (testy Pro i kanał Beta)
+Sprzedaż online licencji Folden Pro 3.x (przez Polar.sh z 14-dniową gwarancją zwrotu) ruszy wkrótce. W międzyczasie możesz korzystać z wersji **Free + opcjonalnego 14-dniowego Triala Pro** albo zapisać się do bezpłatnego **Programu Beta** na **[folden-license.folden.workers.dev](https://folden-license.folden.workers.dev)**, aby odebrać klucz testowy odblokowujący funkcje Pro i pobieranie wydań z kanału Beta.
 
 ### Szybki start
 1. **Utwórz nowy Folden:** Kliknij dwukrotnie ikonę Folden w zasobniku systemowym (obok zegarka) lub kliknij prawym przyciskiem myszy ikonę w zasobniku / belkę dowolnego Foldena i wybierz **Nowy Folden**.
@@ -61,7 +66,7 @@ Folden znajduje się obecnie w fazie **Zamkniętej Bety** *(publiczne wydania w 
 - **Efekty szkła, motywy i podgląd na żywo** - Wybieraj spośród stylów tła **Akryl** *(Pro)*, **Aero** *(Pro)* lub **Brak** (czysta przezroczystość), dopasuj kolory, krycie, własny obraz tła *(Pro)*, obramowanie, zaokrąglenie rogów, cień, **poświatę neonową** *(Pro)*, typografię *(Pro)* i położenie belki tytułowej (**Góra**, **Dół**, **Lewo**, **Prawo** *(Pro)*).
 - **20 gotowych presetów i Malarz stylów** - Zmieniaj wygląd jednym kliknięciem dzięki 20 wbudowanym motywom (4 darmowe bazowe + 16 Pro, m.in. *Fluent Acrylic*, *Clean Semitransparent*, *Tokyo Night*, *Nord Frost Aurora*, *Cyberpunk Neon*, *Apple macOS Frost*, *Aero Glass Frosted*, *Stealth Dark OLED*, *Pure Invisible*, *Minimalist White Glass*, *Cupertino Daylight*, *Sky Daylight Glass*), zapisuj własne presety `.json` i maluj stylem inne Foldeny (**Kopiuj styl do innego Foldena**, `Shift` = maluj wiele, `Ctrl + Z` = cofnij).
 - **3 tryby widoku (Ikony + nazwy, Szczegóły i Tylko ikony)** - Łącz siatkę ikon z nazwami, sortowalną listę **Szczegóły** (konfigurowalne kolumny *Typ*, *Rozmiar*, *Data modyfikacji*, przeciąganie i dwuklik auto-fit) oraz kompaktowy dok **Tylko ikony**.
-- **Połączenie Foldenu (żywe foldery z dysku)** - Podepnij dowolny Folden pod fizyczny katalog na dysku, wchodź w podfoldery w tym samym oknie (`<`, `Backspace`, `Alt + ←`), opcjonalnie pokazuj pliki ukryte (`.gitignore`, `.env`) i odpinaj połączenie w dowolnym momencie bez usuwania plików.
+- **Połączenie Foldenu (żywe foldery z dysku)** - Podepnij dowolny Folden pod fizyczny katalog na dysku, wchodź w podfoldery dwuklikiem w tym samym oknie i wracaj do folderu nadrzędnego strzałką `<`, opcjonalnie pokazuj pliki ukryte (`.gitignore`, `.env`) i odpinaj połączenie w dowolnym momencie bez usuwania plików.
 - **Automatyczne reguły plików i Widok dynamiczny** - Obserwuj foldery takie jak *Pobrane* lub *Pulpit* według rozszerzeń i wieku plików. Automatycznie **przenoś** pliki albo wyświetlaj je na żywo w trybie **Widok dynamiczny** bez przenoszenia z folderu źródłowego; niedokończone pobierania i pętle są blokowane automatycznie.
 - **Płynne zwijanie (Roll-up), magnetyczne dokowanie i profile monitorów** - Dwuklik belki lub autozwijanie kursorem płynnie zwija Folden do samej belki. Okna magnetycznie przyciągają się do krawędzi (`Shift` + przeciąganie dla swobodnego ruchu co 1 px), zapamiętują układy dla różnych konfiguracji monitorów i skalują się przy zmianie DPI.
 - **Pulpity wirtualne (Windows 10 i 11)** - Wyświetlaj Folden na wszystkich pulpitach wirtualnych lub przypisz go do wybranego pulpitu i przywołuj z menu zasobnika.
@@ -70,24 +75,24 @@ Folden znajduje się obecnie w fazie **Zamkniętej Bety** *(publiczne wydania w 
 
 ---
 
-## 🛡️ Bezpieczeństwo i weryfikacja VirusTotal (`v3.7.5-beta`)
+## 🛡️ Bezpieczeństwo i weryfikacja VirusTotal (`v3.8.2`)
 
 | Plik | Rozmiar | Wynik VirusTotal | SHA-256 i raport |
 | :--- | :--- | :--- | :--- |
-| **`Folden-v3.7.5-beta-Portable.zip`** | `594.71 KB` | **0 / 66** (Czysty) | [`7ef89655915cedc6ba743d9093c399890e5cb31cc231ab4c043fa7b6da532584`](https://www.virustotal.com/gui/file/7ef89655915cedc6ba743d9093c399890e5cb31cc231ab4c043fa7b6da532584) |
-| **`Folden.exe`** | `671.50 KB` | **0 / 69** (Czysty) | [`9af15ec37f514cf7c280f1c8f2570e8a8aca96c24288065a5e1f524aef2f8d6d`](https://www.virustotal.com/gui/file/9af15ec37f514cf7c280f1c8f2570e8a8aca96c24288065a5e1f524aef2f8d6d) |
-| **`Folden-v3.7.5-beta-Setup.exe`** | `2.41 MB` | **3 / 68** *(Fałszywe alarmy)* | [`da12ff4960ea69ed88e4be6a2f61b2a5541a1f5ee240bc06f1de1e5cc95eb7c3`](https://www.virustotal.com/gui/file/da12ff4960ea69ed88e4be6a2f61b2a5541a1f5ee240bc06f1de1e5cc95eb7c3) |
+| **`Folden-v3.8.2-Portable.zip`** | `646.97 KB` | **0 / 67** (Czysty) | [`6b7b6d57fb69528a192a5e8da27109a1382abf476fec830c763830be8c85e9a4`](https://www.virustotal.com/gui/file/6b7b6d57fb69528a192a5e8da27109a1382abf476fec830c763830be8c85e9a4) |
+| **`Folden.exe`** | `715.00 KB` | **1 / 69** *(Fałszywy alarm ML)* | [`56079c54552eca7a1ea536428657f89e8c3a6b8a09f1aedea1704788b22458e9`](https://www.virustotal.com/gui/file/56079c54552eca7a1ea536428657f89e8c3a6b8a09f1aedea1704788b22458e9) |
+| **`Folden-v3.8.2-Setup.exe`** | `2.45 MB` | **1 / 55** *(Fałszywy alarm Inno Setup)* | [`6477df2657fa69caea3e0ce1a76e71b7b3588b512a8338ec9add7e3b0b42a705`](https://www.virustotal.com/gui/file/6477df2657fa69caea3e0ce1a76e71b7b3588b512a8338ec9add7e3b0b42a705) |
 
-> **Wyjaśnienie dla wydania Beta:** Paczki testowe Beta nie posiadają jeszcze płatnego certyfikatu EV Code Signing, dlatego 3 silniki heurystyczne (*Arctic Wolf*, *DeepInstinct*, *Skyhigh SWG*) oznaczają sam wrapper instalatora **Inno Setup** (`Setup.exe`: `3/68`). Wszystkie główne antywirusy (Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, CrowdStrike) zgłaszają brak zagrożeń, a zarówno `Folden.exe` (`0/69`), jak i pełna paczka `Portable.zip` (`0/66`) są w 100% czyste.
+> **Wyjaśnienie skanów i SmartScreen:** Folden jest projektem niezależnym i nie posiada jeszcze płatnego certyfikatu EV Code Signing, dlatego 1 silnik ML (*SecureAge*) oznacza niepodpisany `Folden.exe` (`1/69`), a 1 silnik heurystyczny (*Arctic Wolf*) oznacza sam wrapper instalatora **Inno Setup** (`Setup.exe`: `1/55`). Wszystkie główne antywirusy (Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, Malwarebytes, CrowdStrike Falcon) zgłaszają brak zagrożeń, a pełna paczka `Portable.zip` (`0/67`) jest w 100% czysta.
 
 <details>
-<summary><strong>Pokaż zrzuty ekranu ze skanów VirusTotal</strong></summary>
+<summary><strong>Pokaż zrzuty ekranu ze skanów VirusTotal (v3.8.2)</strong></summary>
 
-- **`Folden-v3.7.5-beta-Portable.zip` (0 / 66):**
+- **`Folden-v3.8.2-Portable.zip` (0 / 67):**
   ![VirusTotal Portable.zip](./assets/screenshots/vt-portable-zip.webp)
-- **`Folden.exe` (0 / 69):**
+- **`Folden.exe` (1 / 69):**
   ![VirusTotal Folden.exe](./assets/screenshots/vt-folden-exe.webp)
-- **`Folden-v3.7.5-beta-Setup.exe` (3 / 68):**
+- **`Folden-v3.8.2-Setup.exe` (1 / 55):**
   ![VirusTotal Setup.exe](./assets/screenshots/vt-setup-exe.webp)
 
 </details>
@@ -140,7 +145,7 @@ Komunikacja HTTPS z backendem Folden (`folden-license.folden.workers.dev`) ogran
 - **Strona projektu:** [dominadio.github.io/Folden.app](https://dominadio.github.io/Folden.app/)
 - **FAQ i pytania techniczne:** [FAQ.pl.md](FAQ.pl.md) ([English](FAQ.md))
 - **Polityka prywatności:** [folden-license.folden.workers.dev/privacy](https://folden-license.folden.workers.dev/privacy?lang=pl)
-- **Zamknięta Beta i licencje:** [folden-license.folden.workers.dev](https://folden-license.folden.workers.dev)
+- **Program Beta i licencje:** [folden-license.folden.workers.dev](https://folden-license.folden.workers.dev)
 - **Kontakt i wsparcie:** [folden.app@proton.me](mailto:folden.app@proton.me) (dostępny także w **Ustawienia → Pomoc**).
 
-Folden 3.8.0-beta jest oprogramowaniem własnościowym autorstwa **Dominadio**. Wydania przedpremierowe (beta) są udostępniane bezpłatnie wyłącznie do celów testowych i ewaluacyjnych na warunkach umowy Beta EULA dołączonej do aplikacji.
+Folden 3.8.2 jest oprogramowaniem własnościowym autorstwa **Dominadio**, udostępnianym na warunkach Umowy Licencyjnej Użytkownika Końcowego (EULA) dołączonej do aplikacji (obejmującej wersję Free, 14-dniowy Trial, licencje komercyjne Pro 3.x z 14-dniową gwarancją zwrotu oraz testy Beta).

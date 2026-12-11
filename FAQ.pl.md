@@ -6,7 +6,7 @@
 
 [![Language: English](https://img.shields.io/badge/Language-English-blue)](FAQ.md) [![Language: Polski](https://img.shields.io/badge/Język-Polski-red)](#)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64%2Fx86)-0078D7?logo=windows)
-![Wersja](https://img.shields.io/badge/Wersja-3.8.2-34d399)
+![Wersja](https://img.shields.io/badge/Wersja-3.8.3-34d399)
 
 ---
 
@@ -104,7 +104,7 @@ Logi `folden-RRRR-MM-DD.log` oraz `crash.log` zapisują się wyłącznie na Twoi
 ### Dlaczego Windows SmartScreen albo kilka skanerów na VirusTotal potrafi wyświetlić ostrzeżenie?
 Folden jest rozwijany niezależnie i nie jest jeszcze podpisany płatnym certyfikatem **EV Code Signing**. Z tego wynikają dwie typowe rzeczy przy nowych wydaniach:
 - **Windows Defender SmartScreen** może pokazać standardowe okno *„System Windows ochronił ten komputer”* (*Nieznany wydawca*) przy świeżym pliku wykonywalnym bez długiej historii pobrań. Aby uruchomić program, kliknij **Więcej informacji** → **Uruchom mimo to**.
-- Na **VirusTotal** dla **`v3.8.2`** pełna paczka **`Portable.zip`** uzyskuje czysty wynik **`0 / 67`**, **`Folden.exe`** uzyskuje **`1 / 69`** (pojedynczy alarm ML *SecureAge*), a **`Setup.exe`** uzyskuje **`1 / 55`** (pojedyncza heurystyka *Arctic Wolf* na wrapperze **Inno Setup**). Wszystkie główne antywirusy — Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes i CrowdStrike Falcon — raportują brak zagrożeń.
+- Na **VirusTotal** dla **`v3.8.3`** pełna paczka **`Portable.zip`** uzyskuje czysty wynik **`0 / 66`**, **`Folden.exe`** uzyskuje czysty wynik **`0 / 69`**, a **`Setup.exe`** uzyskuje **`4 / 68`** (fałszywe alarmy ML/heurystyczne *Arctic Wolf*, *DeepInstinct*, *SecureAge* i *Skyhigh (SWG)* na wrapperze **Inno Setup**). Wszystkie główne antywirusy — Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes i CrowdStrike Falcon — raportują brak zagrożeń.
 
 Przy każdym wydaniu publikuję oficjalne sumy kontrolne **SHA-256** (`SHA256SUMS.txt`) i bezpośrednie linki do raportów VirusTotal — każdy plik sprawdzisz lokalnie poleceniem `Get-FileHash <plik> -Algorithm SHA256`. Jeśli nie chcesz uruchamiać instalatora, wersja **Portable** nie wymaga instalacji.
 
@@ -182,7 +182,7 @@ Aktywna licencja Pro oraz Beta działa według polityki **soft-offline**:
 Tak. Możesz dezaktywować klucz na starym komputerze w **Ustawienia → Licencja**, a jeśli limit urządzeń jest już zajęty po awarii lub formacie, skorzystać z samoobsługowego przeniesienia licencji w aplikacji. Samodzielne przenoszenie bez uprzedniej dezaktywacji ma rozsądny limit roczny i karencję chroniącą przed współdzieleniem klucza. W wyjątkowych sytuacjach zawsze pomoże kontakt ze wsparciem.
 
 ### Jak działa bezpłatny Program Beta i nadchodzący zakup Pro 3.x?
-- **Wydania Stable (`v3.8.2`+)** są dostępne publicznie w GitHub Releases i na Folden.app — możesz korzystać z wersji **Folden Free** bez limitu czasu oraz opcjonalnie uruchomić **14-dniowy Trial Pro** w Ustawieniach (bez karty płatniczej).
+- **Wydania Stable (`v3.8.3`+)** są dostępne publicznie w GitHub Releases i na Folden.app — możesz korzystać z wersji **Folden Free** bez limitu czasu oraz opcjonalnie uruchomić **14-dniowy Trial Pro** w Ustawieniach (bez karty płatniczej).
 - **Zakup online Pro 3.x** (jednorazowa, wieczysta licencja 3.x na 1 lub 3 PC, obsługiwana przez sprzedawcę **Polar.sh** z **14-dniową gwarancją zwrotu**) ruszy wkrótce.
 - **Bezpłatny Program Beta:** na stronie [folden-license.folden.workers.dev](https://folden-license.folden.workers.dev) możesz zapisać się po imienny klucz Beta odblokowujący funkcje Pro w testach oraz pobieranie wydań z kanału Beta (na warunkach dołączonej Umowy Licencyjnej). Klucze Beta są imienne, nie wolno ich udostępniać i nie zamieniają się automatycznie w płatną licencję Pro.
 

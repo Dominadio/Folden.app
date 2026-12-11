@@ -1,4 +1,4 @@
-# Folden 3.8.2 ⚡
+# Folden 3.8.3 ⚡
 
 > **Lekki organizer pulpitu dla systemu Windows (0.0% CPU w spoczynku).**  
 > Grupuj skróty, pliki oraz żywe foldery z dysku w konfigurowalne, półprzezroczyste panele bezpośrednio na pulpicie („Foldeny”).  
@@ -6,9 +6,9 @@
 
 [![Language: English](https://img.shields.io/badge/Language-English-blue)](README.md) [![Language: Polski](https://img.shields.io/badge/J%C4%99zyk-Polski-red)](#)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64%2Fx86)-0078D7?logo=windows)
-![Wersja](https://img.shields.io/badge/Wersja-3.8.2%20Stable-34d399)
+![Wersja](https://img.shields.io/badge/Wersja-3.8.3%20Stable-34d399)
 [![Strona](https://img.shields.io/badge/Strona-Folden.app-5c9dff)](https://dominadio.github.io/Folden.app/)
-[![Pobierz](https://img.shields.io/badge/Pobierz-GitHub%20Releases-2e6ce6)](https://github.com/Dominadio/Folden.app/releases/tag/v3.8.2)
+[![Pobierz](https://img.shields.io/badge/Pobierz-GitHub%20Releases-2e6ce6)](https://github.com/Dominadio/Folden.app/releases/tag/v3.8.3)
 [![Program Beta](https://img.shields.io/badge/Program%20Beta-Popro%C5%9B%20o%20klucz-7b61ff)](https://folden-license.folden.workers.dev)
 
 ![Folden Organizer Pulpitu na Windows 11](./assets/screenshots/01-hero-desktop.webp)
@@ -42,10 +42,10 @@
 - **Windows 10** (wersja 1809 lub nowsza) albo **Windows 11** (64-bit lub 32-bit).
 - **.NET Framework 4.7.2 lub nowszy** (wbudowany domyślnie w Windows 10 i Windows 11).
 
-### Pobierz Folden `v3.8.2` (Stable — Free + 14-dniowy Trial Pro)
-Publiczne paczki Stable są publikowane bezpośrednio w **[GitHub Releases](https://github.com/Dominadio/Folden.app/releases/tag/v3.8.2)** oraz na stronie **[Folden.app](https://dominadio.github.io/Folden.app/)**:
-- **Instalator (`Folden-v3.8.2-Setup.exe`)** — instalacja dla bieżącego użytkownika bez uprawnień administratora, opcjonalny **Autostart z Windows** oraz bezproblemowe aktualizacje z zachowaniem układu.
-- **Wersja Portable (`Folden-v3.8.2-Portable.zip`)** — wypakuj w dowolne miejsce i uruchom `Folden.exe`; dzięki dołączonemu plikowi `portable.flag` wszystkie Foldeny, presety, kopie zapasowe, ustawienia i logi pozostają w folderze `Data\` bez wpisów w rejestrze Windows.
+### Pobierz Folden `v3.8.3` (Stable — Free + 14-dniowy Trial Pro)
+Publiczne paczki Stable są publikowane bezpośrednio w **[GitHub Releases](https://github.com/Dominadio/Folden.app/releases/tag/v3.8.3)** oraz na stronie **[Folden.app](https://dominadio.github.io/Folden.app/)**:
+- **Instalator (`Folden-v3.8.3-Setup.exe`)** — instalacja dla bieżącego użytkownika bez uprawnień administratora, opcjonalny **Autostart z Windows** oraz bezproblemowe aktualizacje z zachowaniem układu.
+- **Wersja Portable (`Folden-v3.8.3-Portable.zip`)** — wypakuj w dowolne miejsce i uruchom `Folden.exe`; dzięki dołączonemu plikowi `portable.flag` wszystkie Foldeny, presety, kopie zapasowe, ustawienia i logi pozostają w folderze `Data\` bez wpisów w rejestrze Windows.
 - **Sumy kontrolne (`SHA256SUMS.txt`)** — oficjalne skróty SHA-256 publikowane przy każdym wydaniu (`Get-FileHash <plik> -Algorithm SHA256`).
 
 > **Wskazówka Windows Defender SmartScreen:** Folden to niezależny projekt bez płatnego certyfikatu EV Code Signing, więc Windows może pokazać standardowe okno *„System Windows ochronił ten komputer”* przy świeżo opublikowanym pliku. Kliknij **Więcej informacji** → **Uruchom mimo to**, a opcjonalnie porównaj sumę SHA-256 z `SHA256SUMS.txt` i poniższymi skanami VirusTotal.
@@ -75,24 +75,24 @@ Sprzedaż online licencji Folden Pro 3.x (przez Polar.sh z 14-dniową gwarancją
 
 ---
 
-## 🛡️ Bezpieczeństwo i weryfikacja VirusTotal (`v3.8.2`)
+## 🛡️ Bezpieczeństwo i weryfikacja VirusTotal (`v3.8.3`)
 
 | Plik | Rozmiar | Wynik VirusTotal | SHA-256 i raport |
 | :--- | :--- | :--- | :--- |
-| **`Folden-v3.8.2-Portable.zip`** | `646.97 KB` | **0 / 67** (Czysty) | [`6b7b6d57fb69528a192a5e8da27109a1382abf476fec830c763830be8c85e9a4`](https://www.virustotal.com/gui/file/6b7b6d57fb69528a192a5e8da27109a1382abf476fec830c763830be8c85e9a4) |
-| **`Folden.exe`** | `715.00 KB` | **1 / 69** *(Fałszywy alarm ML)* | [`56079c54552eca7a1ea536428657f89e8c3a6b8a09f1aedea1704788b22458e9`](https://www.virustotal.com/gui/file/56079c54552eca7a1ea536428657f89e8c3a6b8a09f1aedea1704788b22458e9) |
-| **`Folden-v3.8.2-Setup.exe`** | `2.45 MB` | **1 / 55** *(Fałszywy alarm Inno Setup)* | [`6477df2657fa69caea3e0ce1a76e71b7b3588b512a8338ec9add7e3b0b42a705`](https://www.virustotal.com/gui/file/6477df2657fa69caea3e0ce1a76e71b7b3588b512a8338ec9add7e3b0b42a705) |
+| **`Folden-v3.8.3-Portable.zip`** | `681.33 KB` | **0 / 66** (Czysty) | [`d05d915d0bd87b3ef98d6e0d55907ef80aee33d07130b87286e4a2fab4330f76`](https://www.virustotal.com/gui/file/d05d915d0bd87b3ef98d6e0d55907ef80aee33d07130b87286e4a2fab4330f76) |
+| **`Folden.exe`** | `727.00 KB` | **0 / 69** (Czysty) | [`541509dbf7f22f7f775bfedf589478ca3f46fdd4dc36a649be23c99ec15e1d52`](https://www.virustotal.com/gui/file/541509dbf7f22f7f775bfedf589478ca3f46fdd4dc36a649be23c99ec15e1d52) |
+| **`Folden-v3.8.3-Setup.exe`** | `2.48 MB` | **4 / 68** *(Fałszywe alarmy)* | [`4c01845e5b86c665009dadcd3c3a6bd62e274e441ca00e8916255a210fbed1e9`](https://www.virustotal.com/gui/file/4c01845e5b86c665009dadcd3c3a6bd62e274e441ca00e8916255a210fbed1e9) |
 
-> **Wyjaśnienie skanów i SmartScreen:** Folden jest projektem niezależnym i nie posiada jeszcze płatnego certyfikatu EV Code Signing, dlatego 1 silnik ML (*SecureAge*) oznacza niepodpisany `Folden.exe` (`1/69`), a 1 silnik heurystyczny (*Arctic Wolf*) oznacza sam wrapper instalatora **Inno Setup** (`Setup.exe`: `1/55`). Wszystkie główne antywirusy (Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, Malwarebytes, CrowdStrike Falcon) zgłaszają brak zagrożeń, a pełna paczka `Portable.zip` (`0/67`) jest w 100% czysta.
+> **Wyjaśnienie skanów i SmartScreen:** Folden jest projektem niezależnym i nie posiada jeszcze płatnego certyfikatu EV Code Signing, dlatego 4 silniki ML/heurystyczne (*Arctic Wolf*, *DeepInstinct*, *SecureAge*, *Skyhigh (SWG)*) oznaczają sam wrapper instalatora **Inno Setup** (`Setup.exe`: `4/68`). Wszystkie główne antywirusy (Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, Malwarebytes, CrowdStrike Falcon) zgłaszają brak zagrożeń, a zarówno `Folden.exe` (`0/69`), jak i pełna paczka `Portable.zip` (`0/66`) są w 100% czyste.
 
 <details>
-<summary><strong>Pokaż zrzuty ekranu ze skanów VirusTotal (v3.8.2)</strong></summary>
+<summary><strong>Pokaż zrzuty ekranu ze skanów VirusTotal (v3.8.3)</strong></summary>
 
-- **`Folden-v3.8.2-Portable.zip` (0 / 67):**
+- **`Folden-v3.8.3-Portable.zip` (0 / 66):**
   ![VirusTotal Portable.zip](./assets/screenshots/vt-portable-zip.webp)
-- **`Folden.exe` (1 / 69):**
+- **`Folden.exe` (0 / 69):**
   ![VirusTotal Folden.exe](./assets/screenshots/vt-folden-exe.webp)
-- **`Folden-v3.8.2-Setup.exe` (1 / 55):**
+- **`Folden-v3.8.3-Setup.exe` (4 / 68):**
   ![VirusTotal Setup.exe](./assets/screenshots/vt-setup-exe.webp)
 
 </details>
@@ -148,4 +148,4 @@ Komunikacja HTTPS z backendem Folden (`folden-license.folden.workers.dev`) ogran
 - **Program Beta i licencje:** [folden-license.folden.workers.dev](https://folden-license.folden.workers.dev)
 - **Kontakt i wsparcie:** [folden.app@proton.me](mailto:folden.app@proton.me) (dostępny także w **Ustawienia → Pomoc**).
 
-Folden 3.8.2 jest oprogramowaniem własnościowym autorstwa **Dominadio**, udostępnianym na warunkach Umowy Licencyjnej Użytkownika Końcowego (EULA) dołączonej do aplikacji (obejmującej wersję Free, 14-dniowy Trial, licencje komercyjne Pro 3.x z 14-dniową gwarancją zwrotu oraz testy Beta).
+Folden 3.8.3 jest oprogramowaniem własnościowym autorstwa **Dominadio**, udostępnianym na warunkach Umowy Licencyjnej Użytkownika Końcowego (EULA) dołączonej do aplikacji (obejmującej wersję Free, 14-dniowy Trial, licencje komercyjne Pro 3.x z 14-dniową gwarancją zwrotu oraz testy Beta).

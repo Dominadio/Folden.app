@@ -63,58 +63,58 @@
       en: "Windows Task Manager confirming 0% CPU and ~27.5 MB RAM usage while idle."
     },
     {
-      src: "./assets/screenshots/vt-portable-zip.webp?v=3.8.2",
-      pl: "VirusTotal — Folden-v3.8.2-Portable.zip: 0 / 67 wykryć (czysty wynik ze wszystkich silników).",
-      en: "VirusTotal — Folden-v3.8.2-Portable.zip: 0 / 67 detections (clean across all security vendors)."
+      src: "./assets/screenshots/vt-portable-zip.webp?v=3.8.3",
+      pl: "VirusTotal — Folden-v3.8.3-Portable.zip: 0 / 66 wykryć (czysty wynik ze wszystkich silników).",
+      en: "VirusTotal — Folden-v3.8.3-Portable.zip: 0 / 66 detections (clean across all security vendors)."
     },
     {
-      src: "./assets/screenshots/vt-folden-exe.webp?v=3.8.2",
-      pl: "VirusTotal — Folden.exe (v3.8.2): 1 / 69 (pojedynczy fałszywy alarm ML SecureAge dla niepodpisanego pliku; Defender, ESET, BitDefender, Avast, AVG, CrowdStrike i Arctic Wolf: czysty).",
-      en: "VirusTotal — Folden.exe (v3.8.2): 1 / 69 (single generic ML false positive from SecureAge on unsigned binary; Defender, ESET, BitDefender, Avast, AVG, CrowdStrike, and Arctic Wolf report Undetected)."
+      src: "./assets/screenshots/vt-folden-exe.webp?v=3.8.3",
+      pl: "VirusTotal — Folden.exe (v3.8.3): 0 / 69 wykryć (czysty wynik ze wszystkich silników).",
+      en: "VirusTotal — Folden.exe (v3.8.3): 0 / 69 detections (clean across all security vendors)."
     },
     {
-      src: "./assets/screenshots/vt-setup-exe.webp?v=3.8.2",
-      pl: "VirusTotal — Folden-v3.8.2-Setup.exe: 1 / 55 (pojedynczy fałszywy alarm heurystyczny Arctic Wolf dla niepodpisanego instalatora Inno Setup; Defender, ESET, BitDefender, Malwarebytes i CrowdStrike: czysty).",
-      en: "VirusTotal — Folden-v3.8.2-Setup.exe: 1 / 55 (single heuristic false positive from Arctic Wolf on unsigned Inno Setup wrapper; Defender, ESET, BitDefender, Malwarebytes, and CrowdStrike report Undetected)."
+      src: "./assets/screenshots/vt-setup-exe.webp?v=3.8.3",
+      pl: "VirusTotal — Folden-v3.8.3-Setup.exe: 4 / 68 (fałszywe alarmy heurystyczne/ML dla niepodpisanego instalatora Inno Setup: Arctic Wolf, DeepInstinct, SecureAge, Skyhigh SWG; Defender, ESET, BitDefender, Avast, AVG i CrowdStrike: czysty).",
+      en: "VirusTotal — Folden-v3.8.3-Setup.exe: 4 / 68 (heuristic/ML false positives on unsigned Inno Setup wrapper: Arctic Wolf, DeepInstinct, SecureAge, Skyhigh SWG; Defender, ESET, BitDefender, Avast, AVG, and CrowdStrike report Undetected)."
     }
   ];
 
   var VT_SCANS = {
     portable: {
-      src: "./assets/screenshots/vt-portable-zip.webp?v=3.8.2",
-      sha256: "6b7b6d57fb69528a192a5e8da27109a1382abf476fec830c763830be8c85e9a4",
-      vtUrl: "https://www.virustotal.com/gui/file/6b7b6d57fb69528a192a5e8da27109a1382abf476fec830c763830be8c85e9a4",
-      meta: "Folden-v3.8.2-Portable.zip • 646.97 KB",
+      src: "./assets/screenshots/vt-portable-zip.webp?v=3.8.3",
+      sha256: "d05d915d0bd87b3ef98d6e0d55907ef80aee33d07130b87286e4a2fab4330f76",
+      vtUrl: "https://www.virustotal.com/gui/file/d05d915d0bd87b3ef98d6e0d55907ef80aee33d07130b87286e4a2fab4330f76",
+      meta: "Folden-v3.8.3-Portable.zip • 681.33 KB",
       slideIndex: 9,
       badgeKind: "ok",
-      badgePl: "0 / 67 – Czysty",
-      badgeEn: "0 / 67 – Clean",
-      notePl: "Kompletna paczka Portable (.zip) gotowa do uruchomienia bez instalacji uzyskała czysty wynik 0 / 67 ze wszystkich silników antywirusowych.",
-      noteEn: "The zero-install Portable (.zip) package achieved a clean 0 / 67 result across all security vendors."
+      badgePl: "0 / 66 – Czysty",
+      badgeEn: "0 / 66 – Clean",
+      notePl: "Kompletna paczka Portable (.zip) gotowa do uruchomienia bez instalacji uzyskała czysty wynik 0 / 66 ze wszystkich silników antywirusowych.",
+      noteEn: "The zero-install Portable (.zip) package achieved a clean 0 / 66 result across all security vendors."
     },
     exe: {
-      src: "./assets/screenshots/vt-folden-exe.webp?v=3.8.2",
-      sha256: "56079c54552eca7a1ea536428657f89e8c3a6b8a09f1aedea1704788b22458e9",
-      vtUrl: "https://www.virustotal.com/gui/file/56079c54552eca7a1ea536428657f89e8c3a6b8a09f1aedea1704788b22458e9",
-      meta: "Folden.exe • 715.00 KB",
+      src: "./assets/screenshots/vt-folden-exe.webp?v=3.8.3",
+      sha256: "541509dbf7f22f7f775bfedf589478ca3f46fdd4dc36a649be23c99ec15e1d52",
+      vtUrl: "https://www.virustotal.com/gui/file/541509dbf7f22f7f775bfedf589478ca3f46fdd4dc36a649be23c99ec15e1d52",
+      meta: "Folden.exe • 727.00 KB",
       slideIndex: 10,
-      badgeKind: "warn",
-      badgePl: "1 / 69 – Fałszywy alarm ML",
-      badgeEn: "1 / 69 – Generic ML false positive",
-      notePl: "68 z 69 silników — w tym Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, CrowdStrike Falcon, Arctic Wolf i DeepInstinct — zgłasza brak zagrożeń. Pojedynczy alarm ML (SecureAge) wynika z braku płatnego certyfikatu EV Code Signing.",
-      noteEn: "68 of 69 security vendors — including Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, CrowdStrike Falcon, Arctic Wolf, and DeepInstinct — report Undetected. The single generic ML flag (SecureAge) is caused by the unsigned executable."
+      badgeKind: "ok",
+      badgePl: "0 / 69 – Czysty",
+      badgeEn: "0 / 69 – Clean",
+      notePl: "Główny plik wykonywalny Folden.exe uzyskał w 100% czysty wynik 0 / 69 ze wszystkich 69 silników antywirusowych (w tym Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, CrowdStrike Falcon, Arctic Wolf i DeepInstinct).",
+      noteEn: "The main Folden.exe executable achieved a 100% clean 0 / 69 result across all 69 security vendors (including Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, CrowdStrike Falcon, Arctic Wolf, and DeepInstinct)."
     },
     setup: {
-      src: "./assets/screenshots/vt-setup-exe.webp?v=3.8.2",
-      sha256: "6477df2657fa69caea3e0ce1a76e71b7b3588b512a8338ec9add7e3b0b42a705",
-      vtUrl: "https://www.virustotal.com/gui/file/6477df2657fa69caea3e0ce1a76e71b7b3588b512a8338ec9add7e3b0b42a705",
-      meta: "Folden-v3.8.2-Setup.exe • 2.45 MB",
+      src: "./assets/screenshots/vt-setup-exe.webp?v=3.8.3",
+      sha256: "4c01845e5b86c665009dadcd3c3a6bd62e274e441ca00e8916255a210fbed1e9",
+      vtUrl: "https://www.virustotal.com/gui/file/4c01845e5b86c665009dadcd3c3a6bd62e274e441ca00e8916255a210fbed1e9",
+      meta: "Folden-v3.8.3-Setup.exe • 2.48 MB",
       slideIndex: 11,
       badgeKind: "warn",
-      badgePl: "1 / 55 – Fałszywy alarm Inno Setup",
-      badgeEn: "1 / 55 – Heuristic false positive",
-      notePl: "Instalator nie ma jeszcze płatnego certyfikatu EV Code Signing, dlatego 1 silnik heurystyczny (Arctic Wolf) oznacza sam wrapper Inno Setup. Główne silniki (Windows Defender, BitDefender, ESET-NOD32, Malwarebytes, CrowdStrike Falcon, Fortinet) zgłaszają brak zagrożeń, a paczka Portable.zip (0 / 67) jest w 100% czysta.",
-      noteEn: "The installer is not yet EV code-signed, so 1 generic heuristic engine (Arctic Wolf) flags the Inno Setup wrapper. Major engines (Windows Defender, BitDefender, ESET-NOD32, Malwarebytes, CrowdStrike Falcon, Fortinet) report Undetected, and Portable.zip (0 / 67) scores 100% clean."
+      badgePl: "4 / 68 – Fałszywe alarmy Inno Setup",
+      badgeEn: "4 / 68 – Inno Setup false positives",
+      notePl: "Instalator nie ma jeszcze płatnego certyfikatu EV Code Signing, dlatego 4 silniki ML/heurystyczne (Arctic Wolf, DeepInstinct, SecureAge, Skyhigh SWG) oznaczają sam wrapper Inno Setup. Główne silniki (Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, Malwarebytes, CrowdStrike Falcon) zgłaszają brak zagrożeń, a zarówno Folden.exe (0 / 69), jak i Portable.zip (0 / 66) są w 100% czyste.",
+      noteEn: "The installer is not yet EV code-signed, so 4 generic ML/heuristic engines (Arctic Wolf, DeepInstinct, SecureAge, Skyhigh SWG) flag the Inno Setup wrapper. Major engines (Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, Malwarebytes, CrowdStrike Falcon) report Undetected, and both Folden.exe (0 / 69) and Portable.zip (0 / 66) score 100% clean."
     }
   };
 
@@ -165,10 +165,10 @@
         aEn: "Folden is an independent project without a paid EV Code Signing certificate yet. For newly published executables without broad download reputation, Windows Defender SmartScreen may display its standard \"Windows protected your PC\" (Unknown publisher) prompt. Click \"More info\" → \"Run anyway\" to proceed. You can verify the file's SHA-256 checksum beforehand with PowerShell Get-FileHash against the official SHA256SUMS.txt and the VirusTotal reports above."
       },
       {
-        qPl: "Dlaczego na VirusTotal pojawiają się pojedyncze fałszywe alarmy (Setup.exe 1/55, Folden.exe 1/69), skoro Portable.zip (0/67) jest czysty?",
-        aPl: "Folden nie posiada jeszcze płatnego certyfikatu EV Code Signing, dlatego pojedynczy silnik ML/heurystyczny potrafi oznaczyć niepodpisany plik binarny (SecureAge) lub wrapper instalatora Inno Setup (Arctic Wolf). Wszystkie główne antywirusy — Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes i CrowdStrike Falcon — raportują brak zagrożeń, a pełna paczka Portable.zip (0 / 67) jest w 100% czysta. Wbudowany aktualizator dodatkowo weryfikuje sumy SHA-256 każdej pobranej paczki.",
-        qEn: "Why do Setup.exe (1/55) and Folden.exe (1/69) show isolated VirusTotal flags while Portable.zip (0/67) is clean?",
-        aEn: "Folden is not yet signed with a paid EV Code Signing certificate, so an isolated ML/heuristic engine occasionally flags the unsigned binary (SecureAge) or Inno Setup wrapper (Arctic Wolf). All major vendors — Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes, and CrowdStrike Falcon — report Undetected, and Portable.zip (0 / 67) scores 100% clean. The built-in updater also verifies SHA-256 checksums for every download."
+        qPl: "Dlaczego na VirusTotal pojawiają się pojedyncze fałszywe alarmy dla Setup.exe (4/68), skoro Folden.exe (0/69) i Portable.zip (0/66) są czyste?",
+        aPl: "Folden nie posiada jeszcze płatnego certyfikatu EV Code Signing, dlatego kilka silników ML/heurystycznych (Arctic Wolf, DeepInstinct, SecureAge, Skyhigh SWG) potrafi oznaczyć sam wrapper instalatora Inno Setup. Wszystkie główne antywirusy — Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes i CrowdStrike Falcon — raportują brak zagrożeń, a zarówno Folden.exe (0 / 69), jak i pełna paczka Portable.zip (0 / 66) są w 100% czyste. Wbudowany aktualizator dodatkowo weryfikuje sumy SHA-256 każdej pobranej paczki.",
+        qEn: "Why does Setup.exe (4/68) show isolated VirusTotal flags while Folden.exe (0/69) and Portable.zip (0/66) are clean?",
+        aEn: "Folden is not yet signed with a paid EV Code Signing certificate, so a few generic ML/heuristic engines (Arctic Wolf, DeepInstinct, SecureAge, Skyhigh SWG) occasionally flag the Inno Setup installer wrapper. All major vendors — Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes, and CrowdStrike Falcon — report Undetected, while both Folden.exe (0 / 69) and Portable.zip (0 / 66) score 100% clean. The built-in updater also verifies SHA-256 checksums for every download."
       },
       {
         qPl: "Jak Folden chroni konfigurację i obsługuje wiele monitorów oraz długie ścieżki?",
@@ -442,11 +442,11 @@
       navPricing: "Free vs Pro",
       navFaq: "FAQ",
       navBetaProgram: "Program Beta",
-      navCta: "Pobierz v3.8.2",
-      heroEyebrow: "Folden v3.8.2 Stable • Windows 10 / 11 • 0.0% CPU w spoczynku",
+      navCta: "Pobierz v3.8.3",
+      heroEyebrow: "Folden v3.8.3 Stable • Windows 10 / 11 • 0.0% CPU w spoczynku",
       heroHeading: "Porządek na pulpicie w\u00A0półprzezroczystych Foldenach",
       heroLead: "Grupuj skróty, pliki i\u00A0foldery z\u00A0dysku w\u00A0osobno stylowanych Foldenach ze szkłem Acrylic i\u00A0Aero. W\u00A0spoczynku zużywa 0.0% CPU, a\u00A0skrót Alt\u00A0+\u00A0~ przywołuje pulpit nad każde okno.",
-      heroBtnSetup: "Pobierz Setup.exe (v3.8.2)",
+      heroBtnSetup: "Pobierz Setup.exe (v3.8.3)",
       heroBtnPortable: "Wersja Portable (.zip)",
       heroReleasesLink: "GitHub Releases & SHA256SUMS.txt ↗",
       heroBtnCompare: "Zobacz porównanie Przed / Po",
@@ -511,8 +511,8 @@
       statDisk: "Użycia dysku w tle",
       statPort: "Setup bez admina lub .zip",
       perfPrivacy: "Kopie zapasowe konfiguracji (.foldenbackup) zapisujesz lokalnie, logi diagnostyczne maskują ścieżki %USERPROFILE% i klucze, a komunikacja sieciowa ogranicza się wyłącznie do opcjonalnej licencji i aktualizacji SHA-256.",
-      secTitle: "Bezpieczeństwo i\u00A0skany VirusTotal (v3.8.2)",
-      secSub: "Transparentne wyniki skanów dla wydania v3.8.2 (Portable, Folden.exe i Setup.exe) wraz z sumami SHA-256.",
+      secTitle: "Bezpieczeństwo i\u00A0skany VirusTotal (v3.8.3)",
+      secSub: "Transparentne wyniki skanów dla wydania v3.8.3 (Portable, Folden.exe i Setup.exe) wraz z sumami SHA-256.",
       vtCopySha: "Kopiuj SHA-256",
       vtCopiedSha: "Skopiowano ✓",
       vtOpenLink: "Otwórz w VirusTotal ↗",
@@ -526,9 +526,9 @@
       freeBadge: "Zawsze za darmo",
       proBadge: "1 lub 3 urządzenia • Jednorazowo 3.x",
       compareFootnote: "Bezpieczna degradacja: po zakończeniu 14-dniowego Triala lub dezaktywacji Pro Twoje pliki i ustawienia pozostają bezpiecznie na dysku – funkcje Pro jedynie wstrzymują działanie do czasu ponownej aktywacji.",
-      ctaTitle: "Pobierz Stable v3.8.2 lub testuj Pro bezpłatnie w\u00A0programie Beta",
+      ctaTitle: "Pobierz Stable v3.8.3 lub testuj Pro bezpłatnie w\u00A0programie Beta",
       ctaSub: "Korzystaj z darmowej wersji Free i opcjonalnego 14-dniowego Triala Pro. Zakup Pro 3.x (Polar.sh, 14 dni zwrotu) ruszy wkrótce — tymczasem możesz też odebrać darmowy klucz Beta.",
-      ctaBtnDownload: "Pobierz v3.8.2",
+      ctaBtnDownload: "Pobierz v3.8.3",
       ctaBtnBeta: "Poproś o klucz beta",
       ctaBtnBuy: "Warianty Pro",
       faqTitle: "Najczęściej zadawane pytania",
@@ -577,11 +577,11 @@
       navPricing: "Free vs Pro",
       navFaq: "FAQ",
       navBetaProgram: "Beta Program",
-      navCta: "Download v3.8.2",
-      heroEyebrow: "Folden v3.8.2 Stable • Windows 10 / 11 • 0.0% CPU idle",
+      navCta: "Download v3.8.3",
+      heroEyebrow: "Folden v3.8.3 Stable • Windows 10 / 11 • 0.0% CPU idle",
       heroHeading: "Keep your desktop tidy in translucent glass Foldens",
       heroLead: "Group shortcuts, files, and disk folders in individually styled Acrylic and Aero Foldens. Uses 0.0% CPU while idle and summons above any window with Alt\u00A0+\u00A0~.",
-      heroBtnSetup: "Download Setup.exe (v3.8.2)",
+      heroBtnSetup: "Download Setup.exe (v3.8.3)",
       heroBtnPortable: "Portable build (.zip)",
       heroReleasesLink: "GitHub Releases & SHA256SUMS.txt ↗",
       heroBtnCompare: "See Before / After",
@@ -646,8 +646,8 @@
       statDisk: "Background disk I/O",
       statPort: "No-admin Setup or .zip",
       perfPrivacy: "Export local .foldenbackup snapshots anytime, keep redacted diagnostic logs on disk, and rely on minimal HTTPS calls strictly for optional licensing and SHA-256 verified updates.",
-      secTitle: "Security & VirusTotal verification (v3.8.2)",
-      secSub: "Transparent scan results for v3.8.2 (Portable, Folden.exe, and Setup.exe) with full SHA-256 checksums.",
+      secTitle: "Security & VirusTotal verification (v3.8.3)",
+      secSub: "Transparent scan results for v3.8.3 (Portable, Folden.exe, and Setup.exe) with full SHA-256 checksums.",
       vtCopySha: "Copy SHA-256",
       vtCopiedSha: "Copied ✓",
       vtOpenLink: "Open on VirusTotal ↗",
@@ -661,9 +661,9 @@
       freeBadge: "Always free",
       proBadge: "1 or 3 devices • One-time 3.x",
       compareFootnote: "Non-destructive downgrade: if your 14-day Trial ends or Pro is deactivated, your files and saved settings stay safely on disk – Pro features simply pause until re-activated.",
-      ctaTitle: "Download Stable v3.8.2 or test Pro free in the Beta program",
+      ctaTitle: "Download Stable v3.8.3 or test Pro free in the Beta program",
       ctaSub: "Use the Free edition and the opt-in 14-day Pro Trial today. Pro 3.x checkout (via Polar.sh with a 14-day refund policy) is coming soon — or grab a free Beta key in the meantime.",
-      ctaBtnDownload: "Download v3.8.2",
+      ctaBtnDownload: "Download v3.8.3",
       ctaBtnBeta: "Request a Beta key",
       ctaBtnBuy: "Pro tiers",
       faqTitle: "Frequently asked questions",

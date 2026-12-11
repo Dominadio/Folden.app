@@ -6,7 +6,7 @@
 
 [![Language: English](https://img.shields.io/badge/Language-English-blue)](#) [![Language: Polski](https://img.shields.io/badge/Język-Polski-red)](FAQ.pl.md)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64%2Fx86)-0078D7?logo=windows)
-![Version](https://img.shields.io/badge/Version-3.8.2-34d399)
+![Version](https://img.shields.io/badge/Version-3.8.3-34d399)
 
 ---
 
@@ -104,7 +104,7 @@ Logs (`folden-YYYY-MM-DD.log` and `crash.log`) stay strictly on your machine and
 ### Why might Windows SmartScreen or a few VirusTotal engines show a warning?
 Folden is an independently developed project and is not yet signed with a paid **EV Code Signing** certificate, which leads to two common effects on fresh releases:
 - **Windows Defender SmartScreen** may show its standard *"Windows protected your PC"* (*Unknown publisher*) prompt for newly published executables that have not built broad download reputation yet. Click **More info** → **Run anyway** to proceed.
-- On **VirusTotal** for **`v3.8.2`**, **`Portable.zip`** scores **`0 / 67`** (100% clean), **`Folden.exe`** scores **`1 / 69`** (single generic ML flag from *SecureAge*), and **`Setup.exe`** scores **`1 / 55`** (single heuristic flag from *Arctic Wolf* on the **Inno Setup** wrapper). All major security vendors — including Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes, and CrowdStrike Falcon — report **Undetected**.
+- On **VirusTotal** for **`v3.8.3`**, **`Portable.zip`** scores **`0 / 66`** (100% clean), **`Folden.exe`** scores **`0 / 69`** (100% clean), and **`Setup.exe`** scores **`4 / 68`** (generic ML/heuristic flags from *Arctic Wolf*, *DeepInstinct*, *SecureAge*, and *Skyhigh (SWG)* on the **Inno Setup** wrapper). All major security vendors — including Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes, and CrowdStrike Falcon — report **Undetected**.
 
 Every release publishes official **SHA-256** checksums (`SHA256SUMS.txt`) alongside direct links to VirusTotal reports so you can verify files locally with `Get-FileHash <file> -Algorithm SHA256`. If you prefer not to run an installer wrapper, the **Portable** archive requires no installation.
 
@@ -182,7 +182,7 @@ Active Pro and Beta licenses follow a **soft-offline policy**:
 Yes. You can deactivate your key on the old machine in **Settings → License**, or use built-in self-service transfer inside the app if your device limit is already full after a hardware failure or OS wipe. Self-service transfers without prior deactivation carry a fair annual cap and cooldown to prevent key sharing. Support is always available for edge cases.
 
 ### How do the Free Beta Program and upcoming Pro 3.x purchases work?
-- **Stable releases (`v3.8.2`+)** are publicly downloadable on GitHub Releases and Folden.app — you can use **Folden Free** indefinitely and optionally activate the **14-day Pro Trial** inside Settings with no credit card required.
+- **Stable releases (`v3.8.3`+)** are publicly downloadable on GitHub Releases and Folden.app — you can use **Folden Free** indefinitely and optionally activate the **14-day Pro Trial** inside Settings with no credit card required.
 - **Online Pro 3.x checkout** (one-time perpetual 3.x license for 1 or 3 PCs, handled by Merchant of Record **Polar.sh** with a **14-day refund policy**) is coming soon.
 - **Free Beta Program:** you can request a personal Beta key at [folden-license.folden.workers.dev](https://folden-license.folden.workers.dev) to test Pro features and unlock Beta-channel downloads under the bundled EULA. Beta keys are personal, non-shareable, and do not automatically convert into paid commercial licenses unless granted separately.
 

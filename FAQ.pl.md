@@ -6,7 +6,7 @@
 
 [![Language: English](https://img.shields.io/badge/Language-English-blue)](FAQ.md) [![Language: Polski](https://img.shields.io/badge/Język-Polski-red)](#)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64%2Fx86)-0078D7?logo=windows)
-![Wersja](https://img.shields.io/badge/Wersja-3.8.3-34d399)
+![Wersja](https://img.shields.io/badge/Wersja-3.8.4-34d399)
 
 ---
 
@@ -72,7 +72,7 @@ Folden rozpoznaje pliki chmurowe OneDrive typu Files On-Demand:
 ## 3. Prywatność i komunikacja z serwerem
 
 ### Czy Folden wysyła na serwer moje pliki, nazwy folderów lub układ pulpitu?
-**Nigdy.** Folden działa w modelu **local-first**. Twoje pliki, zawartość folderów, nazwy i układ Foldenów, własne motywy, reguły, schowek oraz lokalne logi diagnostyczne nigdy nie opuszczają komputera.
+**Nigdy.** Folden działa w modelu **local-first**. Twoje pliki, zawartość folderów, nazwy i układ Foldenów, własne motywy, reguły oraz schowek nigdy nie opuszczają komputera. Lokalne logi diagnostyczne nigdy nie są wysyłane automatycznie (zredagowany wycinek może zostać dołączony wyłącznie wtedy, gdy sam otworzysz formularz zgłaszania błędu i zaznaczysz pole opt-in, domyślnie odznaczone, z podglądem tekstu).
 
 ### Kiedy dokładnie Folden łączy się z internetem i jakie dane wysyła?
 Cała komunikacja idzie wyłącznie po szyfrowanym **HTTPS** z TLS 1.2+ do backendu Folden w infrastrukturze Cloudflare (`folden-license.folden.workers.dev`) i obejmuje tylko niezbędne minimum techniczne:
@@ -83,6 +83,7 @@ Cała komunikacja idzie wyłącznie po szyfrowanym **HTTPS** z TLS 1.2+ do backe
 | **14-dniowy Trial** | Wyłącznie po ręcznym uruchomieniu Triala albo przy pasywnym sprawdzeniu statusu, gdy włączone są auto-aktualizacje | Hash **SHA-256** identyfikatora sprzętowego, wersja aplikacji, kanał. |
 | **Aktywacja, przeniesienie, walidacja lub dezaktywacja licencji** | Ręcznie w **Ustawienia → Licencja** oraz okresowa walidacja w tle co 14 dni dla aktywnego klucza | Klucz licencyjny, techniczny identyfikator instancji, hash **SHA-256** identyfikatora sprzętowego, wersja aplikacji. Przy aktywacji i przenoszeniu także nazwa komputera Windows, żeby łatwo rozpoznać własne maszyny. |
 | **Pobieranie aktualizacji** | Wyłącznie na żądanie użytkownika | Kanał, wersja i hash SHA-256. Publiczny kanał **Stable** nie wymaga klucza licencyjnego; gdy wydanie wymaga autoryzacji (np. kanał **Beta**), przesyłany jest wyłącznie jednokierunkowy **hash SHA-256** klucza oraz krótkotrwały podpis czasowy **HMAC-SHA256** (`±900 s`, albo tymczasowy `download_token` na stronie WWW) **wyłącznie po HTTPS do zaufanego serwera Folden** (nigdy surowy klucz i nigdy przy przekierowaniach do zewnętrznych domen). |
+| **Zgłaszanie błędu / Feedback w aplikacji** | Wyłącznie po ręcznym wysłaniu z **Ustawienia → Pomoc** lub menu zasobnika | Kategoria, temat, opis, opcjonalny e-mail do kontaktu, metadane techniczne (wersja aplikacji, kanał, typ licencji, wersja Windows, język, tryb Portable, jednokierunkowy hash **SHA-256** urządzenia) oraz (**wyłącznie jeśli sam zaznaczysz opcję opt-in**) zredagowany wycinek lokalnych logów diagnostycznych (z podglądem przed wysłaniem). |
 
 ### Czy mogę całkowicie wyłączyć ruch sieciowy w tle?
 Tak. Wyłączenie automatycznego sprawdzania aktualizacji w **Ustawienia → System** zatrzymuje **cały ruch sieciowy w tle** - sprawdzanie aktualizacji, synchronizację urządzenia, pasywne sprawdzanie Triala oraz okresową walidację klucza Pro lub Beta. Po wyłączeniu tej opcji aplikacja łączy się z siecią wyłącznie wtedy, gdy sam wywołasz akcję ręcznie w Ustawieniach, na przykład przy pobieraniu aktualizacji, aktywacji albo przenoszeniu licencji.
@@ -92,10 +93,10 @@ Tak. Wyłączenie automatycznego sprawdzania aktualizacji w **Ustawienia → Sys
 
 ### Jak chroniony jest mój adres IP i identyfikator sprzętowy?
 - **Identyfikator komputera:** przed wysłaniem aplikacja liczy jednokierunkowy skrót kryptograficzny **SHA-256** z systemowego identyfikatora maszyny Windows. Surowy identyfikator nigdy nie jest wysyłany.
-- **Adres IP:** w bazie aplikacji serwer zapisuje wyłącznie skrócony, jednokierunkowy hash **SHA-256** adresu IP na potrzeby limitowania żądań i ochrony przed nadużyciami. Surowe adresy IP nie trafiają do bazy aplikacji, a standardowe metadane połączenia są przetwarzane wyłącznie tranzytowo przez sieć Cloudflare.
+- **Adres IP:** w bazie aplikacji serwer zapisuje wyłącznie solony, jednokierunkowy skrót kryptograficzny (**HMAC-SHA256**) adresu IP na potrzeby limitowania żądań i ochrony przed nadużyciami. Surowe adresy IP nie trafiają do bazy aplikacji, parametry query string są redagowane w logach Cloudflare, a standardowe metadane połączenia są przetwarzane wyłącznie tranzytowo.
 
 ### Czy lokalne logi w `Logs\` są bezpieczne przy zgłaszaniu błędu?
-Logi `folden-RRRR-MM-DD.log` oraz `crash.log` zapisują się wyłącznie na Twoim dysku i nigdy nie są wysyłane automatycznie. Mechanizm logowania sam pomija nazwę komputera i użytkownika w podsumowaniu środowiska, maskuje ścieżki `%USERPROFILE%` oraz klucze licencyjne, rotuje pliki po `2 MB` i usuwa archiwalne logi po 14 dniach. Możesz je podejrzeć albo wyczyścić jednym kliknięciem w **Ustawienia → System → Diagnostyka i logi**.
+Logi `folden-RRRR-MM-DD.log` oraz `crash.log` zapisują się wyłącznie na Twoim dysku i **nigdy nie są wysyłane automatycznie** (checkbox w formularzu Feedback jest domyślnie odznaczony). Przed podglądem lub dobrowolnym wysłaniem Folden automatycznie usuwa nazwę komputera i użytkownika, ścieżki `%USERPROFILE%`, innych dysków i udziałów sieciowych UNC, nazwy własnych Foldenów, adresy e-mail (poza adresem wsparcia) oraz klucze licencyjne, rotuje pliki po `2 MB` i usuwa archiwalne logi po 14 dniach. Możesz je podejrzeć albo wyczyścić jednym kliknięciem w **Ustawienia → System → Diagnostyka i logi**.
 
 ---
 
@@ -104,7 +105,7 @@ Logi `folden-RRRR-MM-DD.log` oraz `crash.log` zapisują się wyłącznie na Twoi
 ### Dlaczego Windows SmartScreen albo kilka skanerów na VirusTotal potrafi wyświetlić ostrzeżenie?
 Folden jest rozwijany niezależnie i nie jest jeszcze podpisany płatnym certyfikatem **EV Code Signing**. Z tego wynikają dwie typowe rzeczy przy nowych wydaniach:
 - **Windows Defender SmartScreen** może pokazać standardowe okno *„System Windows ochronił ten komputer”* (*Nieznany wydawca*) przy świeżym pliku wykonywalnym bez długiej historii pobrań. Aby uruchomić program, kliknij **Więcej informacji** → **Uruchom mimo to**.
-- Na **VirusTotal** dla **`v3.8.3`** pełna paczka **`Portable.zip`** uzyskuje czysty wynik **`0 / 66`**, **`Folden.exe`** uzyskuje czysty wynik **`0 / 69`**, a **`Setup.exe`** uzyskuje **`4 / 68`** (fałszywe alarmy ML/heurystyczne *Arctic Wolf*, *DeepInstinct*, *SecureAge* i *Skyhigh (SWG)* na wrapperze **Inno Setup**). Wszystkie główne antywirusy (Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes i CrowdStrike Falcon) raportują brak zagrożeń.
+- Na **VirusTotal** dla **`v3.8.4`** pełna paczka **`Portable.zip`** uzyskuje czysty wynik **`0 / 66`**, **`Folden.exe`** uzyskuje czysty wynik **`0 / 69`**, a **`Setup.exe`** uzyskuje **`4 / 69`** (fałszywe alarmy ML/heurystyczne *Arctic Wolf*, *DeepInstinct*, *SecureAge* i *Skyhigh (SWG)* na wrapperze **Inno Setup**). Wszystkie główne antywirusy (Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes i CrowdStrike Falcon) raportują brak zagrożeń.
 
 Przy każdym wydaniu publikuję oficjalne sumy kontrolne **SHA-256** (`SHA256SUMS.txt`) i bezpośrednie linki do raportów VirusTotal. Każdy plik sprawdzisz lokalnie poleceniem `Get-FileHash <plik> -Algorithm SHA256`. Jeśli nie chcesz uruchamiać instalatora, wersja **Portable** nie wymaga instalacji.
 
@@ -159,7 +160,7 @@ Program działa w modelu ściśle sterowanym zdarzeniami, bez ciągłego odpytyw
 Metadane Foldenów, presety, dziennik reguł i pliki `.foldenbackup` są zapisywane **atomowo**: najpierw do pliku tymczasowego z wymuszeniem zrzutu na dysk, a potem przez atomową podmianę z zachowaniem kopii cienia `.bak`. Jeśli główny plik ucierpi podczas awarii prądu, Folden automatycznie odzyskuje układ z kopii `.bak` przy kolejnym starcie.
 
 ### Czy kod źródłowy jest otwarty? Jakie jest pochodzenie projektu?
-Folden jest oprogramowaniem własnościowym autorstwa **Dominadio**. Wybrane niskopoziomowe koncepcje i komponenty, w tym dziedzictwo architektoniczne otwartego projektu *NoFences 1.8* na licencji MIT oraz *ShellContextMenu* na licencji CPOL 1.02, są używane zgodnie z ich licencjami i opisane w dołączonym do aplikacji pliku `THIRD_PARTY_LICENSES.md`.
+Folden jest oprogramowaniem własnościowym autorstwa **Dominadio**. Wybrane niskopoziomowe koncepcje i komponenty, w tym dziedzictwo architektoniczne otwartego projektu *NoFences 1.8* na licencji MIT, *ShellContextMenu* na licencji CPOL 1.02 oraz *Google Material Icons* (Apache License 2.0), są używane zgodnie z ich licencjami i opisane w pliku [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
 ---
 
@@ -182,7 +183,7 @@ Aktywna licencja Pro oraz Beta działa według polityki **soft-offline**:
 Tak. Możesz dezaktywować klucz na starym komputerze w **Ustawienia → Licencja**, a jeśli limit urządzeń jest już zajęty po awarii lub formacie, skorzystać z samoobsługowego przeniesienia licencji w aplikacji. Samodzielne przenoszenie bez uprzedniej dezaktywacji ma rozsądny limit roczny i karencję chroniącą przed współdzieleniem klucza. W wyjątkowych sytuacjach zawsze pomoże kontakt ze wsparciem.
 
 ### Jak działa bezpłatny Program Beta i nadchodzący zakup Pro 4.x?
-- **Wydania Stable (`v3.8.3`+)** są dostępne publicznie w GitHub Releases i na Folden.app. Możesz korzystać z wersji **Folden Free** bez limitu czasu oraz opcjonalnie uruchomić **14-dniowy Trial Pro** w Ustawieniach bez podawania karty płatniczej.
+- **Wydania Stable (`v3.8.4`+)** są dostępne publicznie w GitHub Releases i na Folden.app. Możesz korzystać z wersji **Folden Free** bez limitu czasu oraz opcjonalnie uruchomić **14-dniowy Trial Pro** w Ustawieniach bez podawania karty płatniczej.
 - **Zakup online Pro 4.x** ruszy wkrótce: to jednorazowa, wieczysta licencja na całą serię 4.x dla 1 lub 3 urządzeń, obsługiwana przez sprzedawcę **Polar.sh** z **14-dniową gwarancją zwrotu**. Obecna seria `3.8.x` zaktualizuje się automatycznie do wydania `4.0` przez wbudowany aktualizator.
 - **Bezpłatny Program Beta:** na stronie [folden-license.folden.workers.dev](https://folden-license.folden.workers.dev) możesz zapisać się po imienny klucz Beta odblokowujący funkcje Pro w testach oraz pobieranie wydań z kanału Beta (na warunkach dołączonej Umowy Licencyjnej). Klucze Beta są imienne, nie wolno ich udostępniać i nie zamieniają się automatycznie w płatną licencję Pro.
 
@@ -210,5 +211,6 @@ Tak. Gdy masz zainstalowany **QuickLook** ze sklepu Microsoft Store, Winget, Sco
 ### Gdzie zgłaszać błędy, pytania techniczne lub kwestie bezpieczeństwa?
 - **Kontakt i wsparcie:** [folden.app@proton.me](mailto:folden.app@proton.me), dostępne również bezpośrednio w **Ustawienia → Pomoc**.
 - **Polityka prywatności:** [folden-license.folden.workers.dev/privacy?lang=pl](https://folden-license.folden.workers.dev/privacy?lang=pl).
+- **Umowa Licencyjna (EULA):** [folden-license.folden.workers.dev/eula?lang=pl](https://folden-license.folden.workers.dev/eula?lang=pl).
 - **Zgłaszanie błędów:** opisz krótko kroki i opcjonalnie dołącz zanonimizowany fragment dziennika z **Ustawienia → System → Diagnostyka i logi**.
 - **Bezpieczeństwo i Responsible Disclosure:** napisz na powyższy adres z dopiskiem `[Security]` w temacie wiadomości.

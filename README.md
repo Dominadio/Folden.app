@@ -1,4 +1,4 @@
-# Folden 3.8.3 ⚡
+# Folden 3.8.4 ⚡
 
 > **Lightweight desktop organizer for Windows (0.0% CPU idle).**  
 > Group shortcuts, files, and live disk folders into translucent, customizable desktop panels ("Foldens").  
@@ -6,9 +6,9 @@
 
 [![Language: English](https://img.shields.io/badge/Language-English-blue)](#) [![Language: Polski](https://img.shields.io/badge/J%C4%99zyk-Polski-red)](README.pl.md)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64%2Fx86)-0078D7?logo=windows)
-![Version](https://img.shields.io/badge/Version-3.8.3%20Stable-34d399)
+![Version](https://img.shields.io/badge/Version-3.8.4%20Stable-34d399)
 [![Website](https://img.shields.io/badge/Website-Folden.app-5c9dff)](https://dominadio.github.io/Folden.app/)
-[![Download](https://img.shields.io/badge/Download-GitHub%20Releases-2e6ce6)](https://github.com/Dominadio/Folden.app/releases/tag/v3.8.3)
+[![Download](https://img.shields.io/badge/Download-GitHub%20Releases-2e6ce6)](https://github.com/Dominadio/Folden.app/releases/tag/v3.8.4)
 [![Beta Program](https://img.shields.io/badge/Beta%20Program-Request%20Key-7b61ff)](https://folden-license.folden.workers.dev)
 
 ![Folden Desktop Organizer on Windows 11](./assets/screenshots/01-hero-desktop.webp)
@@ -42,10 +42,10 @@
 - **Windows 10** (version 1809 or newer) or **Windows 11** (64-bit or 32-bit).
 - **.NET Framework 4.7.2 or newer** (pre-installed on Windows 10 and Windows 11).
 
-### Download Folden `v3.8.3` (Stable: Free + 14-Day Pro Trial)
-Public Stable packages are published directly on **[GitHub Releases](https://github.com/Dominadio/Folden.app/releases/tag/v3.8.3)** and on **[Folden.app](https://dominadio.github.io/Folden.app/)**:
-- **Installer (`Folden-v3.8.3-Setup.exe`):** per-user installation without administrator rights, optional **Start with Windows**, and clean in-place updates.
-- **Portable (`Folden-v3.8.3-Portable.zip`):** extract anywhere and run `Folden.exe`. Thanks to the included `portable.flag`, all Foldens, presets, backups, settings, and logs stay inside `Data\` with zero Windows Registry changes.
+### Download Folden `v3.8.4` (Stable: Free + 14-Day Pro Trial)
+Public Stable packages are published directly on **[GitHub Releases](https://github.com/Dominadio/Folden.app/releases/tag/v3.8.4)** and on **[Folden.app](https://dominadio.github.io/Folden.app/)**:
+- **Installer (`Folden-v3.8.4-Setup.exe`):** per-user installation without administrator rights, optional **Start with Windows**, and clean in-place updates.
+- **Portable (`Folden-v3.8.4-Portable.zip`):** extract anywhere and run `Folden.exe`. Thanks to the included `portable.flag`, all Foldens, presets, backups, settings, and logs stay inside `Data\` with zero Windows Registry changes.
 - **Checksums (`SHA256SUMS.txt`):** official SHA-256 hashes published alongside every release (`Get-FileHash <file> -Algorithm SHA256`).
 
 > **Windows Defender SmartScreen note:** Folden is an independent project without a paid EV Code Signing certificate yet, so Windows may show a standard *"Windows protected your PC"* notice on a fresh release. Click **More info** → **Run anyway**, and optionally verify the local SHA-256 checksum against `SHA256SUMS.txt` and VirusTotal below.
@@ -64,7 +64,7 @@ Online checkout for **Folden Pro 4.x** via Polar.sh with a 14-day refund policy 
 
 - **Quick Flop (`Alt + ~`) & Quick Hide** - Press `Alt + ~` (or ``Alt + ` ``) anywhere in Windows to summon all Foldens above open windows and drag files directly into active apps; press again to tuck them back onto the desktop (`Win + D` keeps Foldens visible).
 - **Frosted Glass, Themes & Live Preview** - Choose **Acrylic** *(Pro)*, **Aero** *(Pro)*, or **None** (clean transparency), adjust tint, opacity, custom background images *(Pro)*, borders, corner rounding, drop shadows, **Neon Glow** *(Pro)*, typography *(Pro)*, and title bar placement (**Top**, **Bottom**, or **Left** / **Right** *(Pro)*).
-- **20 Built-in Presets & Style Painter** - Switch looks in one click across 20 curated themes (4 Free + 16 Pro, including *Fluent Acrylic*, *Clean Semitransparent*, *Tokyo Night*, *Nord Frost Aurora*, *Cyberpunk Neon*, *Apple macOS Frost*, *Aero Glass Frosted*, *Stealth Dark OLED*, *Pure Invisible*, *Minimalist White Glass*, *Cupertino Daylight*, *Sky Daylight Glass*, and more), save custom presets, export/import `.json` styles, and paint looks across Foldens with `Copy style to another Folden` (`Shift` for multi-paint, `Ctrl + Z` to undo).
+- **20 Built-in Presets & Style Painter** - Switch looks in one click across 20 curated themes (4 Free + 16 Pro, including *Fluent Acrylic*, *Clean Semitransparent*, *Tokyo Night*, *Nord Frost Aurora*, *Cyberpunk Neon*, *Frosted Graphite*, *Frosted Glass Classic*, *Stealth Dark OLED*, *Pure Invisible*, *Minimalist White Glass*, *Daylight Frost*, *Sky Daylight Glass*, and more), save custom presets, export/import `.json` styles, and paint looks across Foldens with `Copy style to another Folden` (`Shift` for multi-paint, `Ctrl + Z` to undo).
 - **3 Display Modes (Icons + names, Details & Icons only)** - Mix an icon grid (**Icons + names**), a sortable **Details** list with configurable *Type*, *Size*, and *Date modified* columns (drag/resize or double-click dividers to auto-fit), and a compact **Icons only** dock.
 - **Folden Connections (Live Disk Folders)** - Link any Folden directly to a real directory on disk, double-click subfolders to open them inside the same window and return to the parent folder with `<`, optionally show dotfiles (`.gitignore`, `.env`), and safely detach at any time without deleting files.
 - **Automatic File Rules & Dynamic View** - Watch folders like *Downloads* or *Desktop* by file extension and age filter. Automatically **move** matching files or mirror them live using **Dynamic View** without touching original locations; incomplete browser downloads and unsafe loops are blocked automatically.
@@ -75,24 +75,24 @@ Online checkout for **Folden Pro 4.x** via Polar.sh with a 14-day refund policy 
 
 ---
 
-## 🛡️ Security & VirusTotal Verification (`v3.8.3`)
+## 🛡️ Security & VirusTotal Verification (`v3.8.4`)
 
 | File | Size | VirusTotal Score | SHA-256 & Report |
 | :--- | :--- | :--- | :--- |
-| **`Folden-v3.8.3-Portable.zip`** | `681.33 KB` | **0 / 66** (Clean) | [`d05d915d0bd87b3ef98d6e0d55907ef80aee33d07130b87286e4a2fab4330f76`](https://www.virustotal.com/gui/file/d05d915d0bd87b3ef98d6e0d55907ef80aee33d07130b87286e4a2fab4330f76) |
-| **`Folden.exe`** | `727.00 KB` | **0 / 69** (Clean) | [`541509dbf7f22f7f775bfedf589478ca3f46fdd4dc36a649be23c99ec15e1d52`](https://www.virustotal.com/gui/file/541509dbf7f22f7f775bfedf589478ca3f46fdd4dc36a649be23c99ec15e1d52) |
-| **`Folden-v3.8.3-Setup.exe`** | `2.48 MB` | **4 / 68** *(False positives)* | [`4c01845e5b86c665009dadcd3c3a6bd62e274e441ca00e8916255a210fbed1e9`](https://www.virustotal.com/gui/file/4c01845e5b86c665009dadcd3c3a6bd62e274e441ca00e8916255a210fbed1e9) |
+| **`Folden-v3.8.4-Portable.zip`** | `703.09 KB` | **0 / 66** (Clean) | [`c4eae622b48a1a8760613e5a1bb7898f239d7491ff6099b67eec6291c05c2cb1`](https://www.virustotal.com/gui/file/c4eae622b48a1a8760613e5a1bb7898f239d7491ff6099b67eec6291c05c2cb1) |
+| **`Folden.exe`** | `750.50 KB` | **0 / 69** (Clean) | [`56d98be3b76dba18eb3fe2110fb0f72059551090f89228981e412532dfcb9ec2`](https://www.virustotal.com/gui/file/56d98be3b76dba18eb3fe2110fb0f72059551090f89228981e412532dfcb9ec2) |
+| **`Folden-v3.8.4-Setup.exe`** | `2.50 MB` | **4 / 69** *(False positives)* | [`08d892190a589f07f4befb79293efd7569c0614b4a2b182ab52fd62be254c508`](https://www.virustotal.com/gui/file/08d892190a589f07f4befb79293efd7569c0614b4a2b182ab52fd62be254c508) |
 
-> **About scan notes & SmartScreen:** Folden is an independent project and is not yet signed with a paid EV Code Signing certificate, so 4 generic ML/heuristic engines (*Arctic Wolf*, *DeepInstinct*, *SecureAge*, *Skyhigh (SWG)*) flag the unsigned **Inno Setup** wrapper (`Setup.exe`: `4/68`). All major security vendors (Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, Malwarebytes, and CrowdStrike Falcon) report **Undetected**, and both `Folden.exe` (`0/69`) and the full `Portable.zip` archive (`0/66`) are 100% clean.
+> **About scan notes & SmartScreen:** Folden is an independent project and is not yet signed with a paid EV Code Signing certificate, so 4 generic ML/heuristic engines (*Arctic Wolf*, *DeepInstinct*, *SecureAge*, *Skyhigh (SWG)*) flag the unsigned **Inno Setup** wrapper (`Setup.exe`: `4/69`). All major security vendors (Windows Defender, BitDefender, ESET-NOD32, Avast, AVG, Malwarebytes, and CrowdStrike Falcon) report **Undetected**, and both `Folden.exe` (`0/69`) and the full `Portable.zip` archive (`0/66`) are 100% clean.
 
 <details>
-<summary><strong>View VirusTotal scan screenshots (v3.8.3)</strong></summary>
+<summary><strong>View VirusTotal scan screenshots (v3.8.4)</strong></summary>
 
-- **`Folden-v3.8.3-Portable.zip` (0 / 66):**
+- **`Folden-v3.8.4-Portable.zip` (0 / 66):**
   ![VirusTotal Portable.zip](./assets/screenshots/vt-portable-zip.webp)
 - **`Folden.exe` (0 / 69):**
   ![VirusTotal Folden.exe](./assets/screenshots/vt-folden-exe.webp)
-- **`Folden-v3.8.3-Setup.exe` (4 / 68):**
+- **`Folden-v3.8.4-Setup.exe` (4 / 69):**
   ![VirusTotal Setup.exe](./assets/screenshots/vt-setup-exe.webp)
 
 </details>
@@ -134,9 +134,9 @@ Folden is free to use with an **opt-in 14-day Pro Trial** (started manually in *
 
 ## 🔒 Privacy & Local-First Design
 
-Folden is a **local-first** Windows desktop application. It **never** uploads, collects, or inspects your personal files, folder contents, or desktop layout.
+Folden is a **local-first** Windows desktop application. It **never** automatically uploads, collects, or inspects your personal files, folder contents, desktop layout, or local diagnostic logs (a redacted excerpt can only be attached when you explicitly check opt-in inside the Feedback dialog).
 
-HTTPS communication with the Folden backend (`folden-license.folden.workers.dev`) is restricted to the technical minimum needed for optional licensing, 14-day Trial verification, service notices, and SHA-256 verified updates (sending a one-way SHA-256 hardware ID derived from the Windows device identifier, app version, update channel, a SHA-256 key hash + HMAC-SHA256 timestamped proof for protected updates/downloads, and - during license activation/transfer - your license key, instance ID, and Windows computer display name). Local diagnostic logs in `Logs\` automatically redact machine/user names, `%USERPROFILE%` paths, and license keys. See also the [Privacy Policy](https://folden-license.folden.workers.dev/privacy?lang=en).
+HTTPS communication with the Folden backend (`folden-license.folden.workers.dev`) is restricted to the technical minimum needed for optional licensing (14-day background validation for active keys), 14-day Trial verification, service notices (up to once per 24 h), and SHA-256 verified updates (sending a one-way SHA-256 hardware ID derived from the Windows device identifier, app version, update channel, a SHA-256 key hash + HMAC-SHA256 timestamped proof for protected updates/downloads, and - during license activation/transfer - your license key, instance ID, and Windows computer display name). IP addresses are stored only as salted HMAC-SHA256 hashes, and local diagnostic logs in `Logs\` automatically redact machine/user names, `%USERPROFILE%`, drive/UNC paths, Folden names, emails, and license keys. See also the [Privacy Policy](https://folden-license.folden.workers.dev/privacy?lang=en) and [EULA](https://folden-license.folden.workers.dev/eula?lang=en).
 
 ---
 
@@ -145,7 +145,9 @@ HTTPS communication with the Folden backend (`folden-license.folden.workers.dev`
 - **Website:** [dominadio.github.io/Folden.app](https://dominadio.github.io/Folden.app/)
 - **FAQ & Technical Q&A:** [FAQ.md](FAQ.md) ([Polski](FAQ.pl.md))
 - **Privacy Policy:** [folden-license.folden.workers.dev/privacy](https://folden-license.folden.workers.dev/privacy?lang=en)
+- **End-User License Agreement (EULA):** [folden-license.folden.workers.dev/eula?lang=en](https://folden-license.folden.workers.dev/eula?lang=en) · [LICENSE](LICENSE) ([Polski](LICENSE_PL.txt))
+- **Third-Party OSS Notices:** [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)
 - **Beta Program & Licensing:** [folden-license.folden.workers.dev](https://folden-license.folden.workers.dev)
 - **Contact & Support:** [folden.app@proton.me](mailto:folden.app@proton.me) (also available in **Settings → Help**).
 
-Folden 3.8.3 is proprietary software developed by **Dominadio**, distributed under the End-User License Agreement (EULA) bundled with the application (covering Free, 14-day Trial, Commercial Pro 4.x with a 14-day refund policy, and Beta testing).
+Folden 3.8.4 is proprietary software developed by **Dominadio**, distributed under the End-User License Agreement (EULA) in [LICENSE](LICENSE) (covering Free, 14-day Trial, Commercial Pro 4.x with a 14-day refund policy, and Beta testing).

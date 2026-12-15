@@ -6,7 +6,7 @@
 
 [![Language: English](https://img.shields.io/badge/Language-English-blue)](#) [![Language: Polski](https://img.shields.io/badge/Język-Polski-red)](FAQ.pl.md)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64%2Fx86)-0078D7?logo=windows)
-![Version](https://img.shields.io/badge/Version-3.8.3-34d399)
+![Version](https://img.shields.io/badge/Version-3.8.4-34d399)
 
 ---
 
@@ -72,7 +72,7 @@ Folden is aware of OneDrive Files On-Demand placeholders:
 ## 3. Privacy & Server Communication
 
 ### Does Folden upload my files, folder names, or desktop layout?
-**Never.** Folden is a **local-first** application. Your personal files, folder contents, Folden names and layouts, custom themes, rules, clipboard contents, and local diagnostic logs never leave your PC.
+**Never.** Folden is a **local-first** application. Your personal files, folder contents, Folden names and layouts, custom themes, rules, and clipboard contents never leave your PC. Local diagnostic logs are never uploaded automatically (a sanitized excerpt can only be attached if you open the voluntary Feedback dialog and explicitly check the opt-in box, unchecked by default, with live preview).
 
 ### When does Folden connect to the internet and what data is sent?
 All network traffic goes strictly over encrypted **HTTPS** with TLS 1.2+ to the Folden backend on Cloudflare (`folden-license.folden.workers.dev`) and stays limited to the technical minimum:
@@ -83,6 +83,7 @@ All network traffic goes strictly over encrypted **HTTPS** with TLS 1.2+ to the 
 | **14-day Trial** | Only when you manually start a Trial, or passive status checks while auto-checks are enabled | **SHA-256** hardware identifier hash, app version, channel. |
 | **License activation, transfer, validation, or deactivation** | Manually in **Settings → License**, plus periodic background validation every 14 days for active keys | License key, technical instance ID, **SHA-256** hardware identifier hash, app version. During activation and transfer, also the Windows computer display name so you can recognize your own PCs. |
 | **Update downloads** | Only when triggered by the user | Channel, version, and SHA-256 hash. Public **Stable** downloads require no license key; when authorization is required (such as the **Beta** channel), Folden sends only the one-way **SHA-256 hash** of the license key and a short-lived **HMAC-SHA256** timestamped proof (`±900 s`, or a temporary `download_token` on the website) **strictly over HTTPS to the trusted Folden server** (never the plaintext key, and never forwarded across external redirects). |
+| **In-app Feedback / bug report** | Only when manually submitted in **Settings → Help** or tray menu | Category, subject, message, optional contact email, technical metadata (app version, channel, license tier, OS version, language, Portable mode, one-way **SHA-256** hardware ID), and (**only if you explicitly check the opt-in box**) a sanitized excerpt of local diagnostic logs (previewable before sending). |
 
 ### Can I turn off background network traffic completely?
 Yes. Disabling automatic update checks in **Settings → System** stops **all background network traffic** - update checks, device sync, passive Trial checks, and periodic background validation for Pro or Beta keys. With this option turned off, Folden connects to the internet only when you manually trigger an action in Settings, such as downloading an update, activating, or transferring a license.
@@ -92,10 +93,10 @@ Yes. Disabling automatic update checks in **Settings → System** stops **all ba
 
 ### How are my IP address and hardware ID protected?
 - **Hardware identifier:** before sending anything, Folden computes a one-way **SHA-256** cryptographic hash from the Windows machine identifier. The raw Windows ID is never transmitted.
-- **IP address:** for rate limiting and abuse protection, the application database stores only a truncated one-way **SHA-256** hash of the IP. Raw IP addresses are not stored in the app database, while standard network metadata is processed transiently by Cloudflare in transit.
+- **IP address:** for rate limiting and abuse protection, the application database stores only a salted one-way cryptographic hash (**HMAC-SHA256**) of the IP. Raw IP addresses are not stored in the app database, URL query strings are redacted in Cloudflare operational logs, and standard network metadata is processed transiently by Cloudflare in transit.
 
 ### Are local diagnostic logs in `Logs\` safe to share for bug reports?
-Logs (`folden-YYYY-MM-DD.log` and `crash.log`) stay strictly on your machine and are never uploaded automatically. The logger automatically omits machine and user names from environment summaries, redacts `%USERPROFILE%` paths and license keys, rotates files at `2 MB`, and deletes logs older than 14 days. You can inspect or clear them anytime in **Settings → System → Diagnostics & Logs**.
+Logs (`folden-YYYY-MM-DD.log` and `crash.log`) stay strictly on your machine and are **never uploaded automatically** (the attachment checkbox in Feedback is unchecked by default). Before any preview or opt-in submission, Folden automatically redacts machine and user names, `%USERPROFILE%`, drive and UNC network paths, custom Folden names, email addresses (other than support), and license keys, rotates files at `2 MB`, and deletes logs older than 14 days. You can inspect or clear them anytime in **Settings → System → Diagnostics & Logs**.
 
 ---
 
@@ -104,7 +105,7 @@ Logs (`folden-YYYY-MM-DD.log` and `crash.log`) stay strictly on your machine and
 ### Why might Windows SmartScreen or a few VirusTotal engines show a warning?
 Folden is an independently developed project and is not yet signed with a paid **EV Code Signing** certificate, which leads to two common effects on fresh releases:
 - **Windows Defender SmartScreen** may show its standard *"Windows protected your PC"* (*Unknown publisher*) prompt for newly published executables that have not built broad download reputation yet. Click **More info** → **Run anyway** to proceed.
-- On **VirusTotal** for **`v3.8.3`**, **`Portable.zip`** scores **`0 / 66`** (100% clean), **`Folden.exe`** scores **`0 / 69`** (100% clean), and **`Setup.exe`** scores **`4 / 68`** (generic ML/heuristic flags from *Arctic Wolf*, *DeepInstinct*, *SecureAge*, and *Skyhigh (SWG)* on the **Inno Setup** wrapper). All major security vendors (including Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes, and CrowdStrike Falcon) report **Undetected**.
+- On **VirusTotal** for **`v3.8.4`**, **`Portable.zip`** scores **`0 / 66`** (100% clean), **`Folden.exe`** scores **`0 / 69`** (100% clean), and **`Setup.exe`** scores **`4 / 69`** (generic ML/heuristic flags from *Arctic Wolf*, *DeepInstinct*, *SecureAge*, and *Skyhigh (SWG)* on the **Inno Setup** wrapper). All major security vendors (including Windows Defender, ESET-NOD32, BitDefender, Avast, AVG, Malwarebytes, and CrowdStrike Falcon) report **Undetected**.
 
 Every release publishes official **SHA-256** checksums (`SHA256SUMS.txt`) alongside direct links to VirusTotal reports so you can verify files locally with `Get-FileHash <file> -Algorithm SHA256`. If you prefer not to run an installer wrapper, the **Portable** archive requires no installation.
 
@@ -159,7 +160,7 @@ Folden is strictly event-driven with no continuous background polling loops:
 Folden metadata, presets, routing journals, and `.foldenbackup` files are written **atomically**: first to a write-through temporary file, then swapped atomically while preserving a `.bak` shadow copy. If a primary file is cut short during a crash or power cut, Folden automatically recovers from `.bak` on startup.
 
 ### Is Folden open-source? What third-party components does it use?
-Folden is proprietary software developed by **Dominadio**. Selected foundational concepts and components, including architectural heritage from the MIT-licensed *NoFences 1.8* project and the CPOL 1.02 *ShellContextMenu* component, are used in full compliance with their licenses and credited in the bundled `THIRD_PARTY_LICENSES.md` file.
+Folden is proprietary software developed by **Dominadio**. Selected foundational concepts and components, including architectural heritage from the MIT-licensed *NoFences 1.8* project, the CPOL 1.02 *ShellContextMenu* component, and *Google Material Icons* (Apache License 2.0), are used in full compliance with their licenses and credited in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
 ---
 
@@ -182,7 +183,7 @@ Active Pro and Beta licenses follow a **soft-offline policy**:
 Yes. You can deactivate your key on the old machine in **Settings → License**, or use built-in self-service transfer inside the app if your device limit is already full after a hardware failure or OS wipe. Self-service transfers without prior deactivation carry a fair annual cap and cooldown to prevent key sharing. Support is always available for edge cases.
 
 ### How do the Free Beta Program and upcoming Pro 4.x purchases work?
-- **Stable releases (`v3.8.3`+)** are publicly downloadable on GitHub Releases and Folden.app. You can use **Folden Free** indefinitely and optionally activate the **14-day Pro Trial** inside Settings with no credit card required.
+- **Stable releases (`v3.8.4`+)** are publicly downloadable on GitHub Releases and Folden.app. You can use **Folden Free** indefinitely and optionally activate the **14-day Pro Trial** inside Settings with no credit card required.
 - **Online Pro 4.x checkout** is coming soon: a one-time perpetual license for the entire 4.x series on 1 or 3 PCs, handled by Merchant of Record **Polar.sh** with a **14-day refund policy**. Current `3.8.x` installations will update automatically to `4.0` via the built-in updater.
 - **Free Beta Program:** you can request a personal Beta key at [folden-license.folden.workers.dev](https://folden-license.folden.workers.dev) to test Pro features and unlock Beta-channel downloads under the bundled EULA. Beta keys are personal, non-shareable, and do not automatically convert into paid commercial licenses unless granted separately.
 
@@ -210,5 +211,6 @@ Yes. If **QuickLook** is installed via Microsoft Store, Winget, Scoop, or `PATH`
 ### Where can I report bugs, ask technical questions, or report security issues?
 - **Support & Contact:** [folden.app@proton.me](mailto:folden.app@proton.me), also linked directly in **Settings → Help**.
 - **Privacy Policy:** [folden-license.folden.workers.dev/privacy?lang=en](https://folden-license.folden.workers.dev/privacy?lang=en).
+- **End-User License Agreement (EULA):** [folden-license.folden.workers.dev/eula?lang=en](https://folden-license.folden.workers.dev/eula?lang=en).
 - **Bug reports:** include steps to reproduce and optionally attach the relevant redacted snippet from **Settings → System → Diagnostics & Logs**.
 - **Security & Responsible Disclosure:** email the address above with `[Security]` in the subject line.

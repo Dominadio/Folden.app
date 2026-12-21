@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dominadio.github.io/Folden.app/sitemap.xml

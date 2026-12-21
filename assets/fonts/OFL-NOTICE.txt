@@ -1,0 +1,13 @@
+Bundled Web Fonts (Self-Hosted, Zero External Tracking)
+
+1. Plus Jakarta Sans Variable (plus-jakarta-sans-latin.woff2, plus-jakarta-sans-latin-ext.woff2)
+   Copyright (c) 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
+   License: SIL Open Font License 1.1 (OFL-1.1)
+
+2. JetBrains Mono Variable (jetbrains-mono-latin.woff2, jetbrains-mono-latin-ext.woff2)
+   Copyright (c) 2020 JetBrains s.r.o. (https://github.com/JetBrains/JetBrainsMono)
+   License: SIL Open Font License 1.1 (OFL-1.1)
+
+3. Inter Variable (inter-latin.woff2, inter-latin-ext.woff2) [retained fallback]
+   Copyright (c) 2020 The Inter Project Authors (https://github.com/rsms/inter)
+   License: SIL Open Font License 1.1 (OFL-1.1)

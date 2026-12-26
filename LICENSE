@@ -1,0 +1,89 @@
+FOLDEN - END-USER LICENSE AGREEMENT (EULA)
+
+Copyright (c) 2026 Dominik Holuk (Dominadio). All rights reserved.
+
+This End-User License Agreement ("Agreement") is a legally binding agreement between you ("User") and Dominik Holuk, independent developer (Dominadio) ("Licensor"), governing your use of the Folden desktop software for Windows, including both stable and pre-release (beta) builds ("Software").
+
+By downloading, installing, copying, or using the Software, you agree to be bound by the terms of this Agreement. If you do not agree to these terms, do not install or use the Software.
+
+1. SCOPE OF LICENSE
+Licensor grants you a worldwide, non-exclusive, revocable (in the cases specified in Section 7) license to install and use the Software in accordance with your active license tier, on the following terms:
+
+a. Free Edition:
+   You may use the core features of the Software free of charge, without time limits, for both personal and commercial use (including in the course of business or professional work).
+
+b. Pro Trial Period (Trial):
+   The Software may include an optional, complimentary, time-limited evaluation period ("Trial", such as 14 days) providing access to Pro features for personal or commercial evaluation. Upon expiration of the Trial, the Software automatically transitions to the Free Edition without deleting or restricting access to your personal files or saved configuration.
+
+c. Pro Edition (Version 4.x):
+   Purchasing a Pro license key (one-time payment) grants a perpetual license and unlocks Pro features within the 4.x version series and transitional 3.8.x pre-launch releases on the number of Windows devices specified in your purchased license tier (for example, 1 or 3 devices at a time) for both personal and commercial use.
+
+d. Pre-Release and Beta Program Builds (Beta):
+   Pre-release (beta) builds and individual Beta or test license keys issued by Licensor are provided free of charge solely for testing, evaluation, and feedback purposes (and not for critical production deployment). Beta keys are personal, confidential, and non-transferable: you must not publish, share, lend, or transfer a Beta key, and you must not redistribute Beta installers, portable packages, or binaries without Licensor's prior written consent (except as expressly permitted by mandatory applicable law, including EU law). Beta access may be modified, restricted, or discontinued at any time without prior notice and does not automatically grant or promise a paid Pro license for future commercial releases unless explicitly issued separately by Licensor.
+
+e. Activation Transfers:
+   You may transfer your activation to another Windows device owned by you or under your exclusive control (via manual deactivation on the previous device or in-app self-service transfer), subject to fair anti-abuse limits (up to 3 transfers to a different device per 365 days with a 14-day cooldown; reactivating on the same device after deactivation does not consume this limit, and support can assist in edge cases).
+
+f. License Key Confidentiality:
+   You must keep any license key issued to you (Pro, Beta, or Dev) confidential and must not publish, share, lend, or distribute it to third parties, except to the extent expressly permitted by mandatory applicable law (including European Union law).
+
+2. UPDATES, PRE-RELEASE (BETA) SOFTWARE, AND FEEDBACK
+a. Updates within Version 4.x:
+   A Pro license purchase includes perpetual use of your licensed 4.x version and free updates to the Software (bug fixes, security updates, and new features) released within the 4.x major version series from 4.0.x through the final 4.x release, as well as any transitional 3.8.x releases leading up to 4.0. Future major versions starting from 5.0 and above are not included in a 4.x license and may require a new license or a paid upgrade. Choosing not to upgrade to a new major version does not affect your right to continue using your licensed 4.x version.
+
+b. Pre-Release Software (Beta):
+   Pre-release (beta) builds are under active development and may contain defects, instability, incomplete or experimental features, or changes in behavior and configuration format compared to stable releases. Before installing or updating a Beta build, you are strongly advised to back up important files and export your Folden configuration (.foldenbackup). Licensor has no obligation to provide updates, bug fixes, or technical support for Beta builds and may conclude the Beta program at any time.
+
+c. Voluntary Feedback:
+   Providing bug reports, diagnostic snippets, or suggestions ("Feedback") is completely voluntary. If you voluntarily submit Feedback to Licensor, you grant Licensor a non-exclusive, worldwide, royalty-free, irrevocable right to use, reproduce, modify, and incorporate such Feedback into Folden and related products without compensation or further obligation to you.
+
+3. PAYMENTS, 14-DAY REFUNDS, AND DISTRIBUTION
+Payment processing, tax handling (including VAT), invoicing, and payment settlement for Pro licenses are handled by Polar Software, Inc. (polar.sh) acting as Merchant of Record, or by another designated Merchant of Record or distribution channel. After checkout completes, your license key is displayed immediately on the confirmation page (and a backup copy may also be sent manually by email from folden.app@proton.me).
+
+14-Day Refund Policy:
+In addition to mandatory statutory consumer rights under EU and applicable local law, Licensor offers a fair 14-day full refund policy from the date of purchase for Pro licenses purchased directly via Polar Software, Inc. (polar.sh) or another designated Merchant of Record, even if you have already activated the license key. To request a refund within 14 days, simply write to folden.app@proton.me with your order number or contact the payment processor directly. Any future third-party app store purchases remain subject to the respective store's refund policy.
+
+In the event of a full refund, purchase cancellation, or chargeback, the associated Pro license key will be marked as refunded and revoked, and the Software will automatically revert to the Free Edition without deleting or restricting access to your personal files or saved configuration.
+
+4. INTELLECTUAL PROPERTY RIGHTS AND RESTRICTIONS
+The Software, including its source code, design, graphics, trademarks, animations, visual styling, documentation, and all related intellectual property rights, is the exclusive property of Licensor, except for third-party open-source components identified in THIRD_PARTY_LICENSES.md. All rights not expressly granted in this Agreement are reserved.
+
+Except to the extent expressly permitted by mandatory applicable law or the license terms of the open-source components listed in THIRD_PARTY_LICENSES.md, you shall not, and shall not permit any third party to:
+a. decompile, reverse engineer, disassemble, or attempt to derive the source code of the Software;
+b. modify, adapt, translate, or create derivative works based on the Software without Licensor's prior written consent;
+c. distribute, lease, rent, lend, sublicense, or commercially redistribute the Software binaries, installers, or packages without prior written consent;
+d. remove, obscure, or alter any copyright notices, trademarks, or proprietary notices contained in the Software;
+e. bypass, disable, tamper with, or otherwise circumvent any license verification, activation, device-limit, or trial-period mechanism.
+
+5. USER DATA, PRIVACY, AND NETWORK COMMUNICATION
+Folden is designed as a local-first Windows desktop application. The Software never automatically uploads, collects, or processes your personal files, folder contents, desktop layouts, or local diagnostic logs under the Logs\ directory (folden-YYYY-MM-DD.log and crash.log) on external servers. An excerpt of local diagnostic logs may be transmitted solely if you explicitly open the voluntary Feedback dialog and check the opt-in log attachment option (which is unchecked by default and offers a preview beforehand); before transmission, the Software automatically redacts %USERPROFILE%, drive and UNC network paths, custom Folden names, computer and user names, email addresses, and license keys.
+
+Where the Software uses network features, communication takes place strictly over HTTPS with the Folden backend (hosted on Cloudflare Workers, D1, and storage infrastructure; default endpoint folden-license.folden.workers.dev) and is limited strictly to the necessary technical minimum:
+- Update checks, device status synchronization, and service notices (at most once every 24 hours when automatic update checks are enabled, or on manual check): transmits the update channel (stable or beta), a one-way SHA-256 hardware identifier derived from Windows MachineGuid (never the raw MachineGuid), application version, and selected interface language (PL or EN) to check for updates, verify administrative device block status (reserved strictly for severe abuse such as unauthorized key sharing, API attacks, or circumvention), and deliver or confirm one-time service notices in your language. Settings -> System provides two independent toggles: disabling automatic update checks stops only periodic update checks, while disabling background communication (offline mode) stops 100% of automated background network loops (updates, device status sync, passive trial checks, and periodic 14-day key validation).
+- Evaluation and 14-day Pro Trial management (status check when automatic checks are enabled, and opt-in Trial start): transmits the SHA-256 hardware identifier, application version, and update channel to verify one-time 14-day Trial eligibility and prevent clock manipulation.
+- License activation, self-service transfer, periodic validation (every 14 days for active keys), and deactivation: transmits the license key, technical instance identifier, SHA-256 hardware identifier, application version, and (during activation or transfer) the Windows computer display name so you can identify your devices when managing or transferring activations.
+- Protected update checks & downloads (such as Beta channel builds): transmits only the one-way SHA-256 hash of the license key, a short-lived HMAC-SHA256 timestamped proof (+/-900 s), and the technical instance identifier strictly over HTTPS to the trusted Folden server when authorization is required (never the plaintext key in update headers, and never forwarded across third-party redirects).
+
+Server-side technical audit and security records: for abuse prevention, sandbox filtering, rate limiting, and security auditing (activations, transfers, deactivations, Trial starts, update downloads, and notice delivery confirmations), the server stores a keyed one-way cryptographic hash (HMAC-SHA256 with a server-side salt) of the connecting IP address (raw IP addresses are not stored in the application database), non-personal Cloudflare network metadata (ASN, AS organization, and country code), and aggregate release download counters, and enforces automated retention schedules. Standard transient HTTP request metadata is processed in transit by Cloudflare infrastructure. Full details are published in the Privacy Policy at https://folden-license.folden.workers.dev/privacy?lang=en (and online EULA at https://folden-license.folden.workers.dev/eula?lang=en).
+
+6. THIRD-PARTY OPEN-SOURCE COMPONENTS
+Certain portions of the Software incorporate code from or are derived from third-party open-source software under their respective licenses. Full copyright notices, attributions, and license terms are provided in the THIRD_PARTY_LICENSES.md file accompanying the Software. In the event of any conflict between this Agreement and the license of an open-source component, that component's own license shall prevail with respect to that component.
+
+7. DURATION AND TERMINATION
+This Agreement remains effective until terminated. You may terminate this Agreement at any time by uninstalling and deleting all copies of the Software. Licensor may modify, suspend, or terminate Beta access (including revoking Beta or test keys) at any time, and may revoke a license key or remotely block a device solely in cases of severe abuse (such as unauthorized sharing or publication of keys, API attacks, or circumvention of licensing controls). Your rights under this Agreement terminate automatically without separate notice if you materially breach any of its terms. Upon termination of a Pro or Beta license, you must cease using Pro features or Beta builds and delete any unauthorized copies. Termination or device blocking never deletes, encrypts, or restricts access to your own files stored on disk.
+
+8. DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY
+Business customers (B2B):
+For business entities (excluding consumers and sole traders entitled to consumer protections under applicable law), the Software is provided "as is" and "as available", without warranty of any kind, express or implied, including without limitation implied warranties of merchantability, fitness for a particular purpose, and non-infringement. To the maximum extent permitted by applicable law, Licensor shall not be liable to business users for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data, profits, or business interruption arising out of or related to the use or inability to use the Software. To the extent liability cannot be excluded, Licensor's aggregate liability to business users shall not exceed the amount actually paid by you for the Pro license (and shall be zero for Free, Trial, or Beta use), excluding willful misconduct.
+
+Consumers and protected sole traders (B2C):
+The "as is" disclaimer and liability caps above do not apply to consumers (or sole traders covered by consumer protections under Polish Civil Code Art. 385^5). Nothing in this Agreement excludes or limits mandatory statutory consumer rights, including Licensor's statutory liability for conformity of digital content with the contract under Chapter 5b of the Polish Consumer Rights Act of 30 May 2014 (implementing EU Directive (EU) 2019/770). Complaints regarding lack of conformity may be submitted by email to folden.app@proton.me and will be answered within 14 calendar days of receipt.
+
+9. GOVERNING LAW AND CONTACT
+This Agreement is governed by the laws of the Republic of Poland, without regard to conflict-of-law principles and without depriving consumers of any mandatory statutory protections provided by the laws of their country of habitual residence.
+
+In the event of any discrepancy between the Polish and English versions of this Agreement, the Polish version shall prevail for consumers whose habitual residence is in Poland, and the English version shall prevail in all other cases.
+
+For licensing inquiries, refunds, Beta testing, bug reports, and support:
+Author / Publisher: Dominik Holuk (Dominadio)
+Contact: folden.app@proton.me

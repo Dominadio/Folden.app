@@ -1,0 +1,89 @@
+﻿FOLDEN - UMOWA LICENCYJNA UŻYTKOWNIKA KOŃCOWEGO (EULA)
+
+Copyright (c) 2026 Dominik Holuk (Dominadio). Wszelkie prawa zastrzeżone.
+
+Niniejsza Umowa Licencyjna Użytkownika Końcowego („Umowa”) stanowi prawnie wiążącą umowę między Tobą („Użytkownikiem”) a Dominikiem Holukiem, niezależnym twórcą (pseudonim: Dominadio) („Licencjodawcą”), dotyczącą korzystania z oprogramowania desktopowego Folden dla systemu Windows, obejmującego zarówno wydania stabilne (Stable), jak i przedpremierowe wydania testowe (Beta) („Oprogramowanie”).
+
+Pobierając, instalując, kopiując lub korzystając z Oprogramowania, akceptujesz warunki niniejszej Umowy. Jeśli nie zgadzasz się z jej postanowieniami, nie instaluj ani nie korzystaj z Oprogramowania.
+
+1. ZAKRES LICENCJI
+Licencjodawca udziela Ci niewyłącznej, odwołalnej (w przypadkach określonych w pkt 7) licencji na instalację i korzystanie z Oprogramowania na terytorium całego świata, zgodnie z aktywnym poziomem licencji, na następujących zasadach:
+
+a. Wersja Darmowa (Free):
+   Możesz korzystać z podstawowych funkcji Oprogramowania bezpłatnie, bez ograniczeń czasowych, zarówno do użytku prywatnego, jak i komercyjnego (w tym w ramach działalności gospodarczej lub pracy zawodowej).
+
+b. Okres próbny Pro (Trial):
+   Oprogramowanie może obejmować opcjonalny, bezpłatny i czasowy okres próbny („Trial”, np. 14 dni) zapewniający dostęp do funkcji Pro w celu ich oceny do użytku prywatnego lub komercyjnego. Po zakończeniu okresu próbnego Oprogramowanie automatycznie przechodzi do Wersji Darmowej (Free) bez usuwania ani blokowania Twoich plików osobistych i zapisanej konfiguracji.
+
+c. Wersja Pro (linia 4.x):
+   Zakup klucza licencyjnego Pro (płatność jednorazowa) udziela bezterminowej licencji i odblokowuje funkcje Pro w ramach linii wersji 4.x oraz ewentualnych przejściowych wydań z końcówki linii 3.8.x na liczbie urządzeń z systemem Windows określonej w zakupionym wariancie licencji (np. 1 lub 3 urządzenia jednocześnie), zarówno do użytku prywatnego, jak i komercyjnego.
+
+d. Wersje testowe i program Beta (Beta / Pre-Release):
+   Wersje przedpremierowe (beta) oraz indywidualne klucze Beta lub klucze testowe wydane przez Licencjodawcę są udostępniane bezpłatnie wyłącznie w celach testowych, ewaluacyjnych oraz zgłaszania opinii (z wyłączeniem krytycznych wdrożeń produkcyjnych). Klucze Beta są imienne, poufne i niezbywalne: nie wolno ich publikować, udostępniać, użyczać ani przekazywać osobom trzecim, a instalatorów, pakietów Portable ani plików binarnych wersji Beta nie wolno redystrybuować bez uprzedniej pisemnej zgody Licencjodawcy (z wyjątkiem zakresu wyraźnie dozwolonego przez bezwzględnie obowiązujące przepisy prawa, w tym prawa UE). Dostęp do programu Beta może zostać zmodyfikowany, ograniczony lub zakończony w dowolnym momencie bez wcześniejszego powiadomienia i nie przyznaje automatycznie ani nie gwarantuje płatnej licencji Pro dla przyszłych wydań komercyjnych, chyba że Licencjodawca wyda taką licencję odrębnie.
+
+e. Przenoszenie aktywacji:
+   Możesz przenieść aktywację na inne urządzenie z systemem Windows będące Twoją własnością lub pozostające pod Twoją wyłączną kontrolą (poprzez ręczną dezaktywację na poprzednim urządzeniu albo samoobsługowe przeniesienie licencji w aplikacji), w ramach rozsądnych limitów anty-nadużyciowych (do 3 przeniesień na inne urządzenie w ciągu 365 dni z 14-dniowym okresem karencji; ponowna aktywacja na tym samym urządzeniu po dezaktywacji nie zużywa tego limitu, a w uzasadnionych przypadkach pomaga wsparcie).
+
+f. Poufność klucza:
+   Jesteś zobowiązany do zachowania otrzymanego klucza licencyjnego (Pro, Beta lub Dev) w poufności i nie wolno Ci go publikować, udostępniać, użyczać ani rozpowszechniać osobom trzecim, z wyjątkiem zakresu wyraźnie dozwolonego przez bezwzględnie obowiązujące przepisy prawa (w tym prawa Unii Europejskiej).
+
+2. AKTUALIZACJE, WERSJE TESTOWE (BETA) I OPINIE
+a. Aktualizacje w ramach linii wersji 4.x:
+   Zakup licencji Pro obejmuje bezterminowe prawo do korzystania z zakupionej wersji z linii 4.x oraz bezpłatne aktualizacje Oprogramowania (poprawki błędów, aktualizacje bezpieczeństwa oraz nowe funkcje) wydawane w ramach głównej serii 4.x, od 4.0.x aż do ostatniego wydania z serii 4.x, a także ewentualne przejściowe wydania z końcówki linii 3.8.x prowadzące do 4.0. Ewentualne przyszłe wersje główne, począwszy od 5.0, nie są objęte licencją 4.x i mogą wymagać zakupu nowej licencji lub płatnej aktualizacji. Rezygnacja z aktualizacji do nowszej wersji głównej nie ogranicza Twojego prawa do dalszego korzystania z zakupionej wersji 4.x.
+
+b. Oprogramowanie testowe (Beta):
+   Wersje przedpremierowe (beta) znajdują się w fazie aktywnego rozwoju i mogą zawierać błędy, działać niestabilnie, posiadać nieukończone lub eksperymentalne funkcje oraz wprowadzać zmiany w zachowaniu i formacie konfiguracji względem wydań stabilnych. Przed instalacją lub aktualizacją wersji Beta zdecydowanie zaleca się wykonanie kopii zapasowej ważnych plików oraz eksport konfiguracji Foldena (.foldenbackup). Licencjodawca nie jest zobowiązany do dostarczania aktualizacji, poprawek błędów ani wsparcia technicznego dla wersji Beta i może w dowolnym momencie zakończyć program Beta.
+
+c. Dobrowolne opinie (Feedback):
+   Przekazywanie zgłoszeń błędów, fragmentów logów diagnostycznych oraz sugestii („Opinie”) jest całkowicie dobrowolne. Dobrowolnie przekazując Opinie Licencjodawcy, udzielasz mu niewyłącznego, ogólnoświatowego, nieodpłatnego i nieodwołalnego prawa do wykorzystania, powielania, modyfikowania i włączania tych Opinii do Foldena oraz powiązanego oprogramowania bez wynagrodzenia i dodatkowych zobowiązań.
+
+3. PŁATNOŚCI, 14-DNIOWE ZWROTY I DYSTRYBUCJA
+Obsługa płatności, rozliczanie podatków (w tym VAT), fakturowanie oraz rozliczenia za licencje Pro realizowane są przez Polar Software, Inc. (polar.sh) działający jako Merchant of Record lub przez innego wskazanego operatora Merchant of Record albo kanał dystrybucji. Po opłaceniu zamówienia klucz licencyjny jest wyświetlany natychmiast na stronie potwierdzenia zakupu (a dodatkowo jego kopia może zostać przesłana ręcznie e-mailem z adresu folden.app@proton.me).
+
+14-dniowa polityka zwrotów:
+Niezależnie od bezwzględnie obowiązujących ustawowych praw konsumenta wynikających z prawa UE i prawa krajowego, Licencjodawca oferuje uczciwą, 14-dniową politykę pełnego zwrotu środków od daty zakupu licencji Pro nabytych bezpośrednio przez operatora Merchant of Record, również wtedy, gdy klucz został już aktywowany. Aby uzyskać zwrot w ciągu 14 dni, wystarczy napisać na adres folden.app@proton.me z podaniem numeru zamówienia lub skontaktować się bezpośrednio z operatorem płatności. Ewentualne zakupy w zewnętrznych sklepach z aplikacjami (jeśli zostaną udostępnione w przyszłości) podlegają regulaminowi zwrotów danego sklepu.
+
+W przypadku pełnego zwrotu środków (refund), anulowania zakupu lub obciążenia zwrotnego (chargeback) przypisany klucz licencyjny Pro zostaje oznaczony jako zwrócony i unieważniony, a Oprogramowanie automatycznie powraca do Wersji Darmowej (Free) bez usuwania ani blokowania Twoich plików osobistych i zapisanej konfiguracji.
+
+4. PRAWA WŁASNOŚCI INTELEKTUALNEJ I OGRANICZENIA
+Oprogramowanie, w tym jego kod źródłowy, projekt, grafika, znaki towarowe, animacje, stylistyka wizualna, dokumentacja oraz wszelkie powiązane prawa własności intelektualnej, stanowi wyłączną własność Licencjodawcy, z wyjątkiem komponentów open-source podmiotów trzecich wskazanych w pliku THIRD_PARTY_LICENSES.md. Wszelkie prawa, które nie zostały wyraźnie udzielone w niniejszej Umowie, pozostają zastrzeżone.
+
+Z wyjątkiem zakresu wyraźnie dozwolonego przez bezwzględnie obowiązujące przepisy prawa lub warunki licencji komponentów open-source wymienionych w THIRD_PARTY_LICENSES.md, nie wolno Ci ani nie wolno Ci zezwalać osobom trzecim na:
+a. dekompilację, inżynierię wsteczną, deasemblację ani próby odtworzenia kodu źródłowego Oprogramowania;
+b. modyfikowanie, adaptowanie, tłumaczenie ani tworzenie utworów zależnych na podstawie Oprogramowania bez uprzedniej pisemnej zgody Licencjodawcy;
+c. rozpowszechnianie, dzierżawę, wynajem, użyczanie, udzielanie sublicencji ani komercyjne rozpowszechnianie plików binarnych, instalatorów lub pakietów Oprogramowania bez uprzedniej pisemnej zgody;
+d. usuwanie, zasłanianie ani zmienianie jakichkolwiek informacji o prawach autorskich, znakach towarowych lub prawach własności umieszczonych w Oprogramowaniu;
+e. obchodzenie, wyłączanie, manipulowanie lub inne omijanie mechanizmów weryfikacji licencji, aktywacji, limitu urządzeń lub okresu próbnego.
+
+5. DANE UŻYTKOWNIKA, PRYWATNOŚĆ I KOMUNIKACJA SIECIOWA
+Folden jest zaprojektowany jako lokalna aplikacja desktopowa dla systemu Windows (local-first). Oprogramowanie nigdy automatycznie nie wysyła, nie gromadzi ani nie przetwarza na zewnętrznych serwerach Twoich plików osobistych, zawartości folderów, układu pulpitu ani lokalnych logów diagnostycznych w folderze Logs\ (folden-RRRR-MM-DD.log oraz crash.log). Wycinek lokalnych logów diagnostycznych może zostać przekazany wyłącznie wtedy, gdy sam otworzysz formularz zgłaszania błędu i ręcznie zaznaczysz opcję dołączenia logów (domyślnie odznaczoną, z podglądem tekstu przed wysłaniem); przed wysłaniem program automatycznie usuwa ścieżki %USERPROFILE%, innych dysków i udziałów sieciowych UNC, nazwy własnych Foldenów, nazwy komputera i użytkownika, adresy e-mail oraz klucze licencyjne.
+
+Jeżeli Oprogramowanie korzysta z funkcji sieciowych, komunikacja odbywa się wyłącznie przez HTTPS z serwerem Folden (infrastruktura Cloudflare Workers, D1 i magazyn aktualizacji; domyślnie folden-license.folden.workers.dev) i ogranicza się wyłącznie do niezbędnego minimum technicznego:
+- sprawdzanie aktualizacji, synchronizacja statusu urządzenia i komunikaty serwisowe (maksymalnie raz na 24 godziny przy włączonych automatycznych aktualizacjach lub na ręczne żądanie): przesyłany jest kanał aktualizacji (stable lub beta), jednokierunkowy skrót SHA-256 identyfikatora sprzętowego wyliczany z Windows MachineGuid (nigdy surowy MachineGuid), wersja aplikacji oraz wybrany język interfejsu (PL lub EN) w celu sprawdzenia aktualizacji, weryfikacji ewentualnej blokady urządzenia (stosowanej wyłącznie przy skrajnych nadużyciach, takich jak nieuprawnione udostępnianie kluczy, ataki na API lub obchodzenie zabezpieczeń) i dostarczenia lub potwierdzenia jednorazowych komunikatów serwisowych w wybranym języku. W Ustawienia -> System dostępne są dwa niezależne przełączniki: wyłączenie automatycznego sprawdzania aktualizacji zatrzymuje wyłącznie sprawdzanie nowych wersji, natomiast wyłączenie komunikacji w tle (tryb offline) zatrzymuje 100% automatycznego ruchu sieciowego w tle (aktualizacje, synchronizację urządzenia, pasywną synchronizację Triala oraz okresową 14-dniową walidację klucza);
+- obsługa ewaluacji i 14-dniowego okresu próbnego Pro (sprawdzenie statusu przy włączonych sprawdzaniach w tle oraz uruchomienie Triala na żądanie): przesyłany jest skrót SHA-256 identyfikatora sprzętowego, wersja aplikacji i kanał aktualizacji w celu kontroli jednorazowego 14-dniowego okresu próbnego i ochrony przed manipulacją zegarem;
+- aktywacja, samoobsługowe przenoszenie, okresowa weryfikacja (co 14 dni dla aktywnego klucza) i dezaktywacja klucza licencyjnego: przesyłany jest klucz licencyjny, techniczny identyfikator instancji, skrót SHA-256 identyfikatora sprzętowego, wersja aplikacji oraz (podczas aktywacji lub przenoszenia) nazwa wyświetlana komputera Windows, aby ułatwić rozpoznanie urządzeń przy przenoszeniu licencji;
+- chronione sprawdzanie i pobieranie pakietów aktualizacji (np. w kanale Beta): przesyłany jest wyłącznie jednokierunkowy hash SHA-256 klucza licencyjnego, krótkotrwały podpis czasowy HMAC-SHA256 (±900 s) oraz techniczny identyfikator instancji, wyłącznie przez HTTPS do zaufanego serwera Folden, gdy pobieranie wymaga autoryzacji (nigdy surowy klucz w nagłówkach aktualizacji i nigdy przy przekierowaniach do domen trzecich).
+
+Serwerowe rejestry techniczne i bezpieczeństwa: w celu ochrony przed nadużyciami, filtrowania środowisk testowych/sandbox, limitowania żądań i audytu bezpieczeństwa (aktywacje, przeniesienia, dezaktywacje, start Triala, pobrania aktualizacji i potwierdzenia komunikatów) serwer zapisuje solony, jednokierunkowy skrót kryptograficzny HMAC-SHA256 adresu IP połączenia (surowe adresy IP nie są zapisywane w bazie aplikacji), nieosobowe metadane sieciowe Cloudflare (ASN, nazwę operatora AS i kod kraju) oraz zbiorcze liczniki pobrań wydań, a także stosuje automatyczną retencję danych. Standardowe przejściowe metadane żądań HTTP są przetwarzane podczas transmisji przez infrastrukturę Cloudflare. Szczegóły znajdują się w Polityce prywatności pod adresem https://folden-license.folden.workers.dev/privacy?lang=pl (oraz w EULA online: https://folden-license.folden.workers.dev/eula?lang=pl).
+
+6. KOMPONENTY OPEN-SOURCE PODMIOTÓW TRZECICH
+Wybrane fragmenty Oprogramowania zawierają kod lub pochodzą z oprogramowania open-source podmiotów trzecich na zasadach ich własnych licencji. Pełne informacje o prawach autorskich, autorach i warunkach tych licencji znajdują się w pliku THIRD_PARTY_LICENSES.md dołączonym do Oprogramowania. W przypadku rozbieżności między niniejszą Umową a licencją komponentu open-source, w odniesieniu do tego komponentu pierwszeństwo ma jego własna licencja.
+
+7. CZAS TRWANIA I ROZWIĄZANIE UMOWY
+Niniejsza Umowa obowiązuje do czasu jej rozwiązania. Możesz rozwiązać niniejszą Umowę w dowolnym momencie, odinstalowując i usuwając wszystkie kopie Oprogramowania. Licencjodawca może zmodyfikować, zawiesić lub zakończyć dostęp do programu Beta (w tym cofnąć klucze Beta lub testowe) w dowolnym momencie, a także unieważnić klucz licencyjny lub zdalnie zablokować urządzenie wyłącznie w razie skrajnych nadużyć (takich jak nieuprawnione udostępnianie lub publikowanie kluczy, ataki na API albo obchodzenie zabezpieczeń licencyjnych). Twoje uprawnienia wynikające z niniejszej Umowy wygasają automatycznie bez odrębnego wezwania w przypadku istotnego naruszenia jej postanowień. W razie wygaśnięcia licencji Pro lub Beta musisz zaprzestać korzystania z funkcji Pro albo wydań Beta i usunąć nieautoryzowane kopie Oprogramowania. Rozwiązanie Umowy ani blokada urządzenia nigdy nie usuwają, nie szyfrują ani nie blokują dostępu do Twoich własnych plików zapisanych na dysku.
+
+8. WYŁĄCZENIE GWARANCJI I OGRANICZENIE ODPOWIEDZIALNOŚCI
+Klienci biznesowi (B2B):
+W relacjach z przedsiębiorcami (z wyłączeniem osób fizycznych prowadzących działalność gospodarczą objętych ochroną konsumencką) Oprogramowanie jest dostarczane w stanie „takim, jakie jest” („as is”) oraz „w miarę dostępności”, bez jakichkolwiek gwarancji (wyraźnych ani dorozumianych), w tym w szczególności bez gwarancji przydatności handlowej, przydatności do określonego celu oraz nienaruszania praw osób trzecich. W najszerszym zakresie dozwolonym przez obowiązujące prawo Licencjodawca nie ponosi wobec przedsiębiorców odpowiedzialności za jakiekolwiek szkody pośrednie, uboczne, szczególne, wtórne lub utratę danych, zysków lub przerwę w działalności, a łączna odpowiedzialność Licencjodawcy wobec przedsiębiorców nie przekroczy kwoty faktycznie zapłaconej za licencję Pro (a w przypadku wersji Free, Trial lub Beta wynosi zero), z wyłączeniem szkód wyrządzonych z winy umyślnej.
+
+Konsumenci oraz JDG na prawach konsumenta (B2C):
+Powyższe wyłączenia „as is” oraz ograniczenia kwotowe nie mają zastosowania do konsumentów ani jednoosobowych przedsiębiorców korzystających z ochrony konsumenckiej (art. 385^5 Kodeksu cywilnego). Żadne postanowienie niniejszej Umowy nie wyłącza ani nie ogranicza bezwzględnie obowiązujących ustawowych praw konsumenta, w tym ustawowej odpowiedzialności Licencjodawcy za zgodność treści cyfrowej z umową na zasadach określonych w rozdziale 5b ustawy z dnia 30 maja 2014 r. o prawach konsumenta (implementującej Dyrektywę (UE) 2019/770). Reklamacje dotyczące niezgodności Oprogramowania z umową można składać mailowo na adres folden.app@proton.me; reklamacje są rozpatrywane w terminie 14 dni kalendarzowych od ich otrzymania.
+
+9. PRAWO WŁAŚCIWE I KONTAKT
+Niniejsza Umowa podlega prawu Rzeczypospolitej Polskiej, bez stosowania norm kolizyjnych i bez pozbawiania konsumentów bezwzględnie obowiązującej ochrony wynikającej z przepisów prawa kraju ich zwykłego pobytu.
+
+W przypadku jakichkolwiek rozbieżności między polską i angielską wersją niniejszej Umowy, dla konsumentów mających miejsce zwykłego pobytu w Polsce wiążąca jest wersja polska, a w pozostałych przypadkach wiążąca jest wersja angielska.
+
+W sprawach licencji, zwrotów, programu Beta, zgłoszeń błędów oraz wsparcia:
+Autor / Wydawca: Dominik Holuk (Dominadio)
+Kontakt: folden.app@proton.me

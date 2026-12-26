@@ -1,0 +1,21 @@
+{
+  "name": "Folden - Desktop Organizer for Windows",
+  "short_name": "Folden",
+  "description": "Lightweight, local-first desktop organizer for Windows 10 and 11.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f3",
+  "theme_color": "#f7f6f3",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/logo-favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1200, initial-scale=1" />
+  <title>Folden OG Card</title>
+  <style>
+    @font-face {
+      font-family: "Plus Jakarta Sans";
+      font-style: normal;
+      font-weight: 400 800;
+      src: url("../assets/fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Plus Jakarta Sans";
+      font-style: normal;
+      font-weight: 400 800;
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      src: url("../assets/fonts/plus-jakarta-sans-latin-ext.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "JetBrains Mono";
+      font-style: normal;
+      font-weight: 400 600;
+      src: url("../assets/fonts/jetbrains-mono-latin.woff2") format("woff2");
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+      background: #f7f6f3;
+      color: #141518;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      width: 1200px;
+      height: 630px;
+      display: grid;
+      grid-template-columns: 510px 690px;
+    }
+
+    .left {
+      padding: 58px 46px 52px 54px;
+      background: #f7f6f3;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-right: 1px solid #e2dfd7;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: #141518;
+    }
+
+    .brand-word {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+    }
+
+    .copy {
+      margin: 0;
+    }
+
+    .kicker {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #0f6cbd;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.09;
+      letter-spacing: -0.03em;
+      color: #141518;
+    }
+
+    .sub {
+      margin: 0;
+      font-size: 17.5px;
+      line-height: 1.48;
+      color: #464952;
+      font-weight: 500;
+    }
+
+    .specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #5d616b;
+      padding-top: 20px;
+      border-top: 1px solid #e2dfd7;
+    }
+
+    .right {
+      background: #141416;
+      padding: 46px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .shot-shell {
+      width: 610px;
+      height: 368px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 28px 64px -20px rgba(0, 0, 0, 0.85);
+      background: #0d0e11;
+    }
+
+    .shot-shell img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 62% 52%;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <section class="left">
+      <div class="brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+          <path d="M 13.5 7 H 50.5 A 6.5 6.5 0 0 1 57 13.5 V 18.5 A 1.5 1.5 0 0 1 55.5 20 H 8.5 A 1.5 1.5 0 0 1 7 18.5 V 13.5 A 6.5 6.5 0 0 1 13.5 7 Z" fill="#141518"/>
+          <path d="M 8.5 23 H 55.5 A 1.5 1.5 0 0 1 57 24.5 V 50.5 A 6.5 6.5 0 0 1 50.5 57 H 13.5 A 6.5 6.5 0 0 1 7 50.5 V 24.5 A 1.5 1.5 0 0 1 8.5 23 Z" fill="#141518"/>
+        </svg>
+        <span class="brand-word">FOLDEN</span>
+      </div>
+
+      <div class="copy">
+        <div class="kicker" id="kicker">Windows 10 &amp; 11 · v3.8.6</div>
+        <h1 id="headline">Lightweight, native desktop organizer for Windows</h1>
+        <p class="sub" id="sub">Translucent Acrylic panels, live disk folders, and Alt + ~ Quick Flop. Zero explorer.exe hooks.</p>
+      </div>
+
+      <div class="specs" id="specs">0% idle CPU · Local-first · Free + Pro</div>
+    </section>
+
+    <section class="right">
+      <div class="shot-shell">
+        <img src="../assets/screenshots/01b-hero-expanded.webp" alt="Folden panels on Windows 11" />
+      </div>
+    </section>
+  </div>
+
+  <script>
+    var lang = new URLSearchParams(window.location.search).get("lang") === "pl" ? "pl" : "en";
+    if (lang === "pl") {
+      document.documentElement.lang = "pl";
+      document.getElementById("kicker").textContent = "Windows 10 i 11 · v3.8.6";
+      document.getElementById("headline").textContent = "Lekki, natywny organizer pulpitu dla Windows";
+      document.getElementById("sub").textContent = "Półprzezroczyste panele Acrylic, podpięte foldery z dysku i Quick Flop (Alt + ~). Zero ingerencji w explorer.exe.";
+      document.getElementById("specs").textContent = "0% CPU · Działa lokalnie · Free + Pro";
+    }
+  </script>
+</body>
+</html>

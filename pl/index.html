@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Folden - Lekki organizer pulpitu Windows 11 i 10 | Panele Acrylic</title>
+  <meta name="description" content="Lekki, lokalny organizer pulpitu dla Windows 10 i 11. Grupuj skróty, pliki i foldery z dysku w panelach Acrylic. 0% CPU w spoczynku, bez ingerencji w explorer.exe, darmowa wersja na zawsze." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Folden" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:url" content="https://dominadio.github.io/Folden.app/pl/" />
+  <meta property="og:title" content="Folden - Lekki organizer pulpitu Windows 11 i 10" />
+  <meta property="og:description" content="Grupuj skróty, pliki i foldery z dysku w półprzezroczystych panelach Acrylic. 0% CPU w spoczynku, bez ingerencji w explorer.exe, darmowa wersja na zawsze." />
+  <meta property="og:image" content="https://dominadio.github.io/Folden.app/assets/screenshots/og-preview-pl.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Folden - Lekki organizer pulpitu Windows 11 i 10" />
+  <meta name="twitter:description" content="Grupuj skróty, pliki i foldery z dysku w półprzezroczystych panelach Acrylic. 0% CPU w spoczynku, bez ingerencji w explorer.exe, darmowa wersja na zawsze." />
+  <meta name="twitter:image" content="https://dominadio.github.io/Folden.app/assets/screenshots/og-preview-pl.png" />
+  <link rel="canonical" href="https://dominadio.github.io/Folden.app/pl/" />
+  <link rel="alternate" hreflang="en" href="https://dominadio.github.io/Folden.app/" />
+  <link rel="alternate" hreflang="pl" href="https://dominadio.github.io/Folden.app/pl/" />
+  <link rel="alternate" hreflang="x-default" href="https://dominadio.github.io/Folden.app/" />
+  <meta name="theme-color" content="#f7f6f3" />
+  <link rel="icon" type="image/svg+xml" href="../assets/logo-favicon.svg?v=3.8.6-r1" />
+  <link rel="icon" type="image/x-icon" href="../favicon.ico?v=3.8.6-r1" />
+  <link rel="apple-touch-icon" href="../assets/logo.png?v=3.8.6-r1" />
+  <link rel="manifest" href="../site.webmanifest" />
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/plus-jakarta-sans-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/plus-jakarta-sans-latin-ext.woff2" crossorigin />
+  <link rel="preload" as="image" href="../assets/screenshots/01b-hero-expanded.webp?v=3.8.6-r1" fetchpriority="high" />
+  <link rel="stylesheet" href="../styles.css?v=3.8.6-r1" />
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Folden","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11","softwareRequirements":"Windows 10 (1809+) or Windows 11 (x64/x86), .NET Framework 4.7.2","url":"https://dominadio.github.io/Folden.app/pl/","downloadUrl":"https://folden-license.folden.workers.dev/v1/updates/download/installer?channel=stable","fileSize":"2.58 MB","softwareVersion":"3.8.6","releaseNotes":"https://github.com/Dominadio/Folden.app/releases/tag/v3.8.6","inLanguage":"pl","screenshot":["https://dominadio.github.io/Folden.app/assets/screenshots/01b-hero-expanded.webp","https://dominadio.github.io/Folden.app/assets/screenshots/03-settings-appearance.webp","https://dominadio.github.io/Folden.app/assets/screenshots/05b-connections.webp","https://dominadio.github.io/Folden.app/assets/screenshots/05c-file-rules.webp","https://dominadio.github.io/Folden.app/assets/screenshots/07-context-menu.webp"],"featureList":["Półprzezroczyste panele pulpitu Acrylic i Aero","Quick Flop (Alt + ~): przywołanie nad otwarte okna","Trzy tryby widoku: Ikony + nazwy, Szczegóły, Tylko ikony","Połączenia z folderami na dysku i reguły plików","20 wbudowanych presetów, własne style .json i Malarz stylów","0% CPU w spoczynku, osobny proces użytkownika, tryb Portable"],"description":"Lekki, lokalny organizer pulpitu dla Windows 10 i 11 z panelami Acrylic/Aero, osobnym stylem zwiniętej belki, Quick Flop (Alt+~), podpiętymi folderami z dysku i automatycznymi regułami plików.","author":{"@type":"Person","name":"Dominik (Dominadio)"},"offers":[{"@type":"Offer","name":"Folden Free","price":"0","priceCurrency":"PLN","availability":"https://schema.org/InStock","url":"https://dominadio.github.io/Folden.app/pl/"},{"@type":"Offer","name":"Folden Pro 4.x (1 PC)","price":"27.99","priceCurrency":"PLN","availability":"https://schema.org/InStock","url":"https://folden-license.folden.workers.dev/buy?lang=pl&plan=1"},{"@type":"Offer","name":"Folden Pro 4.x (3 PCs)","price":"45.49","priceCurrency":"PLN","availability":"https://schema.org/InStock","url":"https://folden-license.folden.workers.dev/buy?lang=pl&plan=3"}]}
+  </script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Czy Folden wysyła moje pliki lub układ pulpitu?","acceptedAnswer":{"@type":"Answer","text":"Nigdy. Twoje pliki, zawartość folderów, nazwy paneli Folden, własne motywy i reguły zostają wyłącznie na komputerze. Logi diagnostyczne również zostają lokalnie."}},{"@type":"Question","name":"Kiedy aplikacja łączy się z internetem?","acceptedAnswer":{"@type":"Answer","text":"Wyłącznie przez HTTPS w sprawie opcjonalnej licencji, aktualizacji weryfikowanych sumą SHA-256 (maksymalnie raz na 24 h lub ręcznie) oraz prostych zapytań synchronizacji urządzenia. W Ustawienia → System możesz osobno wyłączyć automatyczne sprawdzanie aktualizacji albo wyłączyć komunikację w tle, aby zatrzymać 100% ruchu w tle."}},{"@type":"Question","name":"Czy Folden może usunąć moje pliki lub wymusić pobieranie z OneDrive?","acceptedAnswer":{"@type":"Answer","text":"Zwykłe panele Folden trzymają lekkie skróty i nie ruszają oryginałów. Odinstalowanie Folden nigdy nie usuwa plików z pulpitu, usuwanie plików z dysku zawsze wymaga potwierdzenia i kieruje je do Kosza, a miniatury OneDrive czytane są tylko z pamięci lokalnej."}},{"@type":"Question","name":"Czy program zbiera telemetrię?","acceptedAnswer":{"@type":"Answer","text":"W aplikacji nie ma reklam, zewnętrznych SDK śledzących ani automatycznego wysyłania plików czy raportów awarii. Aby chronić przed nadużyciami i mierzyć aktywne instalacje (DAU/WAU/MAU) oraz stabilność wydań, zapytania w tle zapisują wyłącznie jednokierunkowy skrót SHA-256 identyfikatora sprzętu oraz kraj i ASN. Całą komunikację w tle możesz wyłączyć w Ustawieniach."}},{"@type":"Question","name":"Czy instaluje sterowniki jądra lub wstrzykuje kod do explorer.exe?","acceptedAnswer":{"@type":"Answer","text":"Nie. Folden działa jako zwykły proces użytkownika bez sterowników jądra, usług systemowych i wstrzykiwania bibliotek DLL. Nie koliduje z systemami anti-cheat w grach."}},{"@type":"Question","name":"Czy działa z animowanymi tapetami?","acceptedAnswer":{"@type":"Answer","text":"Tak. Panele działają nad zwykłymi i animowanymi tapetami z pełnym wsparciem rozmycia Acrylic/Aero, kolorowej poświaty, Quick Flop i ochrony widoczności przy Win + D."}},{"@type":"Question","name":"Dlaczego Setup.exe ma 4 / 70 na VirusTotal?","acceptedAnswer":{"@type":"Answer","text":"Instalator nie ma jeszcze płatnego certyfikatu EV Code Signing, więc 4 silniki heurystyczne (Arctic Wolf, DeepInstinct, SecureAge, Skyhigh SWG) oznaczają wrapper Inno Setup. Główne silniki, Folden.exe (0/70) i Portable (0/67) są czyste."}},{"@type":"Question","name":"Czy wspiera wiele monitorów i długie ścieżki?","acceptedAnswer":{"@type":"Answer","text":"Tak. Obsługuje PerMonitorV2 DPI, osobne profile układów dla każdego zestawu ekranów, ścieżki powyżej 260 znaków oraz atomowy zapis konfiguracji z zapasowym plikiem .bak."}},{"@type":"Question","name":"Czy licencja działa bez internetu?","acceptedAnswer":{"@type":"Answer","text":"Tak. Aktywowany klucz Pro lub Beta działa w trybie offline (soft-offline). Brak sieci lub przerwa po stronie serwera nigdy nie wyłącza aktywnej licencji."}},{"@type":"Question","name":"Co się dzieje po zakończeniu 14-dniowego okresu próbnego?","acceptedAnswer":{"@type":"Answer","text":"Trial jest dobrowolny i nie wymaga karty. Po jego zakończeniu wszystkie pliki i ustawienia zostają na dysku, a funkcje Pro przestają być aktywne."}},{"@type":"Question","name":"Czy przeniosę klucz na inny komputer?","acceptedAnswer":{"@type":"Answer","text":"Tak. Wystarczy dezaktywować klucz w Ustawieniach na starym PC lub użyć wbudowanego przenoszenia samoobsługowego po formacie dysku."}},{"@type":"Question","name":"Setup.exe czy wersja Portable?","acceptedAnswer":{"@type":"Answer","text":"Setup.exe instaluje program dla bieżącego użytkownika bez uprawnień administratora i dodaje opcjonalny autostart. Portable działa od razu z dowolnego folderu, zapisując dane w podfolderze Data bez zmian w rejestrze."}}]}
+  </script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"Folden - przegląd funkcji (0:21)","description":"Grupuj skróty, pliki i foldery z dysku w półprzezroczystych panelach Acrylic. 0% CPU w spoczynku, bez ingerencji w explorer.exe, darmowa wersja na zawsze.","thumbnailUrl":"https://dominadio.github.io/Folden.app/assets/screenshots/v6-overview-poster.webp","contentUrl":"https://dominadio.github.io/Folden.app/assets/video/v6-overview-reel.mp4","uploadDate":"2026-12-21","duration":"PT21S"}
+  </script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"Folden - 20 presetów i poświata (0:20)","description":"4 darmowe motywy bazowe i 16 stylów Pro uchwyconych bezpośrednio na Windows 11, plus własne presety i pliki .json.","thumbnailUrl":"https://dominadio.github.io/Folden.app/assets/screenshots/v7-presets-glow-poster.webp","contentUrl":"https://dominadio.github.io/Folden.app/assets/video/v7-presets-glow.mp4","uploadDate":"2026-12-21","duration":"PT20S"}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#top">Przejdź do treści</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-bar">
+      <a class="brand" href="#top" aria-label="Folden">
+        <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><path d="M 13.5 7 H 50.5 A 6.5 6.5 0 0 1 57 13.5 V 18.5 A 1.5 1.5 0 0 1 55.5 20 H 8.5 A 1.5 1.5 0 0 1 7 18.5 V 13.5 A 6.5 6.5 0 0 1 13.5 7 Z" fill="currentColor"/><path d="M 8.5 23 H 55.5 A 1.5 1.5 0 0 1 57 24.5 V 50.5 A 6.5 6.5 0 0 1 50.5 57 H 13.5 A 6.5 6.5 0 0 1 7 50.5 V 24.5 A 1.5 1.5 0 0 1 8.5 23 Z" fill="currentColor"/></svg>
+        <span class="wordmark">FOLDEN</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Nawigacja główna">
+        <a href="#features" data-spy="features">Funkcje</a>
+        <a href="#themes" data-spy="themes">Presety</a>
+        <a href="#compare" data-spy="compare">Porównanie</a>
+        <a href="#pricing" data-spy="pricing">Cena</a>
+        <a href="#security" data-spy="security">Weryfikacja</a>
+        <a href="#faq" data-spy="faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Język">
+          <span class="lang-btn active" aria-current="page">PL</span><span class="lang-sep" aria-hidden="true">/</span><a class="lang-btn" href="../" data-lang-link="en">EN</a>
+        </div>
+        <a class="btn btn-primary btn-sm nav-dl-btn" id="navDlBtn" href="#download-cta">Pobierz</a>
+        <button type="button" class="nav-toggle" id="navToggleBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Menu">
+          <svg class="icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
+          <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer hidden" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Menu mobilne" aria-hidden="true">
+    <div class="mobile-drawer-head">
+      <span class="mobile-drawer-title">FOLDEN</span>
+      <button type="button" class="mobile-drawer-close" id="mobileDrawerCloseBtn" data-drawer-close aria-label="Zamknij">✕</button>
+    </div>
+    <nav class="mobile-drawer-nav" aria-label="Menu mobilne">
+      <a href="#features" data-drawer-close>Funkcje</a>
+      <a href="#themes" data-drawer-close>Presety</a>
+      <a href="#compare" data-drawer-close>Porównanie</a>
+      <a href="#pricing" data-drawer-close>Cena</a>
+      <a href="#security" data-drawer-close>Weryfikacja</a>
+      <a href="#faq" data-drawer-close>FAQ</a>
+      <div class="mobile-drawer-foot">
+        <a class="btn btn-secondary" href="https://folden-license.folden.workers.dev/?lang=pl#betaRequestSection">Program Beta</a>
+        <a class="drawer-gh-link" href="https://github.com/Dominadio/Folden.app" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="top">
+    <!-- Runtime announcement banner (optional, populated from /v1/site/config) -->
+    <div id="siteBanner" class="site-banner hidden" role="status" aria-live="polite"></div>
+
+    <!-- 1. Editorial Hero + Dark Desktop Showcase -->
+    <section class="hero-section" id="download">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1>Lekki, natywny organizer pulpitu dla Windows</h1>
+            <p class="hero-lead">Grupuj skróty, pliki i foldery z dysku w półprzezroczystych panelach Acrylic. Działa lokalnie jako osobny proces (0% CPU w spoczynku, bez ingerencji w explorer.exe) z darmową wersją Free bez zakładania konta.</p>
+          </div>
+
+          <div class="hero-cta-col">
+            <!-- Mobile-first primary card: save link for Windows PC -->
+            <div class="mobile-send-card" id="mobileSendCard">
+              <p class="mobile-send-title">Przeglądasz na telefonie? Zapisz link na komputer Windows</p>
+              <button type="button" class="btn btn-primary btn-lg mobile-share-btn" id="shareSiteLinkBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                <span>Wyślij link na PC</span>
+              </button>
+              <span class="mobile-secondary-note">Pobierasz bezpośrednio na Windows?</span>
+            </div>
+
+            <div class="hero-ctas">
+              <a class="btn btn-primary btn-lg" data-dl-kind="setup" href="https://folden-license.folden.workers.dev/v1/updates/download/installer?channel=stable">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4.5 11.2 3.3v8H3v-6.8Zm9.2-1.3L21 2v9.3h-8.8V3.2ZM3 12.7h8.2v8L3 19.5v-6.8Zm9.2 0H21V22l-8.8-1.2v-8.1Z"/></svg>
+                <span>Pobierz za darmo (<span data-size-slot="setup">2,58 MB</span>)</span>
+              </a>
+              <a class="btn btn-secondary btn-lg" data-dl-kind="portable" href="https://folden-license.folden.workers.dev/v1/updates/download/portable?channel=stable">Portable (.zip · <span data-size-slot="portable">844 KB</span>)</a>
+            </div>
+            <div class="hero-meta">
+              <span>Windows 10 / 11</span>
+<span><span data-ver-slot="prefixed">v3.8.6</span></span>
+<span>Bez konta</span>
+<span>Działa offline</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post-click non-intrusive download & SmartScreen helper -->
+        <div class="dl-helper hidden" id="dlHelper" role="status" aria-live="polite">
+          <div class="dl-helper-text">
+            <strong id="dlHelperTitle">Pobieranie Folden-<span data-ver-slot="prefixed">v3.8.6</span>-Setup.exe (<span data-size-slot="setup">2,58 MB</span>)</strong>
+            <p>Jeśli Windows SmartScreen pokaże „Nieznany wydawca” (projekt bez płatnego certyfikatu EV), kliknij Więcej informacji → Uruchom mimo to. Wolisz paczkę bez ostrzeżeń instalatora? <a href="https://folden-license.folden.workers.dev/v1/updates/download/portable?channel=stable" data-dl-kind="portable">Pobierz Portable.zip (0/67 VT)</a>.</p>
+          </div>
+          <div class="dl-helper-actions">
+            <button type="button" class="inline-action-btn" data-open-smartscreen>Szczegóły SmartScreen</button>
+            <button type="button" class="dl-helper-close" id="dlHelperCloseBtn" data-dl-helper-close="dlHelper" aria-label="Zamknij">✕</button>
+          </div>
+        </div>
+
+        <!-- Aligned Dark Showcase Stage -->
+        <div class="stage-frame dark-band">
+          <div class="hero-stage" id="heroStage">
+            <div class="stage-panel" id="heroModeCompare" role="tabpanel" aria-labelledby="heroTabCompare">
+              <div class="ba-wrap" id="baSlider" style="--pos: 38.5%;">
+                <img class="ba-img" src="../assets/screenshots/01b-hero-expanded.webp?v=3.8.6-r1" width="1920" height="1080" decoding="sync" fetchpriority="high" alt="Pulpit Windows 11 uporządkowany rozwiniętymi panelami Folden" />
+                <div class="ba-after-overlay">
+                  <span class="ba-label right" id="baBadgeRight">Z Folden</span>
+                </div>
+                <div class="ba-before-layer">
+                  <img class="ba-img" src="../assets/screenshots/08-desktop-before-mess.webp?v=3.8.6-r1" width="1920" height="1080" decoding="sync" fetchpriority="high" alt="Pulpit Windows przed uporządkowaniem w Folden" />
+                  <span class="ba-label left" id="baBadgeLeft">Przed</span>
+                </div>
+                <div class="ba-divider" aria-hidden="true">
+                  <div class="ba-knob">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 16-4-4 4-4"/><path d="m16 8 4 4-4 4"/></svg>
+                  </div>
+                </div>
+                <input class="ba-range" id="baRange" type="range" min="0" max="100" step="0.5" value="38.5" aria-label="Porównanie pulpitu przed i po" />
+              </div>
+            </div>
+
+            <div class="stage-panel hidden" id="heroModeCollapsed" role="tabpanel" aria-labelledby="heroTabCollapsed">
+              <button type="button" class="media-zoom-btn" data-lightbox-index="0" aria-label="Powiększ podgląd">
+                <img src="../assets/screenshots/01-hero-desktop.webp?v=3.8.6-r1" width="1920" height="1080" loading="lazy" decoding="async" alt="Pulpit Windows 11 z panelami Folden i zwiniętymi belkami" />
+                <span class="hover-zoom-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+              </button>
+            </div>
+
+            <div class="stage-panel hidden" id="heroModeVideo" role="tabpanel" aria-labelledby="heroTabVideo">
+              <div class="inline-video-frame" id="overviewPlayer" data-inline-video-src="../assets/video/v6-overview-reel.mp4" data-inline-video-poster="../assets/screenshots/v6-overview-poster.webp?v=3.8.6-r1">
+                <img class="inline-video-poster" src="../assets/screenshots/v6-overview-poster.webp?v=3.8.6-r1" width="1920" height="1080" loading="lazy" decoding="async" alt="Klatka podglądowa 21-sekundowego filmu przeglądowego Folden" />
+                <button type="button" class="inline-play-overlay" data-inline-play="overviewPlayer" aria-label="Odtwórz przegląd Folden (21s, EN)">
+                  <span class="inline-play-circle" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 20 12 8 19 8 5"/></svg></span>
+                </button>
+                <video class="inline-video-el hidden" controls playsinline preload="none"></video>
+              </div>
+            </div>
+          </div>
+
+          <div class="stage-bar">
+            <div class="stage-tabs" role="tablist" aria-label="Tryb podglądu głównego">
+              <button type="button" id="heroTabCompare" class="stage-tab active" role="tab" tabindex="0" aria-selected="true" aria-controls="heroModeCompare" data-hero-mode="compare">Przed i po</button>
+              <button type="button" id="heroTabCollapsed" class="stage-tab" role="tab" tabindex="-1" aria-selected="false" aria-controls="heroModeCollapsed" data-hero-mode="collapsed">Zwinięte belki</button>
+              <button type="button" id="heroTabVideo" class="stage-tab" role="tab" tabindex="-1" aria-selected="false" aria-controls="heroModeVideo" data-hero-mode="video"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg><span>Film 0:21 (EN)</span></button>
+            </div>
+            <div class="stage-hint-group">
+              <span class="stage-hint" id="heroStageHint">Przesuń suwak, aby porównać ten sam pulpit Windows 11</span>
+              <button type="button" class="stage-action-btn" data-video-src="../assets/video/v1-collapse-expand.mp4" data-video-poster="../assets/screenshots/v1-collapse-poster.webp" data-video-title-key="vidCollapseTitle"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg><span>Zwijanie belek (0:12)</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Spec Rail -->
+        <div class="spec-rail" role="list" aria-label="Kluczowe parametry">
+          <div class="spec-cell" role="listitem"><span class="spec-val">0% CPU</span><span class="spec-lbl">W spoczynku (Menedżer zadań)</span></div>
+<div class="spec-cell" role="listitem"><span class="spec-val">ok. 3,1 – 27,7 MB</span><span class="spec-lbl">Typowy RAM (zależnie od układu)</span></div>
+<a class="spec-cell spec-cell-link" role="listitem" href="#security"><span class="spec-val">0 / 70</span><span class="spec-lbl">VirusTotal (Folden.exe)</span></a>
+<div class="spec-cell" role="listitem"><span class="spec-val">Osobny proces</span><span class="spec-lbl">Bez ingerencji w explorer.exe</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 3 Use-Case Scenarios (Editorial Triptych) -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="section-head-compact">
+          <h2>Na pulpicie i w trakcie pracy</h2>
+        </div>
+        <div class="scenarios-grid">
+          <article class="scenario-card">
+            <h3>Bez ingerencji w system i gry</h3>
+            <p>Aplikacja działa w trybie zwykłego użytkownika przy 0% CPU w spoczynku, bez sterowników jądra i wstrzykiwania DLL do explorer.exe. Współpracuje ze zwykłymi i animowanymi tapetami oraz pozostaje widoczna po Win + D.</p>
+          </article>
+<article class="scenario-card">
+            <h3>Alt + ~ nad dowolnym otwartym oknem</h3>
+            <p>Wysuwaj panele ponad każdą aplikację lub okno pełnoekranowe skrótem Quick Flop, przeciągaj pliki prosto do pracy i filtruj zawartość z Ctrl + F.</p>
+          </article>
+<article class="scenario-card">
+            <h3>Pobrane porządkują się same</h3>
+            <p>Obserwuj Pobrane lub Pulpit pod kątem PDF-ów, faktur i zrzutów. Wyświetlaj je na żywo w Widoku dynamicznym (Pro) bez przenoszenia oryginałów.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Quick Flop Spotlight (Dark Showcase Band #2) -->
+    <section id="features" class="section dark-band dark-section">
+      <div class="container">
+        <div class="qf-header">
+          <div class="qf-copy">
+            <h2>Przywołaj pulpit nad każde okno</h2>
+            <p class="section-lead">Wciśnij Alt + ~ w dowolnym miejscu w Windows, aby wysunąć wszystkie panele Folden ponad otwarte programy, przeciągnąć pliki prosto do pracy i schować je z powrotem.</p>
+          </div>
+          <div class="qf-controls">
+            <button type="button" class="keycap-trigger" id="qfToggleBtn" aria-pressed="true" aria-label="Przełącz podgląd Quick Flop">
+              <kbd class="keycap">Alt</kbd>
+              <span class="keycap-plus" aria-hidden="true">+</span>
+              <kbd class="keycap">~</kbd>
+              <span class="keycap-state" id="qfStateLabel">Nad oknami</span>
+            </button>
+            <button type="button" class="stage-action-btn" data-video-src="../assets/video/v2-quick-flop.mp4" data-video-poster="../assets/screenshots/v2-quick-flop-poster.webp" data-video-title-key="vidQuickFlopTitle"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg><span>Klip Quick Flop (0:13)</span></button>
+          </div>
+        </div>
+
+        <div class="qf-stage is-summoned" id="qfStage">
+          <img class="qf-layer qf-desktop" src="../assets/screenshots/01b-hero-expanded.webp?v=3.8.6-r1" width="1920" height="1080" loading="lazy" decoding="async" alt="Panele Folden w warstwie pulpitu" />
+          <img class="qf-layer qf-overlay" src="../assets/screenshots/02-quick-flop.webp?v=3.8.6-r1" width="1920" height="1080" loading="lazy" decoding="async" alt="Quick Flop Alt + ~ ponad oknem VS Code" />
+          <button type="button" class="qf-zoom-overlay" data-lightbox-index="1" aria-label="Powiększ podgląd">
+            <span class="hover-zoom-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+          </button>
+        </div>
+
+        <div class="qf-notes">
+          <div class="qf-note-item">Przeciągaj pliki prosto do dowolnego otwartego programu, edytora lub przeglądarki</div>
+<div class="qf-note-item">Widoczność chroniona po użyciu skrótu Win + D</div>
+<div class="qf-note-item">Działa płynnie nad statycznymi i animowanymi tapetami</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Varied Editorial Feature Chapters -->
+    <section class="section chapters-section" aria-label="Główne możliwości">
+      <div class="container">
+        <article class="chapter" id="ch-appearance">
+  <div class="chapter-copy">
+    <h3>Sprzętowe rozmycie Acrylic dopasowywane na żywo do tapety</h3>
+    <p class="chapter-lead">Dopasuj sprzętowe rozmycie Acrylic lub Aero, przezroczystość, kolory RGBA, ramki i kolorową poświatę z podglądem na żywo bezpośrednio na pulpicie.</p>
+    <dl class="chapter-specs">
+      <div><dt>Zwinięte belki</dt><dd>Osobne rozmycie, krycie, ramka i poświata po zwinięciu panelu</dd></div>
+<div><dt>Pipeta i 4 krawędzie</dt><dd>Pipeta kolorów 9×9 z ekranu, belki z każdej strony i 3 tryby tekstu pionowego</dd></div>
+<div><dt>Szybkie ustawienia</dt><dd>Wyszukiwarka Ctrl + K, przełącznik paneli Folden i style .json</dd></div>
+    </dl>
+    <div class="chapter-actions"><button type="button" class="inline-action-btn" data-video-src="../assets/video/v4-live-preview.mp4" data-video-poster="../assets/screenshots/03-settings-appearance.webp" data-video-title-key="vidPreviewTitle"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg><span>Presety na żywo (0:30)</span></button>
+<button type="button" class="inline-action-btn inline-action-quiet" data-lightbox-index="14">Wyszukiwarka Ctrl + K ↗</button></div>
+  </div>
+  <button type="button" class="chapter-media media-zoom-btn" data-lightbox-index="2" aria-label="Powiększ podgląd">
+    <img src="../assets/screenshots/03-settings-appearance.webp?v=3.8.6-r1" width="1762" height="951" loading="lazy" decoding="async" alt="Okno ustawień Folden Wygląd z podglądem na żywo na tapecie" />
+    <span class="hover-zoom-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+  </button>
+</article>
+<article class="chapter chapter-wide-left" id="ch-connections">
+  <div class="chapter-copy">
+    <h3>Przeglądaj foldery z dysku bez kopiowania plików</h3>
+    <p class="chapter-lead">Podepnij dowolny panel Folden bezpośrednio do katalogu na dysku, np. Pobranych lub Projektów. Wchodź w podfoldery wewnątrz panelu, przełączaj widoki Ikony, Szczegóły i Tylko ikony lub odepnij połączenie bez ruszania danych.</p>
+    <dl class="chapter-specs">
+      <div><dt>Trzy układy</dt><dd>Ikony + nazwy, sortowalne kolumny Szczegóły lub kompaktowy dok Tylko ikony</dd></div>
+<div><dt>Filtr w locie</dt><dd>Zacznij pisać lub wciśnij Ctrl + F; Spacja otwiera podgląd QuickLook</dd></div>
+<div><dt>Bezpieczny dla OneDrive</dt><dd>Czyta wyłącznie lokalne miniatury i nie wymusza pobrań z chmury</dd></div>
+    </dl>
+    <div class="chapter-actions"><button type="button" class="inline-action-btn inline-action-quiet" data-lightbox-index="3">Porównaj 3 tryby widoku ↗</button></div>
+  </div>
+  <button type="button" class="chapter-media media-zoom-btn" data-lightbox-index="16" aria-label="Powiększ podgląd">
+    <img src="../assets/screenshots/05b-connections.webp?v=3.8.6-r1" width="1295" height="975" loading="lazy" decoding="async" alt="Ustawienia Połączenia Folden podpiętego do folderu Pobrane na dysku" />
+    <span class="hover-zoom-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+  </button>
+</article>
+<article class="chapter" id="ch-rules">
+  <div class="chapter-copy">
+    <h3>Pobrane i Pulpit porządkują się automatycznie</h3>
+    <p class="chapter-lead">Wybierz obserwowany katalog, wskaż kategorie lub rozszerzenia plików i zdecyduj, czy mają przenosić się do panelu, czy pojawiać na żywo w Widoku dynamicznym bez zmiany lokalizacji.</p>
+    <dl class="chapter-specs">
+      <div><dt>Przenoszenie lub lustro</dt><dd>Widok dynamiczny pokazuje nowe pliki bez przenoszenia oryginałów</dd></div>
+<div><dt>Filtry wieku</dt><dd>Zakres w godzinach lub dniach plus szablony dla PDF-ów, zdjęć i archiwów</dd></div>
+<div><dt>Ochrona przed pętlą</dt><dd>Pomija niedokończone pobrania z przeglądarki i blokuje zapętlone ścieżki</dd></div>
+    </dl>
+    <div class="chapter-actions"><button type="button" class="inline-action-btn" data-video-src="../assets/video/v5-auto-rules.mp4" data-video-poster="../assets/screenshots/05-auto-rules.webp" data-video-title-key="vidRulesTitle"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg><span>Auto-reguły (0:09)</span></button>
+<button type="button" class="inline-action-btn inline-action-quiet" data-lightbox-index="4">Zobacz Widok dynamiczny ↗</button></div>
+  </div>
+  <button type="button" class="chapter-media media-zoom-btn" data-lightbox-index="17" aria-label="Powiększ podgląd">
+    <img src="../assets/screenshots/05c-file-rules.webp?v=3.8.6-r1" width="1295" height="975" loading="lazy" decoding="async" alt="Konfigurator reguł plików Folden z rozszerzeniami, Widokiem dynamicznym i filtrem wieku" />
+    <span class="hover-zoom-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+  </button>
+</article>
+<article class="chapter chapter-flip" id="ch-painter">
+  <div class="chapter-copy">
+    <h3>Malarz stylów i szybka praca myszą oraz klawiaturą</h3>
+    <p class="chapter-lead">Kopiuj gotowy wygląd z jednego panelu Folden na pozostałe prosto z ciemnego menu Fluent, zaprojektowanego do wygodnej pracy myszą i klawiaturą.</p>
+    <dl class="chapter-specs">
+      <div><dt>Malarz stylów</dt><dd>Przytrzymaj Shift, aby pomalować wiele paneli naraz; Ctrl + Z cofa zmianę</dd></div>
+<div><dt>Dokowanie i monitory</dt><dd>Magnetyczne prowadnice, Shift dla ruchu co 1 px i profile monitorów</dd></div>
+<div><dt>Pulpity wirtualne</dt><dd>Przypinanie do pulpitów Windows 10/11 i pełne menu Eksploratora pod Shift + PPM</dd></div>
+    </dl>
+    <div class="chapter-actions"><button type="button" class="inline-action-btn" data-video-src="../assets/video/v3-style-painter.mp4" data-video-poster="../assets/screenshots/v3-painter-poster.webp" data-video-title-key="vidPainterTitle"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg><span>Malarz stylów (0:12)</span></button></div>
+  </div>
+  <button type="button" class="chapter-media media-zoom-btn" data-lightbox-index="5" aria-label="Powiększ podgląd">
+    <img src="../assets/screenshots/07-context-menu.webp?v=3.8.6-r1" width="1078" height="587" loading="lazy" decoding="async" alt="Ciemne menu kontekstowe Fluent z podmenu Widok i Malarzem stylów" />
+    <span class="hover-zoom-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+  </button>
+</article>
+      </div>
+    </section>
+
+    <!-- 5. 20 Presets Studio (Dark Showcase Band #3: Compact Inspector + Full Filmstrip Above Fold) -->
+    <section id="themes" class="section dark-band dark-section">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head-copy">
+            <h2>20 wbudowanych presetów</h2>
+            <p class="section-lead">4 darmowe motywy bazowe i 16 stylów Pro uchwyconych bezpośrednio na Windows 11, plus własne presety i pliki .json.</p>
+          </div>
+          <div class="seg-switch" role="group" aria-label="Tryb galerii presetów">
+            <button type="button" class="seg-btn active" id="presetModeLiveBtn" aria-pressed="true">Przeglądarka</button>
+            <button type="button" class="seg-btn" id="presetModeShotsBtn" aria-pressed="false">Zestawienia</button>
+            <button type="button" class="seg-btn" id="presetModeVideoBtn" aria-pressed="false">Wideo (0:20, EN)</button>
+          </div>
+        </div>
+
+        <div id="presetLiveArea">
+          <div class="filter-bar-wrap">
+            <div class="filter-bar" role="tablist" aria-label="Kategorie presetów">
+              <button type="button" class="filter-tab active" role="tab" tabindex="0" aria-selected="true" aria-controls="presetStage" data-preset-cat="all">Wszystkie · 20</button>
+              <button type="button" class="filter-tab" role="tab" tabindex="-1" aria-selected="false" aria-controls="presetStage" data-preset-cat="glass">Szkło · 4</button>
+              <button type="button" class="filter-tab" role="tab" tabindex="-1" aria-selected="false" aria-controls="presetStage" data-preset-cat="dark">Ciemne · 4</button>
+              <button type="button" class="filter-tab" role="tab" tabindex="-1" aria-selected="false" aria-controls="presetStage" data-preset-cat="light">Jasne · 6</button>
+              <button type="button" class="filter-tab" role="tab" tabindex="-1" aria-selected="false" aria-controls="presetStage" data-preset-cat="colorful">Kolorowe · 6</button>
+            </div>
+          </div>
+
+          <div class="preset-studio" id="presetStage" role="tabpanel" aria-label="Kategorie presetów">
+            <div class="preset-preview-col">
+              <button type="button" class="media-zoom-btn preset-zoom-btn" id="livePresetZoomBtn" aria-label="Powiększ podgląd">
+                <img id="livePresetShot" class="preset-hero-img" src="../assets/screenshots/presets/preset-fluent-acrylic.webp?v=3.8.6-r1" width="960" height="660" loading="lazy" decoding="async" alt="Fluent Acrylic - zrzut presetu na Windows 11" />
+                <span class="hover-zoom-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+              </button>
+            </div>
+
+            <div class="preset-inspector">
+              <div class="preset-inspector-head">
+                <h3 class="preset-inspector-name" id="presetActiveName">Fluent Acrylic</h3>
+                <span class="tier-tag is-pro" id="presetActiveTier">PRO</span>
+              </div>
+
+              <dl class="preset-spec-list">
+                <div class="preset-spec-row"><dt>Rozmycie</dt><dd id="specBlurVal">Acrylic</dd></div>
+                <div class="preset-spec-row"><dt>Belka</dt><dd id="specBarVal">Góra</dd></div>
+                <div class="preset-spec-row"><dt>Zaokrąglenie</dt><dd id="specRadiusVal">12 px (DWM 8 px)</dd></div>
+                <div class="preset-spec-row"><dt>Krycie</dt><dd id="specOpacityVal">24%</dd></div>
+              </dl>
+
+              <div class="preset-swatches">
+                <div class="swatch-row"><span class="swatch-dot" id="swatchBg" style="background:#202020"></span><span class="swatch-name">Tło</span><code class="swatch-hex" id="swatchBgHex">#202020</code></div>
+                <div class="swatch-row"><span class="swatch-dot" id="swatchBorder" style="background:#FFFFFF"></span><span class="swatch-name">Ramka</span><code class="swatch-hex" id="swatchBorderHex">#FFFFFF</code></div>
+                <div class="swatch-row hidden" id="swatchGlowRow"><span class="swatch-dot" id="swatchGlow"></span><span class="swatch-name">Poświata</span><code class="swatch-hex" id="swatchGlowHex">#00E5FF</code></div>
+              </div>
+
+              <div class="preset-nav-row">
+                <button type="button" class="icon-step-btn" id="presetPrevBtn" aria-label="Poprzedni preset">←</button>
+                <span class="preset-pos-count" id="presetPosCount">1 / 20</span>
+                <button type="button" class="icon-step-btn" id="presetNextBtn" aria-label="Następny preset">→</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="preset-rail-wrap">
+            <div class="preset-rail" id="presetRail" role="group" aria-label="Lista presetów"></div>
+          </div>
+
+          <div class="preset-trial-bar">
+            <span>Wszystkie 20 presetów odblokujesz za darmo na 14 dni w Ustawieniach (bez karty).</span>
+            <a class="stage-link" href="#pricing">Zobacz cennik →</a>
+          </div>
+        </div>
+
+        <div id="presetShotsArea" class="hidden">
+          <div class="filter-bar-wrap">
+            <div class="filter-bar">
+              <button type="button" class="filter-tab active" id="shotDarkTab" data-theme-variant="dark" aria-pressed="true">Ciemne tapety · 6</button>
+              <button type="button" class="filter-tab" id="shotLightTab" data-theme-variant="light" aria-pressed="false">Jasne tapety · 6</button>
+              <button type="button" class="filter-tab" id="shotColorTab" data-theme-variant="colorful" aria-pressed="false">Kolorowe + Acrylic · 6</button>
+            </div>
+          </div>
+          <button type="button" class="media-zoom-btn shot-frame" id="themeGalleryBtn" data-lightbox-index="6" aria-label="Powiększ podgląd">
+            <img id="themeGalleryImg" src="../assets/screenshots/06-presets-dark.webp?v=3.8.6-r1" width="1940" height="890" loading="lazy" decoding="async" alt="Galeria presetów Folden" />
+            <span class="hover-zoom-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+          </button>
+        </div>
+
+        <div id="presetVideoArea" class="hidden">
+          <div class="inline-video-frame" id="presetsGlowPlayer" data-inline-video-src="../assets/video/v7-presets-glow.mp4" data-inline-video-poster="../assets/screenshots/v7-presets-glow-poster.webp?v=3.8.6-r1">
+            <img class="inline-video-poster" src="../assets/screenshots/v7-presets-glow-poster.webp?v=3.8.6-r1" width="1920" height="1080" loading="lazy" decoding="async" alt="Klatka podglądowa 20-sekundowego filmu o presetach i poświacie (EN)" />
+            <button type="button" class="inline-play-overlay" data-inline-play="presetsGlowPlayer" aria-label="Odtwórz film o presetach i poświacie (20s, EN)">
+              <span class="inline-play-circle" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 20 12 8 19 8 5"/></svg></span>
+            </button>
+            <video class="inline-video-el hidden" controls playsinline preload="none"></video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Architecture Comparison (Safe, Zero Competitor Names) -->
+    <section id="compare" class="section">
+      <div class="container">
+        <div class="section-head-compact">
+          <h2>Folden a tradycyjne organizery i domyślny pulpit</h2>
+          <p class="section-lead">Jak Folden różni się od organizerów ingerujących w powłokę oraz domyślnego pulpitu Windows.</p>
+        </div>
+
+        <div class="arch-table-wrap">
+          <table class="arch-table">
+            <thead>
+              <tr>
+                <th scope="col">Co ma znaczenie</th>
+                <th scope="col" class="col-folden">Folden</th>
+                <th scope="col">Tradycyjne organizery (ingerujące w explorer.exe)</th>
+                <th scope="col">Domyślny pulpit Windows</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Ingerencja w explorer.exe</th>
+                <td class="col-folden"><span class="arch-badge is-good">Zero (osobny proces użytkownika)</span></td>
+                <td><span class="arch-cell is-bad">Wstrzykuje DLL / hooki do explorer.exe</span></td>
+                <td><span class="arch-cell is-good">Brak</span></td>
+              </tr>
+<tr>
+                <th scope="row">Stabilność po aktualizacjach Windows</th>
+                <td class="col-folden"><span class="arch-badge is-good">Odporny na zmiany powłoki / paska zadań</span></td>
+                <td><span class="arch-cell is-warn">Potrafi psuć się po dużych aktualizacjach</span></td>
+                <td><span class="arch-cell is-good">Wbudowany</span></td>
+              </tr>
+<tr>
+                <th scope="row">Obciążenie CPU w spoczynku</th>
+                <td class="col-folden"><span class="arch-badge is-good">0% (zdarzeniowy, bez ciągłego odpytywania)</span></td>
+                <td><span class="arch-cell is-warn">Zależne od sposobu ingerencji w powłokę</span></td>
+                <td><span class="arch-cell is-good">0%</span></td>
+              </tr>
+<tr>
+                <th scope="row">Model cenowy</th>
+                <td class="col-folden"><span class="arch-badge is-good" id="archComparePrice">Free na zawsze + 27,99 zł jednorazowo</span></td>
+                <td><span class="arch-cell is-warn">Często wyłącznie płatne lub subskrypcja</span></td>
+                <td><span class="arch-cell is-good">W cenie systemu</span></td>
+              </tr>
+<tr>
+                <th scope="row">Tryb Portable bez rejestru</th>
+                <td class="col-folden"><span class="arch-badge is-good">Tak, lokalny folder Data (.zip)</span></td>
+                <td><span class="arch-cell is-bad">Rzadko dostępny</span></td>
+                <td><span class="arch-cell is-neutral">Nie dotyczy</span></td>
+              </tr>
+<tr>
+                <th scope="row">Anti-cheat i animowane tapety</th>
+                <td class="col-folden"><span class="arch-badge is-good">Zwykły proces użytkownika; działa z animowanymi tapetami i Win + D</span></td>
+                <td><span class="arch-cell is-warn">Zależy od metody nakładki</span></td>
+                <td><span class="arch-cell is-neutral">Brak paneli i grup</span></td>
+              </tr>
+<tr>
+                <th scope="row">Prywatność i dane</th>
+                <td class="col-folden"><span class="arch-badge is-good">Działa lokalnie; bez reklam, śledzenia i wysyłania plików</span></td>
+                <td><span class="arch-cell is-warn">Często wymaga konta lub telemetrii</span></td>
+                <td><span class="arch-cell is-neutral">Domyślne ustawienia Windows</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Measured Task Manager Performance -->
+    <section id="performance" class="section section-alt">
+      <div class="container">
+        <div class="perf-layout">
+          <div class="perf-left">
+            <h2>Zmierzone w Menedżerze zadań Windows</h2>
+            <p class="section-lead">Natywna aplikacja .NET Framework 4.7.2 + Win32 działająca zdarzeniowo bez pętli odpytujących w tle i bez reklam.</p>
+
+            <div class="seg-switch seg-light perf-mode-switch" role="group" aria-label="Stan aplikacji">
+              <button type="button" class="seg-btn active" id="perfModeVisBtn" data-perf-mode="visible" aria-pressed="true">Widoczne na pulpicie</button>
+              <button type="button" class="seg-btn" id="perfModeBgBtn" data-perf-mode="bg" aria-pressed="false">Przykryte oknami</button>
+            </div>
+
+            <div class="telemetry-grid" id="perfStats">
+              <div class="telemetry-cell"><span class="telemetry-val" id="perfCpuVal">0%</span><span class="telemetry-lbl">CPU</span></div>
+              <div class="telemetry-cell"><span class="telemetry-val" id="perfRamVal">ok. 27,7 MB</span><span class="telemetry-lbl">Pamięć</span></div>
+              <div class="telemetry-cell"><span class="telemetry-val" id="perfDiskVal">0 MB/s</span><span class="telemetry-lbl">Dysk</span></div>
+              <div class="telemetry-cell"><span class="telemetry-val" id="perfNetVal">0 Mb/s</span><span class="telemetry-lbl">Sieć</span></div>
+            </div>
+
+            <p class="perf-privacy">Przykładowy pomiar dla 6 paneli na Windows 11; realne zużycie RAM zależy od liczby paneli, ikon, rozmycia i własnych teł.</p>
+            <p class="perf-privacy">Twoje pliki, nazwy folderów i układy pulpitu nigdy nie opuszczają komputera. Pełne kopie zapisujesz lokalnie jako .foldenbackup.</p>
+          </div>
+
+          <div class="perf-right">
+            <button type="button" class="media-zoom-btn perf-shot" id="perfShotBtn" data-lightbox-index="9" aria-label="Powiększ podgląd">
+              <img id="perfShotImg" src="../assets/screenshots/09-idle-performance-en.png?v=3.8.6-r1" width="886" height="537" loading="lazy" decoding="async" alt="Menedżer zadań Windows (UI EN) pokazujący 0% CPU, przykładowy pomiar: ok. 27,7 MB RAM, 0 MB/s dysku i 0 Mb/s sieci dla procesu Folden" />
+              <span class="hover-zoom-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Pricing (Static Prices Always Visible in HTML, No-Risk 3-Step Bridge) -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-head-compact">
+          <h2>Free na zawsze, Pro bez subskrypcji</h2>
+          <p class="section-lead">Zacznij za darmo z nielimitowanymi standardowymi panelami, wypróbuj opcjonalny 14-dniowy Trial Pro w Ustawieniach i zapłać raz tylko wtedy, gdy zdecydujesz się na funkcje Pro na stałe.</p>
+        </div>
+
+        <div class="pricing-split">
+          <article class="tier-panel">
+            <div class="tier-head">
+              <div>
+                <h3 class="tier-name">Folden Free</h3>
+                <p class="tier-tagline">Zawsze za darmo, także komercyjnie, bez konta</p>
+              </div>
+              <span class="tier-tag is-free">FREE</span>
+            </div>
+            <div class="tier-price-box" id="freePriceBox">
+              <div class="tier-price-row">
+                <span class="tier-price-main" id="freePriceMain">0 zł</span>
+                <span class="tier-price-alt" id="freePriceAlt">Zawsze za darmo</span>
+              </div>
+              <p class="tier-price-tax">Bez karty kredytowej · Opcjonalny Trial Pro 14 dni w Ustawieniach</p>
+            </div>
+            <ul class="tier-features">
+              <li>Nielimitowane standardowe panele Folden na pulpicie</li>
+<li>Widok Ikony + nazwy, sortowanie i filtr na żywo</li>
+<li>4 presety startowe, własne kolory tła i ramki, krycie i obramowania</li>
+<li>Belka u góry lub u dołu i zwijanie dwuklikiem</li>
+<li>Tryb Portable i kopie zapasowe .foldenbackup</li>
+<li>Aktualizacje sprawdzane sumą SHA-256</li>
+            </ul>
+            <a class="btn btn-secondary tier-cta" href="#download-cta">Pobierz za darmo</a>
+          </article>
+
+          <article class="tier-panel tier-panel-pro">
+            <div class="tier-head">
+              <div>
+                <h3 class="tier-name">Folden Pro</h3>
+                <p class="tier-tagline" id="proTagline">Jednorazowa płatność (działa od razu w v3.8.5+ i całej linii 4.x)</p>
+              </div>
+              <span class="tier-tag is-pro" id="proBadge">PREMIERA · 4.x</span>
+            </div>
+            <div class="tier-price-box" id="proPriceBox">
+              <div class="tier-price-row">
+                <span class="tier-price-main" id="proPriceMain">27,99 zł</span>
+                <span class="tier-price-alt" id="proPriceSuffix">1 PC · jednorazowo</span>
+              </div>
+              <p class="tier-price-bundle" id="proPriceAlt">3 PC: 45,49 zł (15,16 zł / PC · oszczędzasz 46%)</p>
+              <p class="tier-price-tax" id="proPriceTax">Cena brutto dla Polski i UE (zawiera VAT); USA, Kanada i Indie: podatek w kasie Polar.sh · zwrot 14 dni</p>
+              <p class="tier-price-omnibus hidden" id="proPriceOmnibus"></p>
+            </div>
+            <ul class="tier-features">
+              <li>Wszystko z Free + 1 lub 3 urządzenia Windows</li>
+<li>Rozmycie Acrylic, Aero i poświata (Colored glow)</li>
+<li>Quick Flop (Alt + ~) nad otwartymi oknami</li>
+<li>Widoki Szczegóły i Tylko ikony</li>
+<li>Połączenia Folden, reguły plików i Widok dynamiczny</li>
+<li>Wszystkie 20 presetów, .json i Malarz stylów</li>
+            </ul>
+            <a class="btn btn-primary tier-cta" id="proCtaBtn" href="https://folden-license.folden.workers.dev/buy?lang=pl">Kup Folden Pro →</a>
+          </article>
+        </div>
+
+        <p class="pricing-trust-strip">Jednorazowy zakup · 14 dni pełnego zwrotu · Bez subskrypcji · Płatność i faktura przez Polar.sh</p>
+
+        <details class="compare-disclosure" id="compareDisclosure">
+          <summary class="compare-summary">
+            <span>Porównaj wszystkie 22 funkcje Free vs Pro</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="compare-inner">
+            <div class="filter-bar compare-filter-bar" id="compareFilterBar" role="group" aria-label="Filtr tabeli porównawczej">
+              <button type="button" class="filter-tab active" aria-pressed="true" data-compare-filter="all">Wszystkie · 22</button>
+              <button type="button" class="filter-tab" aria-pressed="false" data-compare-filter="pro">Tylko w Pro · 16</button>
+            </div>
+            <div class="compare-table-wrap">
+              <table class="compare-table" id="compareTable">
+                <colgroup><col class="col-w-feat"/><col class="col-w-free"/><col class="col-w-pro"/></colgroup>
+                <thead>
+                  <tr>
+                    <th scope="col" class="compare-th-feat">Funkcja</th>
+                    <th scope="col" class="compare-th-tier">Folden Free</th>
+                    <th scope="col" class="compare-th-tier col-pro">Folden Pro</th>
+                  </tr>
+                </thead>
+                <tbody id="compareTableBody">
+                  <tr class="compare-cat-row" data-cat-group="1"><td colspan="3">Organizacja i widoki</td></tr>
+<tr class="compare-row" data-diff="0">
+        <td>
+          <div class="compare-feat-name">Standardowe panele Folden na pulpicie</div>
+          <div class="compare-feat-desc">Lekkie skróty bez naruszania oryginałów na dysku</div>
+        </td>
+        <td class=""><span class="cmp-text-ok">Nielimitowane</span></td>
+        <td class="col-pro"><span class="cmp-text-ok">Nielimitowane</span></td>
+      </tr>
+<tr class="compare-row" data-diff="0">
+        <td>
+          <div class="compare-feat-name">Widok Ikony + nazwy, sortowanie i filtr na żywo</div>
+          <div class="compare-feat-desc">Siatka ikon, filtrowanie z klawiatury i QuickLook (Spacja)</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Widok Szczegóły</div>
+          <div class="compare-feat-desc">Sortowalne kolumny Typ, Rozmiar i Data modyfikacji</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Widok Tylko ikony</div>
+          <div class="compare-feat-desc">Kompaktowy dok z podpowiedzią nazwy po najechaniu</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Położenie belki tytułowej</div>
+          <div class="compare-feat-desc">Krawędź panelu i tryb tekstu pionowego (obrót 90° lub pionowo)</div>
+        </td>
+        <td class=""><span class="cmp-pill">Góra / Dół</span></td>
+        <td class="col-pro"><span class="cmp-pill is-pro">4 krawędzie</span></td>
+      </tr>
+<tr class="compare-cat-row" data-cat-group="1"><td colspan="3">Wygląd, szkło i presety</td></tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Wbudowane i własne presety</div>
+          <div class="compare-feat-desc">Własne presety oraz import i eksport plików .json</div>
+        </td>
+        <td class=""><span class="cmp-pill">4 bazowe</span></td>
+        <td class="col-pro"><span class="cmp-pill is-pro">Wszystkie 20 + .json</span></td>
+      </tr>
+<tr class="compare-row" data-diff="0">
+        <td>
+          <div class="compare-feat-name">Kolory tła i ramki, przezroczystość, obramowania i ikony</div>
+          <div class="compare-feat-desc">Pipeta kolorów z ekranu, rogi, cień, pasek przewijania i przycisk ustawień</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Rozmycie szkła Acrylic i Aero</div>
+          <div class="compare-feat-desc">Sprzętowe rozmycie DWM (w Free czysta przezroczystość)</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Poświata (Colored glow)</div>
+          <div class="compare-feat-desc">Konfigurowalna poświata wokół obramowania panelu</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Własny obraz tła panelu</div>
+          <div class="compare-feat-desc">Dowolna grafika jako tło wybranego panelu Folden</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Pełna typografia nagłówka i kolor nazw plików</div>
+          <div class="compare-feat-desc">Własna czcionka, rozmiar, kolor, cień, obrys, odstęp liter oraz własny kolor nazw plików</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Malarz stylów</div>
+          <div class="compare-feat-desc">Kopiowanie stylu (Shift = wiele okien, Ctrl + Z = cofnij)</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-cat-row" data-cat-group="1"><td colspan="3">Automatyzacja i przepływ pracy</td></tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Połączenia Folden</div>
+          <div class="compare-feat-desc">Podpinanie folderów z dysku i nawigacja po podfolderach</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Reguły plików i Widok dynamiczny</div>
+          <div class="compare-feat-desc">Obserwacja wg rozszerzeń i wieku: przenoszenie lub podgląd na żywo</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Quick Flop (Alt + ~)</div>
+          <div class="compare-feat-desc">Przywołanie paneli Folden nad otwarte okna jednym skrótem</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Zwijanie do belki</div>
+          <div class="compare-feat-desc">Dwuklik (Free), autozwijanie kursorem i osobny styl belki (Pro)</div>
+        </td>
+        <td class=""><span class="cmp-pill">Dwuklik</span></td>
+        <td class="col-pro"><span class="cmp-pill is-pro">Dwuklik + kursor</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Fizyka i krzywe animacji</div>
+          <div class="compare-feat-desc">Czas trwania, sprężystość, krzywe i odbicie</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-cat-row" data-cat-group="1"><td colspan="3">Pulpity, monitory i prywatność</td></tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Pulpity wirtualne Windows 10 / 11</div>
+          <div class="compare-feat-desc">Przypinanie do wybranego pulpitu</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="1">
+        <td>
+          <div class="compare-feat-name">Profile układów dla monitorów</div>
+          <div class="compare-feat-desc">Osobne pozycje i rozmiary dla konfiguracji ekranów</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-no" aria-label="Niedostępne">-</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="0">
+        <td>
+          <div class="compare-feat-name">Magnetyczne dokowanie i ochrona Win + D</div>
+          <div class="compare-feat-desc">Przyciąganie, Shift = 1 px i bezpieczeństwo Win + D</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="0">
+        <td>
+          <div class="compare-feat-name">Tryb Portable, .foldenbackup i OneDrive</div>
+          <div class="compare-feat-desc">Działa lokalnie, bez sterowników jądra i wymuszania pobrań</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+<tr class="compare-row" data-diff="0">
+        <td>
+          <div class="compare-feat-name">Aktualizacje SHA-256 i język PL / EN</div>
+          <div class="compare-feat-desc">Weryfikacja sum kontrolnych Setup i Portable</div>
+        </td>
+        <td class=""><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+        <td class="col-pro"><span class="cmp-mark cmp-yes" aria-label="Dostępne">✓</span></td>
+      </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+
+        <div class="pricing-foot">
+          <div class="beta-row">
+            <span>Chcesz najpierw potestować? Możesz też odebrać darmowy klucz Beta.</span>
+            <a class="vt-text-link" href="https://folden-license.folden.workers.dev/?lang=pl#betaRequestSection">Folden Portal →</a>
+          </div>
+          <div class="pricing-sub-row">
+            <span class="pricing-reassure">Bez ingerencji w explorer.exe · Odinstalowanie nie usuwa plików · Przenoszenie klucza po formacie</span>
+            <button type="button" class="inline-action-btn inline-action-quiet" data-lightbox-index="15">Podgląd okna Licencji i Triala 14 dni ↗</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Open Verification & Local-First Security (Clean Builds First!) -->
+    <section id="security" class="section section-alt">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head-copy">
+            <h2>Publiczna weryfikacja i działanie lokalne</h2>
+            <p class="section-lead" id="securityLead">Każdy plik wydania <span data-ver-slot="prefixed">v3.8.6</span> ma publiczną sumę SHA-256 i raport VirusTotal. Główny plik Folden.exe oraz paczka Portable.zip są czyste we wszystkich silnikach.</p>
+          </div>
+          <a class="inline-action-btn inline-action-quiet" data-releases-link href="https://github.com/Dominadio/Folden.app/releases/tag/v3.8.6" target="_blank" rel="noopener noreferrer">GitHub Releases i SHA256SUMS.txt ↗</a>
+        </div>
+
+        <div class="manifest-list" role="table" aria-label="Manifest bezpieczeństwa wydania">
+          <div class="manifest-head sr-only" role="rowgroup">
+            <div role="row">
+              <span role="columnheader">Plik wydania</span>
+              <span role="columnheader">Wynik VirusTotal</span>
+              <span role="columnheader">SHA-256</span>
+              <span role="columnheader">Raport i zrzut</span>
+            </div>
+          </div>
+          <div role="rowgroup">
+            <div class="manifest-row" role="row" data-manifest-id="exe">
+  <div class="manifest-file" role="cell">
+    <div class="manifest-name">Folden.exe</div>
+    <div class="manifest-sub"><span class="mono-dim" data-size-slot="exe">862 KB</span> · <span>Główny plik wykonywalny. Czysty wynik ze wszystkich 70 silników.</span></div>
+  </div>
+  <div class="manifest-score" role="cell">
+    <span class="vt-score ok">0 / 70</span>
+  </div>
+  <div class="manifest-hash" role="cell">
+    <code class="vt-hash-short" title="d2b21bf03a8d9252311ded34843a85fdc103f3241f0c8247f1007bc77fe49552">d2b21bf0…7fe49552</code>
+    <button type="button" class="vt-copy-btn" data-copy-sha="d2b21bf03a8d9252311ded34843a85fdc103f3241f0c8247f1007bc77fe49552">Kopiuj SHA-256</button>
+  </div>
+  <div class="manifest-links" role="cell">
+    <a class="vt-text-link" href="https://www.virustotal.com/gui/file/d2b21bf03a8d9252311ded34843a85fdc103f3241f0c8247f1007bc77fe49552" target="_blank" rel="noopener noreferrer">VirusTotal ↗</a>
+    <button type="button" class="vt-shot-link" data-lightbox-index="12">Zrzut</button>
+  </div>
+</div>
+<div class="manifest-row" role="row" data-manifest-id="portable">
+  <div class="manifest-file" role="cell">
+    <div class="manifest-name">Folden-v3.8.6-Portable.zip</div>
+    <div class="manifest-sub"><span class="mono-dim" data-size-slot="portable">844 KB</span> · <span>Paczka bez instalacji z lokalnym folderem Data. Czysty wynik ze wszystkich 67 silników.</span></div>
+  </div>
+  <div class="manifest-score" role="cell">
+    <span class="vt-score ok">0 / 67</span>
+  </div>
+  <div class="manifest-hash" role="cell">
+    <code class="vt-hash-short" title="f96fc28933d29dd8c810312eb6a463bf3dc46f9aafa66fa2a523a998c8a5a998">f96fc289…c8a5a998</code>
+    <button type="button" class="vt-copy-btn" data-copy-sha="f96fc28933d29dd8c810312eb6a463bf3dc46f9aafa66fa2a523a998c8a5a998">Kopiuj SHA-256</button>
+  </div>
+  <div class="manifest-links" role="cell">
+    <a class="vt-text-link" href="https://www.virustotal.com/gui/file/f96fc28933d29dd8c810312eb6a463bf3dc46f9aafa66fa2a523a998c8a5a998" target="_blank" rel="noopener noreferrer">VirusTotal ↗</a>
+    <button type="button" class="vt-shot-link" data-lightbox-index="11">Zrzut</button>
+  </div>
+</div>
+<div class="manifest-row" role="row" data-manifest-id="setup">
+  <div class="manifest-file" role="cell">
+    <div class="manifest-name">Folden-v3.8.6-Setup.exe</div>
+    <div class="manifest-sub"><span class="mono-dim" data-size-slot="setup">2,58 MB</span> · <span>4 wykrycia heurystyczne dla niepodpisanego instalatora Inno Setup. Główne silniki czyste; Portable ma 0/67.</span></div>
+  </div>
+  <div class="manifest-score" role="cell">
+    <span class="vt-score warn">4 / 70</span>
+  </div>
+  <div class="manifest-hash" role="cell">
+    <code class="vt-hash-short" title="fd0c5d9076ab5c0cb1a39a01606cdbe19f9acb8da82c84c5d41e8d4f18324833">fd0c5d90…18324833</code>
+    <button type="button" class="vt-copy-btn" data-copy-sha="fd0c5d9076ab5c0cb1a39a01606cdbe19f9acb8da82c84c5d41e8d4f18324833">Kopiuj SHA-256</button>
+  </div>
+  <div class="manifest-links" role="cell">
+    <a class="vt-text-link" href="https://www.virustotal.com/gui/file/fd0c5d9076ab5c0cb1a39a01606cdbe19f9acb8da82c84c5d41e8d4f18324833" target="_blank" rel="noopener noreferrer">VirusTotal ↗</a>
+    <button type="button" class="vt-shot-link" data-lightbox-index="13">Zrzut</button>
+  </div>
+</div>
+          </div>
+        </div>
+
+        <div class="sec-foot-row">
+          <button type="button" class="inline-action-btn" data-open-smartscreen>Windows pokazał ostrzeżenie SmartScreen? Zobacz instrukcję (2 kroki) →</button>
+          <span class="sec-note-dim">Sprawdź lokalnie przez PowerShell Get-FileHash</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. From the Author -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="author-note">
+          <h2>Dlaczego powstał Folden</h2>
+          <p>Chciałem mieć półprzezroczyste panele na pulpicie Windows, które nie ingerują w explorer.exe, nie psują się po aktualizacjach systemu i nie wymagają konta ani abonamentu.</p>
+          <p>Folden jest napisany bezpośrednio w C# na .NET Framework 4.7.2 i Win32, dzięki czemu pozostaje mały i szybki na codziennym sprzęcie. Zgłoszenia błędów i maile czytam osobiście pod folden.app@proton.me.</p>
+          <p class="author-sig">Dominik (Dominadio), twórca Folden</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FAQ (All 12 Questions Statically Present in HTML, 1:1 with FAQPage JSON-LD) -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-sidebar">
+            <h2>Pytania i odpowiedzi</h2>
+            <div class="faq-tabs" role="tablist" aria-label="Kategorie pytań">
+              <button type="button" class="filter-tab active" id="faqTab-privacy" role="tab" tabindex="0" aria-selected="true" aria-controls="faqList" data-faq-tab="privacy">Pliki i prywatność</button>
+<button type="button" class="filter-tab" id="faqTab-tech" role="tab" tabindex="-1" aria-selected="false" aria-controls="faqList" data-faq-tab="tech">Architektura</button>
+<button type="button" class="filter-tab" id="faqTab-licensing" role="tab" tabindex="-1" aria-selected="false" aria-controls="faqList" data-faq-tab="licensing">Licencja</button>
+            </div>
+            <a class="inline-action-btn inline-action-quiet faq-gh-link" href="https://github.com/Dominadio/Folden.app/blob/main/FAQ.pl.md" target="_blank" rel="noopener noreferrer">Pełne FAQ techniczne na GitHubie ↗</a>
+          </div>
+
+          <div class="faq-list" id="faqList" role="tabpanel" aria-labelledby="faqTab-privacy">
+            <div class="faq-item is-open" data-faq-group="privacy">
+        <button type="button" class="faq-q-btn" aria-expanded="true" aria-controls="faq-panel-privacy-0">
+          <span>Czy Folden wysyła moje pliki lub układ pulpitu?</span>
+          <span class="faq-icon" aria-hidden="true">−</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-privacy-0">
+          <p>Nigdy. Twoje pliki, zawartość folderów, nazwy paneli Folden, własne motywy i reguły zostają wyłącznie na komputerze. Logi diagnostyczne również zostają lokalnie.</p>
+        </div>
+      </div>
+<div class="faq-item" data-faq-group="privacy">
+        <button type="button" class="faq-q-btn" aria-expanded="false" aria-controls="faq-panel-privacy-1">
+          <span>Kiedy aplikacja łączy się z internetem?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-privacy-1" hidden>
+          <p>Wyłącznie przez HTTPS w sprawie opcjonalnej licencji, aktualizacji weryfikowanych sumą SHA-256 (maksymalnie raz na 24 h lub ręcznie) oraz prostych zapytań synchronizacji urządzenia. W Ustawienia → System możesz osobno wyłączyć automatyczne sprawdzanie aktualizacji albo wyłączyć komunikację w tle, aby zatrzymać 100% ruchu w tle.</p>
+        </div>
+      </div>
+<div class="faq-item" data-faq-group="privacy">
+        <button type="button" class="faq-q-btn" aria-expanded="false" aria-controls="faq-panel-privacy-2">
+          <span>Czy Folden może usunąć moje pliki lub wymusić pobieranie z OneDrive?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-privacy-2" hidden>
+          <p>Zwykłe panele Folden trzymają lekkie skróty i nie ruszają oryginałów. Odinstalowanie Folden nigdy nie usuwa plików z pulpitu, usuwanie plików z dysku zawsze wymaga potwierdzenia i kieruje je do Kosza, a miniatury OneDrive czytane są tylko z pamięci lokalnej.</p>
+        </div>
+      </div>
+<div class="faq-item" data-faq-group="privacy">
+        <button type="button" class="faq-q-btn" aria-expanded="false" aria-controls="faq-panel-privacy-3">
+          <span>Czy program zbiera telemetrię?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-privacy-3" hidden>
+          <p>W aplikacji nie ma reklam, zewnętrznych SDK śledzących ani automatycznego wysyłania plików czy raportów awarii. Aby chronić przed nadużyciami i mierzyć aktywne instalacje (DAU/WAU/MAU) oraz stabilność wydań, zapytania w tle zapisują wyłącznie jednokierunkowy skrót SHA-256 identyfikatora sprzętu oraz kraj i ASN. Całą komunikację w tle możesz wyłączyć w Ustawieniach.</p>
+        </div>
+      </div>
+<div class="faq-item is-group-hidden" data-faq-group="tech">
+        <button type="button" class="faq-q-btn" aria-expanded="false" aria-controls="faq-panel-tech-0">
+          <span>Czy instaluje sterowniki jądra lub wstrzykuje kod do explorer.exe?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-tech-0" hidden>
+          <p>Nie. Folden działa jako zwykły proces użytkownika bez sterowników jądra, usług systemowych i wstrzykiwania bibliotek DLL. Nie koliduje z systemami anti-cheat w grach.</p>
+        </div>
+      </div>
+<div class="faq-item is-group-hidden" data-faq-group="tech">
+        <button type="button" class="faq-q-btn" aria-expanded="false" aria-controls="faq-panel-tech-1">
+          <span>Czy działa z animowanymi tapetami?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-tech-1" hidden>
+          <p>Tak. Panele działają nad zwykłymi i animowanymi tapetami z pełnym wsparciem rozmycia Acrylic/Aero, kolorowej poświaty, Quick Flop i ochrony widoczności przy Win + D.</p>
+        </div>
+      </div>
+<div class="faq-item is-group-hidden" data-faq-group="tech">
+        <button type="button" class="faq-q-btn" aria-expanded="false" aria-controls="faq-panel-tech-2">
+          <span>Dlaczego Setup.exe ma 4 / 70 na VirusTotal?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-tech-2" hidden>
+          <p>Instalator nie ma jeszcze płatnego certyfikatu EV Code Signing, więc 4 silniki heurystyczne (Arctic Wolf, DeepInstinct, SecureAge, Skyhigh SWG) oznaczają wrapper Inno Setup. Główne silniki, Folden.exe (0/70) i Portable (0/67) są czyste.</p>
+        </div>
+      </div>
+<div class="faq-item is-group-hidden" data-faq-group="tech">
+        <button type="button" class="faq-q-btn" aria-expanded="false" aria-controls="faq-panel-tech-3">
+          <span>Czy wspiera wiele monitorów i długie ścieżki?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-tech-3" hidden>
+          <p>Tak. Obsługuje PerMonitorV2 DPI, osobne profile układów dla każdego zestawu ekranów, ścieżki powyżej 260 znaków oraz atomowy zapis konfiguracji z zapasowym plikiem .bak.</p>
+        </div>
+      </div>
+<div class="faq-item is-group-hidden" data-faq-group="licensing">
+        <button type="button" class="faq-q-btn" aria-expanded="false" aria-controls="faq-panel-licensing-0">
+          <span>Czy licencja działa bez internetu?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-licensing-0" hidden>
+          <p>Tak. Aktywowany klucz Pro lub Beta działa w trybie offline (soft-offline). Brak sieci lub przerwa po stronie serwera nigdy nie wyłącza aktywnej licencji.</p>
+        </div>
+      </div>
+<div class="faq-item is-group-hidden" data-faq-group="licensing">
+        <button type="button" class="faq-q-btn" aria-expanded="false" aria-controls="faq-panel-licensing-1">
+          <span>Co się dzieje po zakończeniu 14-dniowego okresu próbnego?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-licensing-1" hidden>
+          <p>Trial jest dobrowolny i nie wymaga karty. Po jego zakończeniu wszystkie pliki i ustawienia zostają na dysku, a funkcje Pro przestają być aktywne.</p>
+        </div>
+      </div>
+<div class="faq-item is-group-hidden" data-faq-group="licensing">
+        <button type="button" class="faq-q-btn" aria-expanded="false" aria-controls="faq-panel-licensing-2">
+          <span>Czy przeniosę klucz na inny komputer?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-licensing-2" hidden>
+          <p>Tak. Wystarczy dezaktywować klucz w Ustawieniach na starym PC lub użyć wbudowanego przenoszenia samoobsługowego po formacie dysku.</p>
+        </div>
+      </div>
+<div class="faq-item is-group-hidden" data-faq-group="licensing">
+        <button type="button" class="faq-q-btn" aria-expanded="false" aria-controls="faq-panel-licensing-3">
+          <span>Setup.exe czy wersja Portable?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a-panel" id="faq-panel-licensing-3" hidden>
+          <p>Setup.exe instaluje program dla bieżącego użytkownika bez uprawnień administratora i dodaje opcjonalny autostart. Portable działa od razu z dowolnego folderu, zapisując dane w podfolderze Data bez zmian w rejestrze.</p>
+        </div>
+      </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Closing Download Band (Target of navbar #download-cta) -->
+    <section class="closing-section" id="download-cta">
+      <div class="container">
+        <div class="closing-band">
+          <div class="closing-copy">
+            <h2>Wypróbuj Folden na swoim pulpicie</h2>
+            <p class="closing-meta">
+              <span>Windows 10 / 11 · <span data-ver-slot="prefixed">v3.8.6</span> · .NET 4.7.2 · PL / EN · Wersja Free na zawsze</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <button type="button" class="inline-text-link" data-open-smartscreen>Informacja o SmartScreen</button>
+            </p>
+          </div>
+          <div class="closing-cta-wrap">
+            <div class="mobile-send-card closing-mobile-send">
+              <p class="mobile-send-title">Przeglądasz na telefonie? Zapisz link na komputer Windows</p>
+              <button type="button" class="btn btn-primary btn-lg mobile-share-btn" data-share-site-link>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                <span>Wyślij link na PC</span>
+              </button>
+              <span class="mobile-secondary-note">Pobierasz bezpośrednio na Windows?</span>
+            </div>
+            <div class="closing-actions">
+              <a class="btn btn-primary btn-lg" data-dl-kind="setup" href="https://folden-license.folden.workers.dev/v1/updates/download/installer?channel=stable">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4.5 11.2 3.3v8H3v-6.8Zm9.2-1.3L21 2v9.3h-8.8V3.2ZM3 12.7h8.2v8L3 19.5v-6.8Zm9.2 0H21V22l-8.8-1.2v-8.1Z"/></svg>
+                <span>Pobierz za darmo (Setup.exe · <span data-size-slot="setup">2,58 MB</span>)</span>
+              </a>
+              <a class="btn btn-secondary btn-lg" data-dl-kind="portable" href="https://folden-license.folden.workers.dev/v1/updates/download/portable?channel=stable">Portable (.zip · <span data-size-slot="portable">844 KB</span>)</a>
+            </div>
+          </div>
+        </div>
+        <div class="dl-helper dl-helper-closing hidden" id="closingDlHelper" role="status" aria-live="polite">
+          <div class="dl-helper-text">
+            <strong>Pobieranie Folden-<span data-ver-slot="prefixed">v3.8.6</span>-Setup.exe (<span data-size-slot="setup">2,58 MB</span>)</strong>
+            <p>Jeśli Windows SmartScreen pokaże „Nieznany wydawca” (projekt bez płatnego certyfikatu EV), kliknij Więcej informacji → Uruchom mimo to. Wolisz paczkę bez ostrzeżeń instalatora? <a href="https://folden-license.folden.workers.dev/v1/updates/download/portable?channel=stable" data-dl-kind="portable">Pobierz Portable.zip (0/67 VT)</a>.</p>
+          </div>
+          <div class="dl-helper-actions">
+            <button type="button" class="inline-action-btn" data-open-smartscreen>Szczegóły SmartScreen</button>
+            <button type="button" class="dl-helper-close" id="closingDlHelperCloseBtn" data-dl-helper-close="closingDlHelper" aria-label="Zamknij">✕</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a class="brand footer-brand" href="#top" aria-label="Folden">
+          <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><path d="M 13.5 7 H 50.5 A 6.5 6.5 0 0 1 57 13.5 V 18.5 A 1.5 1.5 0 0 1 55.5 20 H 8.5 A 1.5 1.5 0 0 1 7 18.5 V 13.5 A 6.5 6.5 0 0 1 13.5 7 Z" fill="currentColor"/><path d="M 8.5 23 H 55.5 A 1.5 1.5 0 0 1 57 24.5 V 50.5 A 6.5 6.5 0 0 1 50.5 57 H 13.5 A 6.5 6.5 0 0 1 7 50.5 V 24.5 A 1.5 1.5 0 0 1 8.5 23 Z" fill="currentColor"/></svg>
+          <span class="wordmark">FOLDEN</span>
+        </a>
+        <p class="footer-copy"><span data-ver-slot="prefixed">v3.8.6</span> · Dominik (Dominadio) · Działa lokalnie</p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Produkt</div>
+        <a href="#features">Funkcje</a>
+        <a href="#themes">Presety</a>
+        <a href="#compare">Porównanie</a>
+        <a href="#pricing">Cena</a>
+        <a href="https://folden-license.folden.workers.dev/?lang=pl#betaRequestSection">Program Beta</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Zaufanie i prawo</div>
+        <a href="#security">VirusTotal i SHA-256</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://folden-license.folden.workers.dev/privacy?lang=pl">Polityka prywatności</a>
+        <a href="https://folden-license.folden.workers.dev/eula?lang=pl">Umowa licencyjna (EULA)</a>
+        <a href="https://folden-license.folden.workers.dev/licenses?lang=pl">Licencje OSS</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Kontakt</div>
+        <a href="https://github.com/Dominadio/Folden.app" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://github.com/Dominadio/Folden.app/releases/tag/v3.8.6" data-releases-link target="_blank" rel="noopener noreferrer">Wydania i SHA256SUMS</a>
+        <a href="mailto:folden.app@proton.me">folden.app@proton.me</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SmartScreen Modal -->
+  <div id="smartscreenModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="ssModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="ssModalTitle">Jak uruchomić przy pierwszym starcie</h3>
+        <button type="button" class="lb-btn" id="ssModalCloseBtn" aria-label="Zamknij">✕</button>
+      </div>
+      <p class="modal-intro">Folden jest rozwijany niezależnie i nie ma jeszcze płatnego certyfikatu EV Code Signing, więc Windows SmartScreen może pokazać okno „Nieznany wydawca”.</p>
+      <div class="ss-steps-grid">
+        <div class="ss-step-box">
+          <div class="ss-step-num">01</div>
+          <div class="ss-step-title">Kliknij „Więcej informacji”</div>
+          <p>W niebieskim oknie systemu Windows pod tekstem komunikatu.</p>
+        </div>
+        <div class="ss-step-box">
+          <div class="ss-step-num">02</div>
+          <div class="ss-step-title">Kliknij „Uruchom mimo to”</div>
+          <p>Przycisk pojawi się na dole okna, aby uruchomić Folden.</p>
+        </div>
+      </div>
+      <div class="ss-verify-bar">
+        <code id="ssHashCmd">Get-FileHash &lt;plik&gt; -Algorithm SHA256</code>
+        <button type="button" class="vt-copy-btn" id="ssCopyCmdBtn">Kopiuj</button>
+      </div>
+      <p class="modal-foot">
+        <span>Wolisz paczkę bez ostrzeżenia instalatora? Sprawdź</span>
+        <a href="#security" id="ssModalSecLink">Portable (0/67) i raporty VirusTotal ↓</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div id="videoModal" class="lightbox hidden" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="video-modal-dialog">
+      <div class="video-modal-frame">
+        <video id="videoModalPlayer" controls playsinline preload="none"></video>
+      </div>
+      <div class="lightbox-bar">
+        <p class="lightbox-caption" id="videoModalTitle"></p>
+        <div class="lightbox-controls">
+          <button type="button" class="lb-btn" id="videoModalCloseBtn" aria-label="Zamknij">✕</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightboxModal" class="lightbox hidden" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <div class="lightbox-dialog">
+      <div class="lightbox-media" id="lightboxMedia">
+        <img id="lightboxImg" alt="" />
+      </div>
+      <div class="lightbox-bar">
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+        <div class="lightbox-controls">
+          <button type="button" class="lb-btn" id="lbZoomOutBtn" aria-label="Oddal">−</button>
+          <button type="button" class="lb-btn lb-zoom-reset" id="lbZoomResetBtn" aria-label="Resetuj powiększenie">100%</button>
+          <button type="button" class="lb-btn" id="lbZoomInBtn" aria-label="Przybliż">+</button>
+          <span class="lb-sep" aria-hidden="true"></span>
+          <button type="button" class="lb-btn" id="lbPrevBtn" aria-label="Poprzedni zrzut">←</button>
+          <span class="lightbox-counter" id="lbCounter">1 / 18</span>
+          <button type="button" class="lb-btn" id="lbNextBtn" aria-label="Następny zrzut">→</button>
+          <button type="button" class="lb-btn" id="lbCloseBtn" aria-label="Zamknij">✕</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script id="folden-page-data" type="application/json">{"lang":"pl","assetPrefix":"../","assetRev":"3.8.6-r1","siteBaseUrl":"https://dominadio.github.io/Folden.app","canonicalUrl":"https://dominadio.github.io/Folden.app/pl/","workerOrigin":"https://folden-license.folden.workers.dev","githubRepoUrl":"https://github.com/Dominadio/Folden.app","presets":[{"id":"fluent-acrylic","name":"Fluent Acrylic","tier":"pro","cat":"glass","blur":"Acrylic","bg":"#202020","bgAlpha":0.24,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#FFFFFF","glow":false,"glowColor":""},{"id":"cyberpunk-neon","name":"Cyberpunk Neon","tier":"pro","cat":"colorful","blur":"Acrylic","bg":"#161829","bgAlpha":0.59,"hdrPos":"bottom","radius":0,"borderThick":2,"borderColor":"#00E5FF","glow":true,"glowColor":"#00E5FF"},{"id":"tokyo-night","name":"Tokyo Night","tier":"pro","cat":"dark","blur":"Acrylic","bg":"#1A1B26","bgAlpha":0.82,"hdrPos":"bottom","radius":12,"borderThick":1,"borderColor":"#7AA2F7","glow":true,"glowColor":"#BB9AF7"},{"id":"sunset-coral","name":"Sunset Coral","tier":"pro","cat":"colorful","blur":"Acrylic","bg":"#3B121D","bgAlpha":0.63,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#FF6B6B","glow":true,"glowColor":"#FF6B6B"},{"id":"clean-semi","name":"Clean Semitransparent","tier":"free","cat":"dark","blur":"None","bg":"#000000","bgAlpha":0.54,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#FFFFFF","glow":false,"glowColor":""},{"id":"nord-frost","name":"Nord Frost Aurora","tier":"pro","cat":"dark","blur":"Acrylic","bg":"#2E3440","bgAlpha":0.41,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#88C0D0","glow":true,"glowColor":"#88C0D0"},{"id":"emerald-forest","name":"Emerald Forest","tier":"pro","cat":"colorful","blur":"Acrylic","bg":"#0B2E23","bgAlpha":0.65,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#10B981","glow":true,"glowColor":"#10B981"},{"id":"royal-amethyst","name":"Royal Amethyst","tier":"pro","cat":"colorful","blur":"Acrylic","bg":"#24123A","bgAlpha":0.65,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#A855F7","glow":true,"glowColor":"#A855F7"},{"id":"ocean-breeze","name":"Ocean Breeze","tier":"pro","cat":"colorful","blur":"Acrylic","bg":"#0A2E3D","bgAlpha":0.45,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#06B6D4","glow":true,"glowColor":"#06B6D4"},{"id":"solar-amber","name":"Solar Amber","tier":"pro","cat":"colorful","blur":"Acrylic","bg":"#331E09","bgAlpha":0.65,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#F59E0B","glow":true,"glowColor":"#F59E0B"},{"id":"pure-invisible","name":"Pure Invisible","tier":"free","cat":"glass","blur":"None","bg":"#000000","bgAlpha":0,"hdrPos":"top","radius":0,"borderThick":0,"borderColor":"#FFFFFF","glow":false,"glowColor":""},{"id":"frosted-graphite","name":"Frosted Graphite","tier":"pro","cat":"glass","blur":"Acrylic","bg":"#2C2C2E","bgAlpha":0.22,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#FFFFFF","glow":false,"glowColor":""},{"id":"frosted-classic","name":"Frosted Glass Classic","tier":"pro","cat":"glass","blur":"Aero","bg":"#1A2634","bgAlpha":0.2,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#FFFFFF","glow":false,"glowColor":""},{"id":"stealth-oled","name":"Stealth Dark OLED","tier":"free","cat":"dark","blur":"None","bg":"#0A0A0A","bgAlpha":0.88,"hdrPos":"top","radius":6,"borderThick":1,"borderColor":"#383838","glow":false,"glowColor":""},{"id":"minimal-white","name":"Minimalist White Glass","tier":"pro","cat":"light","blur":"Acrylic","bg":"#FFFFFF","bgAlpha":0.57,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#FFFFFF","glow":false,"glowColor":""},{"id":"sky-daylight","name":"Sky Daylight Glass","tier":"pro","cat":"light","blur":"Acrylic","bg":"#E0F2FE","bgAlpha":0.59,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#7DD3FC","glow":false,"glowColor":""},{"id":"paper-snow","name":"Paper Snow","tier":"free","cat":"light","blur":"None","bg":"#FAFAFC","bgAlpha":0.92,"hdrPos":"top","radius":14,"borderThick":1,"borderColor":"#D4D4D8","glow":false,"glowColor":""},{"id":"warm-alabaster","name":"Warm Alabaster","tier":"pro","cat":"light","blur":"Acrylic","bg":"#FDF6E9","bgAlpha":0.76,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#E6D2B5","glow":false,"glowColor":""},{"id":"daylight-frost","name":"Daylight Frost","tier":"pro","cat":"light","blur":"Acrylic","bg":"#F5F5F7","bgAlpha":0.53,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#FFFFFF","glow":false,"glowColor":""},{"id":"pastel-rose","name":"Pastel Rose Quartz","tier":"pro","cat":"light","blur":"Acrylic","bg":"#FFE4E6","bgAlpha":0.69,"hdrPos":"top","radius":12,"borderThick":1,"borderColor":"#FDA4AF","glow":false,"glowColor":""}],"slides":[{"src":"../assets/screenshots/01-hero-desktop.webp?v=3.8.6-r1","caption":"Pulpit Windows 11 z panelami PROGRAMS, PROJECTS, GAMES, LAUNCHER oraz zwiniętymi belkami STUFF, CODING i FOLDERS."},{"src":"../assets/screenshots/02-quick-flop.webp?v=3.8.6-r1","caption":"Quick Flop (Alt + ~): wszystkie panele Folden wysunięte ponad okno VS Code z przeciąganiem plików prosto do edytora."},{"src":"../assets/screenshots/03-settings-appearance.webp?v=3.8.6-r1","caption":"Ustawienia wyglądu (20 presetów, szkło Acrylic/Aero, krycie) obok paneli na tapecie z podglądem na żywo."},{"src":"../assets/screenshots/04-view-modes.webp?v=3.8.6-r1","caption":"Trzy tryby widoku obok siebie: Tylko ikony (PROGRAMS), Szczegóły z kolumnami (PROJECTS / Downloads) oraz Ikony + nazwy."},{"src":"../assets/screenshots/05-auto-rules.webp?v=3.8.6-r1","caption":"Automatyczne reguły plików i Widok dynamiczny: przefiltrowane dokumenty z Pulpitu wyświetlają się na żywo w panelu obok."},{"src":"../assets/screenshots/07-context-menu.webp?v=3.8.6-r1","caption":"Ciemne menu kontekstowe Fluent: wybór widoku, sortowanie, zwijanie do belki i Malarz stylów."},{"src":"../assets/screenshots/06-presets-dark.webp?v=3.8.6-r1","caption":"6 ciemnych presetów na tapecie Obsidian Glass (belki na górnej i dolnej krawędzi, rozmycie szkła oraz kolorowa poświata)."},{"src":"../assets/screenshots/06b-presets-light.webp?v=3.8.6-r1","caption":"6 jasnych presetów na jasnej tapecie Windows 11."},{"src":"../assets/screenshots/06c-presets-colorful.webp?v=3.8.6-r1","caption":"5 kolorowych presetów na tapecie Alpine Fjord Blue Hour oraz Fluent Acrylic dla porównania."},{"src":"../assets/screenshots/09-idle-performance-en.png?v=3.8.6-r1","caption":"Menedżer zadań Windows (panele widoczne na pulpicie, UI EN): 0% CPU, ok. 27,7 MB RAM, 0 MB/s dysku, 0 Mb/s sieci (przykładowy pomiar; zużycie RAM zależy od konfiguracji i liczby paneli)."},{"src":"../assets/screenshots/09b-idle-background-en.png?v=3.8.6-r1","caption":"Menedżer zadań Windows (panele przykryte oknami, UI EN): 0% CPU, ok. 3,1 MB RAM, 0 MB/s dysku, 0 Mb/s sieci (przykładowy pomiar; zużycie RAM zależy od konfiguracji i liczby paneli)."},{"src":"../assets/screenshots/vt-portable-zip.webp?v=3.8.6-r1","caption":"VirusTotal (Folden-v3.8.6-Portable.zip): 0 / 67 wykryć."},{"src":"../assets/screenshots/vt-folden-exe.webp?v=3.8.6-r1","caption":"VirusTotal (Folden.exe v3.8.6): 0 / 70 wykryć."},{"src":"../assets/screenshots/vt-setup-exe.webp?v=3.8.6-r1","caption":"VirusTotal (Folden-v3.8.6-Setup.exe): 4 / 70 (wykrycia heurystyczne dla niepodpisanego instalatora Inno Setup: Arctic Wolf, DeepInstinct, SecureAge, Skyhigh SWG; BitDefender, ESET-NOD32, Avast, AVG, CrowdStrike Falcon, Fortinet i Google: czysty)."},{"src":"../assets/screenshots/03b-settings-search.webp?v=3.8.6-r1","caption":"Wyszukiwarka ustawień Ctrl + K z wynikami dla Colored glow oraz Collapsed bar style."},{"src":"../assets/screenshots/03d-settings-license.webp?v=3.8.6-r1","caption":"Zakładka License: dobrowolny 14-dniowy Trial Pro bez karty, aktywacja klucza i warianty 1 / 3 urządzenia."},{"src":"../assets/screenshots/05b-connections.webp?v=3.8.6-r1","caption":"Połączenia Folden: podpinanie folderu z dysku (Downloads) oraz szybkie szablony reguł."},{"src":"../assets/screenshots/05c-file-rules.webp?v=3.8.6-r1","caption":"Konfigurator reguł plików: wybór folderu źródłowego, kategorii/rozszerzeń, akcji przenoszenia lub Widoku dynamicznego i filtra wieku."}],"strings":{"heroHintCompare":"Przesuń suwak, aby porównać ten sam pulpit Windows 11","heroHintCollapsed":"Kliknij zrzut, aby powiększyć go w pełnej rozdzielczości","heroHintVideo":"Przegląd widoków, presetów i Menedżera zadań (1440p60, napisy EN)","qfStateOverlay":"Nad oknami","qfStateDesktop":"Na pulpicie","metaNone":"Brak (czyste)","metaTop":"Góra","metaBottom":"Dół","presetAltSuffix":" - zrzut presetu na Windows 11","borderNone":"brak","perfAltVisible":"Menedżer zadań Windows (UI EN) pokazujący 0% CPU, przykładowy pomiar: ok. 27,7 MB RAM, 0 MB/s dysku i 0 Mb/s sieci dla procesu Folden","perfAltBg":"Menedżer zadań Windows w tle (UI EN): 0% CPU, ok. 3,1 MB RAM, 0 MB/s dysku i 0 Mb/s sieci","vtCopySha":"Kopiuj SHA-256","vtCopiedSha":"Skopiowano ✓","ssCopy":"Kopiuj","ssHashCmd":"Get-FileHash \u003cplik> -Algorithm SHA256","toastCopied":"Skopiowano do schowka ✓","toastCopyFail":"Nie udało się skopiować","toastLinkCopied":"Skopiowano link do Folden.app ✓","mobileShareTitle":"Folden - Organizer pulpitu dla Windows","mobileShareText":"Lekki, lokalny organizer pulpitu dla Windows 10 i 11.","vidCollapseTitle":"Płynne zwijanie i rozwijanie paneli na tapecie Obsidian Glass (12s)","vidQuickFlopTitle":"Quick Flop (Alt + ~): panele Folden wysuwają się ponad Eksplorator Windows (13s)","vidPreviewTitle":"Przełączanie presetów na żywo, galeria stylów, poświata, pipeta i cofanie (30s)","vidRulesTitle":"Reguły plików i Widok dynamiczny: zdjęcia i dokumenty pojawiają się na żywo (9s)","vidPainterTitle":"Malarz stylów z ciemnego menu Fluent (12s)","proBadgeLaunch":"PREMIERA · 4.x","proBadgeAvail":"Dostępny · 4.x","proBadgeSoon":"Wkrótce · 4.x","proCtaBuy":"Kup Folden Pro →","proCtaSoon":"Zobacz warianty Pro →","proPriceSoon":"Wkrótce (Polar.sh)","proPriceAltSoon":"Na razie Free + 14-dniowy Trial i darmowa Beta","proPerPcTpl":"3 PC: {p3} ({per} / PC · oszczędzasz {pct}%)","proBundleSimpleTpl":"3 PC: {p3}","proTaxLocationPln":"Cena brutto dla Polski i UE (zawiera VAT); USA, Kanada i Indie: podatek w kasie Polar.sh · zwrot 14 dni","proTaxLocationUsd":"PL / UE i większość regionów: cena zawiera VAT · USA / Kanada / Indie: + podatek w kasie Polar.sh · zwrot 14 dni","proTaxInclusive":"Cena brutto (zawiera VAT / podatek) · zwrot 14 dni","proTaxExclusive":"+ VAT / podatek (naliczany automatycznie wg kraju w kasie Polar.sh) · zwrot 14 dni","comparePricingTpl":"Free na zawsze + {p1} jednorazowo","comparePricingSoon":"Free na zawsze + jednorazowy Pro (wkrótce)"}}</script>
+  <script src="../app.js?v=3.8.6-r1" defer></script>
+</body>
+</html>
